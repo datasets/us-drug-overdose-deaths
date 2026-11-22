@@ -1,10 +1,10 @@
-Monthly counts of drug overdose deaths in the United States, for the country as a whole and for each state, Washington DC, New York City and Puerto Rico, from the CDC's National Center for Health Statistics (NCHS). Each value is the number of deaths in the 12 months ending in a given month, from the 12 months to January 2015 up to the 12 months to June 2026 (the latest in this release). As well as all overdose deaths, there are counts for the main drug classes: synthetic opioids (mainly fentanyl), psychostimulants (mainly methamphetamine), cocaine, heroin, natural and semi-synthetic opioids (such as oxycodone), methadone and all opioids. Units are deaths.
+Monthly counts of drug overdose deaths in the United States, for the country as a whole and for each state, Washington DC, New York City and Puerto Rico, from the CDC's National Center for Health Statistics (NCHS). Each value is the number of deaths in the 12 months ending in a given month, from the 12 months to January 2015 onward (CDC's 10 November 2026 release ends at June 2026). As well as all overdose deaths, there are counts for the main drug classes: synthetic opioids (mainly fentanyl), psychostimulants (mainly methamphetamine), cocaine, heroin, natural and semi-synthetic opioids (such as oxycodone), methadone and all opioids. Units are deaths.
 
 Recent figures are provisional. Death records arrive late and causes can be pending investigation, so the latest months are undercounted and will rise. NCHS publishes both the reported count and a predicted count that adjusts for this delay.
 
 ## What stands out
 
-US drug overdose deaths have fallen by 42% from their peak. In the 12 months to June 2026, 64,433 overdose deaths were reported, against a peak of 111,466 in the 12 months to June 2023. That is the lowest 12-month total since the 12 months to December 2016 (63,938). The latest figure is provisional; adjusted for delayed reporting, NCHS predicts 65,724, which is 41.5% below the predicted peak of 112,418 (12 months to August 2023).
+In CDC's 10 November 2026 release, 64,433 overdose deaths were reported in the 12 months to June 2026, about 42% below the peak of 111,466 in the 12 months to June 2023. That is the lowest 12-month total since the 12 months to December 2016 (63,938). The latest figure is provisional; adjusted for delayed reporting, NCHS predicts 65,724, which is 41.5% below the predicted peak of 112,418 (12 months to August 2023).
 
 ## Data
 
@@ -18,11 +18,13 @@ One row per jurisdiction, month and indicator.
 - `reported_deaths`: the provisional count of deaths reported so far.
 - `predicted_deaths`: the NCHS count adjusted for delayed reporting. It is never below the reported count; the gap is largest for the most recent months.
 - `note`: `suppressed` where CDC hides counts under 10, `low_quality` where CDC does not show the drug-specific count because of low data quality; both leave `reported_deaths` empty.
-- `incomplete`: `true` where CDC flags the count as underreported due to incomplete data (in this release, the 12-month periods ending January to June 2026).
+- `incomplete`: `true` where CDC flags the count as underreported due to incomplete data (the most recent six months; January to June 2026 in the 10 November 2026 release).
 
 ### reporting-quality.csv
 
 One row per jurisdiction and month, with CDC's measures of how complete the provisional data is: `all_cause_deaths` (deaths from all causes in the 12 months), `percent_complete` (share of expected death records received), `percent_pending_investigation` (share of deaths whose cause is still pending) and `percent_with_drugs_specified` (share of overdose deaths that name at least one specific drug).
+
+Louisiana has only all-drug counts; CDC does not publish its drug-class counts.
 
 Caveats: reporting of specific drugs varies between states, so CDC advises against comparing drug-specific counts across jurisdictions. Each monthly release revises earlier months, so figures here may differ from those quoted elsewhere. Final annual data from NCHS may differ from these provisional counts.
 
@@ -32,4 +34,4 @@ Source: National Center for Health Statistics, [VSRR Provisional Drug Overdose D
 
 Licence: the data.cdc.gov dataset page gives its licence as "Public Domain U.S. Government". It is a work of the US federal government. Suggested citation from CDC: National Center for Health Statistics. VSRR Provisional Drug Overdose Death Counts.
 
-Updated monthly by a scheduled job, shortly after CDC's mid-month release. The current data was fetched on 2026-11-22 from the release CDC updated on 10 November 2026.
+Updated monthly by a scheduled job, shortly after CDC's mid-month release. First published from CDC's 10 November 2026 release (fetched 2026-11-22); the monthly job refreshes data/ and archive/, so see archive/ for the current release.

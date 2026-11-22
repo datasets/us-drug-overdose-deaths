@@ -1,3 +1,5 @@
+This file records the first snapshot; later monthly refreshes replace the archived files.
+
 # Provenance
 
 ## Files
