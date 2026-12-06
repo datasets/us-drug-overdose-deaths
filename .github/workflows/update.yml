@@ -19,6 +19,8 @@ jobs:
         run: node scripts/fetch.mjs
       - name: Build data
         run: node scripts/build.mjs
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
