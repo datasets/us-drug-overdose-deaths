@@ -1,7 +1,7 @@
 {
   "name": "us-drug-overdose-deaths",
-  "title": "US Drug Overdose Deaths (CDC provisional, monthly)",
-  "description": "Provisional counts of drug overdose deaths in the United States, for the US as a whole and each state (plus Washington DC, New York City and Puerto Rico), from CDC's National Center for Health Statistics (NCHS). Each value is the number of deaths in the 12 months ending in the given month, from 12 months to January 2015 onward. For each jurisdiction and month there are counts of all overdose deaths and of deaths involving the main drug classes (synthetic opioids such as fentanyl, psychostimulants such as methamphetamine, cocaine, heroin, prescription-type opioids, methadone), both as reported and as predicted by NCHS after adjusting for delayed reporting. Recent months are provisional and will rise as records arrive. Updated monthly.",
+  "title": "US Drug Overdose Deaths by State and Drug",
+  "description": "US drug overdose deaths have fallen by two fifths from their peak of 112,000 a year in 2023, to about 66,000, the lowest since 2016. Monthly counts for the US and every state, in total and by drug, from the CDC.",
   "status": "monitored",
   "version": "1.0.0",
   "keywords": ["overdose", "drug overdose deaths", "opioids", "fentanyl", "public health", "mortality", "united states", "cdc", "nchs"],
@@ -71,26 +71,128 @@
   "views": [
     {
       "name": "us-overdose-deaths",
-      "title": "US drug overdose deaths in the 12 months ending each month (reported and predicted)",
-      "resources": ["overdose-deaths"],
+      "title": "US overdose deaths have fallen by two fifths since their 2023 peak",
+      "resources": [
+        "overdose-deaths"
+      ],
       "specType": "vega-lite",
       "spec": {
-        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
         "width": "container",
         "height": 320,
         "transform": [
-          {"filter": "datum.jurisdiction === 'US' && datum.indicator === 'all_drugs'"},
-          {"calculate": "toNumber(datum.reported_deaths)", "as": "Reported"},
-          {"calculate": "toNumber(datum.predicted_deaths)", "as": "Predicted"},
-          {"fold": ["Reported", "Predicted"], "as": ["series", "deaths"]}
+          {
+            "filter": "datum.jurisdiction === 'US' && datum.indicator === 'all_drugs'"
+          },
+          {
+            "calculate": "toNumber(datum.predicted_deaths) / 1000",
+            "as": "thousands"
+          }
         ],
-        "mark": {"type": "line"},
-        "encoding": {
-          "x": {"field": "date", "type": "temporal", "title": "12 months ending"},
-          "y": {"field": "deaths", "type": "quantitative", "title": "Deaths"},
-          "color": {"field": "series", "type": "nominal", "title": null}
-        }
-      }
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "date",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "tickCount": {
+                    "interval": "year",
+                    "step": 1
+                  }
+                }
+              },
+              "y": {
+                "field": "thousands",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    120
+                  ]
+                },
+                "axis": {
+                  "title": "Deaths in the past 12 months, thousands"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "date",
+                  "type": "temporal",
+                  "format": "%b %Y",
+                  "title": "12 months to"
+                },
+                {
+                  "field": "thousands",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "Deaths, thousands"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.date == '2023-08-31' || utcyear(datum.date) == 2023 && utcmonth(datum.date) == 7"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -10,
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "date",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "thousands",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "2023 peak: 112,000"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "utcyear(datum.date) == 2026 && utcmonth(datum.date) == 5"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -12,
+              "align": "right",
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "date",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "thousands",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Jun 2026: 66,000"
+              }
+            }
+          }
+        ]
+      },
+      "description": "Drug overdose deaths in the US in the 12 months to each month, as predicted by CDC after adjusting for late reports. Recent months are provisional."
     }
   ]
 }
