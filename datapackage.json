@@ -1,7 +1,7 @@
 {
   "name": "us-drug-overdose-deaths",
   "title": "US Drug Overdose Deaths by State and Drug",
-  "description": "US drug overdose deaths have fallen by two fifths from their peak of 112,000 a year in 2023, to about 66,000, the lowest since 2016. Monthly counts for the US and every state, in total and by drug, from the CDC.",
+  "description": "US drug overdose deaths have fallen by two fifths from their peak of 112,000 a year in 2023, to about 66,000, the lowest since 2016. Deaths in the past 12 months, updated each month, for the US and every state, in total and by drug, from the CDC.",
   "status": "monitored",
   "version": "1.0.0",
   "keywords": ["overdose", "drug overdose deaths", "opioids", "fentanyl", "public health", "mortality", "united states", "cdc", "nchs"],
