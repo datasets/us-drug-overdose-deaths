@@ -1055,54 +1055,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,US,United States,heroin,2060,2065,,false
 2025-12-31,US,United States,natural_semisynthetic_opioids,7142,7148,,false
 2025-12-31,US,United States,methadone,3556,3564,,false
-2026-01-31,US,United States,all_drugs,69682,69832,,true
-2026-01-31,US,United States,opioids,44230,44331,,true
-2026-01-31,US,United States,synthetic_opioids,37750,37845,,true
-2026-01-31,US,United States,psychostimulants,25843,25909,,true
-2026-01-31,US,United States,cocaine,19813,19867,,true
-2026-01-31,US,United States,heroin,2000,2002,,true
-2026-01-31,US,United States,natural_semisynthetic_opioids,7007,7014,,true
-2026-01-31,US,United States,methadone,3523,3526,,true
-2026-02-28,US,United States,all_drugs,68992,69217,,true
-2026-02-28,US,United States,opioids,43625,43769,,true
-2026-02-28,US,United States,synthetic_opioids,37065,37194,,true
-2026-02-28,US,United States,psychostimulants,25506,25629,,true
-2026-02-28,US,United States,cocaine,19740,19798,,true
+2026-01-31,US,United States,all_drugs,69679,69823,,true
+2026-01-31,US,United States,opioids,44220,44318,,true
+2026-01-31,US,United States,synthetic_opioids,37745,37838,,true
+2026-01-31,US,United States,psychostimulants,25839,25903,,true
+2026-01-31,US,United States,cocaine,19805,19858,,true
+2026-01-31,US,United States,heroin,1999,2001,,true
+2026-01-31,US,United States,natural_semisynthetic_opioids,7008,7015,,true
+2026-01-31,US,United States,methadone,3521,3523,,true
+2026-02-28,US,United States,all_drugs,69031,69222,,true
+2026-02-28,US,United States,opioids,43643,43766,,true
+2026-02-28,US,United States,synthetic_opioids,37081,37193,,true
+2026-02-28,US,United States,psychostimulants,25515,25624,,true
+2026-02-28,US,United States,cocaine,19738,19786,,true
 2026-02-28,US,United States,heroin,1940,1946,,true
-2026-02-28,US,United States,natural_semisynthetic_opioids,6994,7013,,true
-2026-02-28,US,United States,methadone,3519,3536,,true
-2026-03-31,US,United States,all_drugs,67670,68093,,true
-2026-03-31,US,United States,opioids,42446,42703,,true
-2026-03-31,US,United States,synthetic_opioids,35876,36094,,true
-2026-03-31,US,United States,psychostimulants,24978,25173,,true
-2026-03-31,US,United States,cocaine,19431,19530,,true
-2026-03-31,US,United States,heroin,1853,1864,,true
-2026-03-31,US,United States,natural_semisynthetic_opioids,6889,6938,,true
-2026-03-31,US,United States,methadone,3437,3474,,true
-2026-04-30,US,United States,all_drugs,66636,67243,,true
-2026-04-30,US,United States,opioids,41599,41954,,true
-2026-04-30,US,United States,synthetic_opioids,34968,35259,,true
-2026-04-30,US,United States,psychostimulants,24449,24718,,true
-2026-04-30,US,United States,cocaine,19280,19430,,true
-2026-04-30,US,United States,heroin,1759,1775,,true
-2026-04-30,US,United States,natural_semisynthetic_opioids,6869,6945,,true
-2026-04-30,US,United States,methadone,3386,3425,,true
-2026-05-31,US,United States,all_drugs,65720,66601,,true
-2026-05-31,US,United States,opioids,40845,41364,,true
-2026-05-31,US,United States,synthetic_opioids,34112,34537,,true
-2026-05-31,US,United States,psychostimulants,24077,24449,,true
-2026-05-31,US,United States,cocaine,19021,19260,,true
-2026-05-31,US,United States,heroin,1695,1719,,true
-2026-05-31,US,United States,natural_semisynthetic_opioids,6895,7007,,true
-2026-05-31,US,United States,methadone,3347,3391,,true
-2026-06-30,US,United States,all_drugs,64433,65724,,true
-2026-06-30,US,United States,opioids,40002,40754,,true
-2026-06-30,US,United States,synthetic_opioids,33264,33876,,true
-2026-06-30,US,United States,psychostimulants,23576,24111,,true
-2026-06-30,US,United States,cocaine,18627,18994,,true
-2026-06-30,US,United States,heroin,1599,1628,,true
-2026-06-30,US,United States,natural_semisynthetic_opioids,6883,7047,,true
-2026-06-30,US,United States,methadone,3309,3377,,true
+2026-02-28,US,United States,natural_semisynthetic_opioids,7000,7015,,true
+2026-02-28,US,United States,methadone,3519,3534,,true
+2026-03-31,US,United States,all_drugs,67770,68120,,true
+2026-03-31,US,United States,opioids,42500,42712,,true
+2026-03-31,US,United States,synthetic_opioids,35923,36105,,true
+2026-03-31,US,United States,psychostimulants,25013,25179,,true
+2026-03-31,US,United States,cocaine,19445,19522,,true
+2026-03-31,US,United States,heroin,1855,1865,,true
+2026-03-31,US,United States,natural_semisynthetic_opioids,6901,6941,,true
+2026-03-31,US,United States,methadone,3438,3471,,true
+2026-04-30,US,United States,all_drugs,66801,67283,,true
+2026-04-30,US,United States,opioids,41692,41970,,true
+2026-04-30,US,United States,synthetic_opioids,35047,35276,,true
+2026-04-30,US,United States,psychostimulants,24509,24728,,true
+2026-04-30,US,United States,cocaine,19307,19419,,true
+2026-04-30,US,United States,heroin,1761,1774,,true
+2026-04-30,US,United States,natural_semisynthetic_opioids,6891,6951,,true
+2026-04-30,US,United States,methadone,3390,3421,,true
+2026-05-31,US,United States,all_drugs,65997,66682,,true
+2026-05-31,US,United States,opioids,41006,41406,,true
+2026-05-31,US,United States,synthetic_opioids,34241,34570,,true
+2026-05-31,US,United States,psychostimulants,24183,24477,,true
+2026-05-31,US,United States,cocaine,19076,19256,,true
+2026-05-31,US,United States,heroin,1699,1719,,true
+2026-05-31,US,United States,natural_semisynthetic_opioids,6936,7023,,true
+2026-05-31,US,United States,methadone,3356,3388,,true
+2026-06-30,US,United States,all_drugs,64932,65904,,true
+2026-06-30,US,United States,opioids,40301,40858,,true
+2026-06-30,US,United States,synthetic_opioids,33499,33954,,true
+2026-06-30,US,United States,psychostimulants,23770,24178,,true
+2026-06-30,US,United States,cocaine,18737,19007,,true
+2026-06-30,US,United States,heroin,1611,1633,,true
+2026-06-30,US,United States,natural_semisynthetic_opioids,6956,7078,,true
+2026-06-30,US,United States,methadone,3330,3379,,true
+2026-07-31,US,United States,all_drugs,64229,65693,,true
+2026-07-31,US,United States,opioids,39785,40643,,true
+2026-07-31,US,United States,synthetic_opioids,32881,33567,,true
+2026-07-31,US,United States,psychostimulants,23509,24108,,true
+2026-07-31,US,United States,cocaine,18575,19016,,true
+2026-07-31,US,United States,heroin,1530,1560,,true
+2026-07-31,US,United States,natural_semisynthetic_opioids,6979,7170,,true
+2026-07-31,US,United States,methadone,3332,3410,,true
 2015-01-31,AK,Alaska,all_drugs,126,126,,false
 2015-01-31,AK,Alaska,opioids,,,low_quality,false
 2015-01-31,AK,Alaska,synthetic_opioids,,,low_quality,false
@@ -2175,7 +2183,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,AK,Alaska,heroin,,,suppressed,true
 2026-02-28,AK,Alaska,natural_semisynthetic_opioids,33,33,,true
 2026-02-28,AK,Alaska,methadone,10,10,,true
-2026-03-31,AK,Alaska,all_drugs,299,299,,true
+2026-03-31,AK,Alaska,all_drugs,300,300,,true
 2026-03-31,AK,Alaska,opioids,227,227,,true
 2026-03-31,AK,Alaska,synthetic_opioids,207,207,,true
 2026-03-31,AK,Alaska,psychostimulants,171,171,,true
@@ -2183,7 +2191,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,AK,Alaska,heroin,,,suppressed,true
 2026-03-31,AK,Alaska,natural_semisynthetic_opioids,31,31,,true
 2026-03-31,AK,Alaska,methadone,10,10,,true
-2026-04-30,AK,Alaska,all_drugs,298,298,,true
+2026-04-30,AK,Alaska,all_drugs,299,299,,true
 2026-04-30,AK,Alaska,opioids,228,228,,true
 2026-04-30,AK,Alaska,synthetic_opioids,208,208,,true
 2026-04-30,AK,Alaska,psychostimulants,167,167,,true
@@ -2191,7 +2199,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,AK,Alaska,heroin,,,suppressed,true
 2026-04-30,AK,Alaska,natural_semisynthetic_opioids,27,27,,true
 2026-04-30,AK,Alaska,methadone,11,11,,true
-2026-05-31,AK,Alaska,all_drugs,293,293,,true
+2026-05-31,AK,Alaska,all_drugs,294,294,,true
 2026-05-31,AK,Alaska,opioids,224,224,,true
 2026-05-31,AK,Alaska,synthetic_opioids,206,206,,true
 2026-05-31,AK,Alaska,psychostimulants,165,165,,true
@@ -2199,7 +2207,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,AK,Alaska,heroin,,,suppressed,true
 2026-05-31,AK,Alaska,natural_semisynthetic_opioids,24,24,,true
 2026-05-31,AK,Alaska,methadone,10,10,,true
-2026-06-30,AK,Alaska,all_drugs,295,295,,true
+2026-06-30,AK,Alaska,all_drugs,296,296,,true
 2026-06-30,AK,Alaska,opioids,222,222,,true
 2026-06-30,AK,Alaska,synthetic_opioids,202,202,,true
 2026-06-30,AK,Alaska,psychostimulants,161,161,,true
@@ -2207,6 +2215,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,AK,Alaska,heroin,,,suppressed,true
 2026-06-30,AK,Alaska,natural_semisynthetic_opioids,24,24,,true
 2026-06-30,AK,Alaska,methadone,13,13,,true
+2026-07-31,AK,Alaska,all_drugs,306,306,,true
+2026-07-31,AK,Alaska,opioids,228,228,,true
+2026-07-31,AK,Alaska,synthetic_opioids,206,206,,true
+2026-07-31,AK,Alaska,psychostimulants,170,170,,true
+2026-07-31,AK,Alaska,cocaine,49,49,,true
+2026-07-31,AK,Alaska,heroin,,,suppressed,true
+2026-07-31,AK,Alaska,natural_semisynthetic_opioids,21,21,,true
+2026-07-31,AK,Alaska,methadone,15,15,,true
 2015-01-31,AL,Alabama,all_drugs,715,737,,false
 2015-01-31,AL,Alabama,opioids,,,low_quality,false
 2015-01-31,AL,Alabama,synthetic_opioids,,,low_quality,false
@@ -3271,46 +3287,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,AL,Alabama,heroin,,10,suppressed,true
 2026-01-31,AL,Alabama,natural_semisynthetic_opioids,78,79,,true
 2026-01-31,AL,Alabama,methadone,25,26,,true
-2026-02-28,AL,Alabama,all_drugs,845,850,,true
-2026-02-28,AL,Alabama,opioids,483,486,,true
-2026-02-28,AL,Alabama,synthetic_opioids,410,413,,true
-2026-02-28,AL,Alabama,psychostimulants,338,341,,true
+2026-02-28,AL,Alabama,all_drugs,847,851,,true
+2026-02-28,AL,Alabama,opioids,484,487,,true
+2026-02-28,AL,Alabama,synthetic_opioids,411,413,,true
+2026-02-28,AL,Alabama,psychostimulants,339,341,,true
 2026-02-28,AL,Alabama,cocaine,144,145,,true
 2026-02-28,AL,Alabama,heroin,11,12,,true
 2026-02-28,AL,Alabama,natural_semisynthetic_opioids,78,79,,true
 2026-02-28,AL,Alabama,methadone,24,25,,true
-2026-03-31,AL,Alabama,all_drugs,825,829,,true
-2026-03-31,AL,Alabama,opioids,453,456,,true
-2026-03-31,AL,Alabama,synthetic_opioids,380,382,,true
-2026-03-31,AL,Alabama,psychostimulants,330,333,,true
+2026-03-31,AL,Alabama,all_drugs,828,832,,true
+2026-03-31,AL,Alabama,opioids,454,456,,true
+2026-03-31,AL,Alabama,synthetic_opioids,381,383,,true
+2026-03-31,AL,Alabama,psychostimulants,331,333,,true
 2026-03-31,AL,Alabama,cocaine,147,148,,true
 2026-03-31,AL,Alabama,heroin,10,11,,true
 2026-03-31,AL,Alabama,natural_semisynthetic_opioids,72,73,,true
 2026-03-31,AL,Alabama,methadone,26,27,,true
-2026-04-30,AL,Alabama,all_drugs,802,807,,true
-2026-04-30,AL,Alabama,opioids,429,432,,true
-2026-04-30,AL,Alabama,synthetic_opioids,365,367,,true
-2026-04-30,AL,Alabama,psychostimulants,319,322,,true
+2026-04-30,AL,Alabama,all_drugs,807,811,,true
+2026-04-30,AL,Alabama,opioids,431,433,,true
+2026-04-30,AL,Alabama,synthetic_opioids,366,368,,true
+2026-04-30,AL,Alabama,psychostimulants,322,324,,true
 2026-04-30,AL,Alabama,cocaine,158,159,,true
 2026-04-30,AL,Alabama,heroin,10,11,,true
 2026-04-30,AL,Alabama,natural_semisynthetic_opioids,69,70,,true
-2026-04-30,AL,Alabama,methadone,22,23,,true
-2026-05-31,AL,Alabama,all_drugs,781,786,,true
-2026-05-31,AL,Alabama,opioids,411,414,,true
-2026-05-31,AL,Alabama,synthetic_opioids,348,350,,true
-2026-05-31,AL,Alabama,psychostimulants,316,319,,true
+2026-04-30,AL,Alabama,methadone,23,24,,true
+2026-05-31,AL,Alabama,all_drugs,788,792,,true
+2026-05-31,AL,Alabama,opioids,413,415,,true
+2026-05-31,AL,Alabama,synthetic_opioids,349,351,,true
+2026-05-31,AL,Alabama,psychostimulants,319,321,,true
 2026-05-31,AL,Alabama,cocaine,156,157,,true
 2026-05-31,AL,Alabama,heroin,10,11,,true
 2026-05-31,AL,Alabama,natural_semisynthetic_opioids,69,70,,true
-2026-05-31,AL,Alabama,methadone,21,22,,true
-2026-06-30,AL,Alabama,all_drugs,749,757,,true
-2026-06-30,AL,Alabama,opioids,395,399,,true
-2026-06-30,AL,Alabama,synthetic_opioids,333,336,,true
-2026-06-30,AL,Alabama,psychostimulants,297,301,,true
-2026-06-30,AL,Alabama,cocaine,146,148,,true
+2026-05-31,AL,Alabama,methadone,22,23,,true
+2026-06-30,AL,Alabama,all_drugs,759,764,,true
+2026-06-30,AL,Alabama,opioids,400,403,,true
+2026-06-30,AL,Alabama,synthetic_opioids,337,339,,true
+2026-06-30,AL,Alabama,psychostimulants,302,305,,true
+2026-06-30,AL,Alabama,cocaine,146,147,,true
 2026-06-30,AL,Alabama,heroin,,10,suppressed,true
-2026-06-30,AL,Alabama,natural_semisynthetic_opioids,64,65,,true
-2026-06-30,AL,Alabama,methadone,21,22,,true
+2026-06-30,AL,Alabama,natural_semisynthetic_opioids,65,66,,true
+2026-06-30,AL,Alabama,methadone,22,23,,true
+2026-07-31,AL,Alabama,all_drugs,747,755,,true
+2026-07-31,AL,Alabama,opioids,403,407,,true
+2026-07-31,AL,Alabama,synthetic_opioids,335,338,,true
+2026-07-31,AL,Alabama,psychostimulants,298,302,,true
+2026-07-31,AL,Alabama,cocaine,147,149,,true
+2026-07-31,AL,Alabama,heroin,,,suppressed,true
+2026-07-31,AL,Alabama,natural_semisynthetic_opioids,68,69,,true
+2026-07-31,AL,Alabama,methadone,24,25,,true
 2015-01-31,AR,Arkansas,all_drugs,366,366,,false
 2015-01-31,AR,Arkansas,opioids,,,low_quality,false
 2015-01-31,AR,Arkansas,synthetic_opioids,,,low_quality,false
@@ -4415,6 +4439,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,AR,Arkansas,heroin,,,suppressed,true
 2026-06-30,AR,Arkansas,natural_semisynthetic_opioids,55,55,,true
 2026-06-30,AR,Arkansas,methadone,,,suppressed,true
+2026-07-31,AR,Arkansas,all_drugs,395,396,,true
+2026-07-31,AR,Arkansas,opioids,154,155,,true
+2026-07-31,AR,Arkansas,synthetic_opioids,98,99,,true
+2026-07-31,AR,Arkansas,psychostimulants,167,168,,true
+2026-07-31,AR,Arkansas,cocaine,32,33,,true
+2026-07-31,AR,Arkansas,heroin,,,suppressed,true
+2026-07-31,AR,Arkansas,natural_semisynthetic_opioids,56,57,,true
+2026-07-31,AR,Arkansas,methadone,,,suppressed,true
 2015-01-31,AZ,Arizona,all_drugs,1193,1228,,false
 2015-01-31,AZ,Arizona,opioids,,,low_quality,false
 2015-01-31,AZ,Arizona,synthetic_opioids,,,low_quality,false
@@ -5480,45 +5512,53 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,AZ,Arizona,natural_semisynthetic_opioids,235,235,,true
 2026-01-31,AZ,Arizona,methadone,125,125,,true
 2026-02-28,AZ,Arizona,all_drugs,2903,2903,,true
-2026-02-28,AZ,Arizona,opioids,2182,2183,,true
+2026-02-28,AZ,Arizona,opioids,2182,2182,,true
 2026-02-28,AZ,Arizona,synthetic_opioids,1970,1971,,true
 2026-02-28,AZ,Arizona,psychostimulants,1689,1691,,true
 2026-02-28,AZ,Arizona,cocaine,450,450,,true
-2026-02-28,AZ,Arizona,heroin,36,37,,true
+2026-02-28,AZ,Arizona,heroin,36,36,,true
 2026-02-28,AZ,Arizona,natural_semisynthetic_opioids,231,231,,true
 2026-02-28,AZ,Arizona,methadone,127,128,,true
-2026-03-31,AZ,Arizona,all_drugs,2872,2874,,true
-2026-03-31,AZ,Arizona,opioids,2141,2143,,true
-2026-03-31,AZ,Arizona,synthetic_opioids,1932,1934,,true
-2026-03-31,AZ,Arizona,psychostimulants,1666,1669,,true
+2026-03-31,AZ,Arizona,all_drugs,2873,2874,,true
+2026-03-31,AZ,Arizona,opioids,2142,2143,,true
+2026-03-31,AZ,Arizona,synthetic_opioids,1932,1933,,true
+2026-03-31,AZ,Arizona,psychostimulants,1666,1668,,true
 2026-03-31,AZ,Arizona,cocaine,453,453,,true
 2026-03-31,AZ,Arizona,heroin,35,36,,true
-2026-03-31,AZ,Arizona,natural_semisynthetic_opioids,235,236,,true
-2026-03-31,AZ,Arizona,methadone,122,123,,true
-2026-04-30,AZ,Arizona,all_drugs,2836,2841,,true
-2026-04-30,AZ,Arizona,opioids,2101,2104,,true
-2026-04-30,AZ,Arizona,synthetic_opioids,1886,1889,,true
-2026-04-30,AZ,Arizona,psychostimulants,1635,1640,,true
-2026-04-30,AZ,Arizona,cocaine,431,432,,true
+2026-03-31,AZ,Arizona,natural_semisynthetic_opioids,235,235,,true
+2026-03-31,AZ,Arizona,methadone,123,124,,true
+2026-04-30,AZ,Arizona,all_drugs,2837,2840,,true
+2026-04-30,AZ,Arizona,opioids,2102,2103,,true
+2026-04-30,AZ,Arizona,synthetic_opioids,1886,1888,,true
+2026-04-30,AZ,Arizona,psychostimulants,1635,1639,,true
+2026-04-30,AZ,Arizona,cocaine,431,431,,true
 2026-04-30,AZ,Arizona,heroin,37,38,,true
 2026-04-30,AZ,Arizona,natural_semisynthetic_opioids,233,234,,true
-2026-04-30,AZ,Arizona,methadone,123,124,,true
-2026-05-31,AZ,Arizona,all_drugs,2807,2816,,true
-2026-05-31,AZ,Arizona,opioids,2072,2078,,true
-2026-05-31,AZ,Arizona,synthetic_opioids,1862,1868,,true
-2026-05-31,AZ,Arizona,psychostimulants,1619,1626,,true
+2026-04-30,AZ,Arizona,methadone,124,125,,true
+2026-05-31,AZ,Arizona,all_drugs,2810,2816,,true
+2026-05-31,AZ,Arizona,opioids,2074,2077,,true
+2026-05-31,AZ,Arizona,synthetic_opioids,1863,1866,,true
+2026-05-31,AZ,Arizona,psychostimulants,1620,1625,,true
 2026-05-31,AZ,Arizona,cocaine,433,434,,true
 2026-05-31,AZ,Arizona,heroin,36,37,,true
 2026-05-31,AZ,Arizona,natural_semisynthetic_opioids,223,224,,true
-2026-05-31,AZ,Arizona,methadone,119,120,,true
-2026-06-30,AZ,Arizona,all_drugs,2762,2777,,true
-2026-06-30,AZ,Arizona,opioids,2041,2050,,true
-2026-06-30,AZ,Arizona,synthetic_opioids,1833,1841,,true
-2026-06-30,AZ,Arizona,psychostimulants,1591,1602,,true
-2026-06-30,AZ,Arizona,cocaine,421,423,,true
+2026-05-31,AZ,Arizona,methadone,120,120,,true
+2026-06-30,AZ,Arizona,all_drugs,2768,2778,,true
+2026-06-30,AZ,Arizona,opioids,2043,2049,,true
+2026-06-30,AZ,Arizona,synthetic_opioids,1834,1839,,true
+2026-06-30,AZ,Arizona,psychostimulants,1595,1603,,true
+2026-06-30,AZ,Arizona,cocaine,421,422,,true
 2026-06-30,AZ,Arizona,heroin,34,35,,true
-2026-06-30,AZ,Arizona,natural_semisynthetic_opioids,222,224,,true
-2026-06-30,AZ,Arizona,methadone,110,111,,true
+2026-06-30,AZ,Arizona,natural_semisynthetic_opioids,222,223,,true
+2026-06-30,AZ,Arizona,methadone,111,112,,true
+2026-07-31,AZ,Arizona,all_drugs,2845,2863,,true
+2026-07-31,AZ,Arizona,opioids,2072,2083,,true
+2026-07-31,AZ,Arizona,synthetic_opioids,1857,1867,,true
+2026-07-31,AZ,Arizona,psychostimulants,1672,1685,,true
+2026-07-31,AZ,Arizona,cocaine,424,427,,true
+2026-07-31,AZ,Arizona,heroin,31,32,,true
+2026-07-31,AZ,Arizona,natural_semisynthetic_opioids,233,235,,true
+2026-07-31,AZ,Arizona,methadone,111,112,,true
 2015-01-31,CA,California,all_drugs,4603,4687,,false
 2015-01-31,CA,California,opioids,,,low_quality,false
 2015-01-31,CA,California,synthetic_opioids,,,low_quality,false
@@ -6575,54 +6615,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,CA,California,heroin,207,209,,false
 2025-12-31,CA,California,natural_semisynthetic_opioids,680,685,,false
 2025-12-31,CA,California,methadone,236,238,,false
-2026-01-31,CA,California,all_drugs,8975,9041,,true
-2026-01-31,CA,California,opioids,5301,5340,,true
-2026-01-31,CA,California,synthetic_opioids,4613,4648,,true
-2026-01-31,CA,California,psychostimulants,5210,5253,,true
-2026-01-31,CA,California,cocaine,1499,1512,,true
-2026-01-31,CA,California,heroin,198,200,,true
+2026-01-31,CA,California,all_drugs,8984,9041,,true
+2026-01-31,CA,California,opioids,5305,5339,,true
+2026-01-31,CA,California,synthetic_opioids,4617,4647,,true
+2026-01-31,CA,California,psychostimulants,5215,5252,,true
+2026-01-31,CA,California,cocaine,1500,1511,,true
+2026-01-31,CA,California,heroin,198,199,,true
 2026-01-31,CA,California,natural_semisynthetic_opioids,657,662,,true
-2026-01-31,CA,California,methadone,237,239,,true
-2026-02-28,CA,California,all_drugs,8856,8940,,true
-2026-02-28,CA,California,opioids,5182,5231,,true
-2026-02-28,CA,California,synthetic_opioids,4486,4528,,true
-2026-02-28,CA,California,psychostimulants,5152,5212,,true
-2026-02-28,CA,California,cocaine,1487,1501,,true
-2026-02-28,CA,California,heroin,192,194,,true
-2026-02-28,CA,California,natural_semisynthetic_opioids,653,660,,true
-2026-02-28,CA,California,methadone,237,240,,true
-2026-03-31,CA,California,all_drugs,8662,8783,,true
-2026-03-31,CA,California,opioids,5021,5089,,true
-2026-03-31,CA,California,synthetic_opioids,4354,4413,,true
-2026-03-31,CA,California,psychostimulants,5063,5145,,true
-2026-03-31,CA,California,cocaine,1451,1470,,true
-2026-03-31,CA,California,heroin,178,181,,true
-2026-03-31,CA,California,natural_semisynthetic_opioids,634,645,,true
-2026-03-31,CA,California,methadone,218,223,,true
-2026-04-30,CA,California,all_drugs,8485,8659,,true
-2026-04-30,CA,California,opioids,4868,4964,,true
-2026-04-30,CA,California,synthetic_opioids,4208,4289,,true
-2026-04-30,CA,California,psychostimulants,4919,5034,,true
-2026-04-30,CA,California,cocaine,1431,1459,,true
-2026-04-30,CA,California,heroin,176,180,,true
-2026-04-30,CA,California,natural_semisynthetic_opioids,616,632,,true
-2026-04-30,CA,California,methadone,216,222,,true
-2026-05-31,CA,California,all_drugs,8322,8567,,true
-2026-05-31,CA,California,opioids,4745,4880,,true
-2026-05-31,CA,California,synthetic_opioids,4077,4190,,true
-2026-05-31,CA,California,psychostimulants,4826,4985,,true
-2026-05-31,CA,California,cocaine,1405,1446,,true
-2026-05-31,CA,California,heroin,179,184,,true
-2026-05-31,CA,California,natural_semisynthetic_opioids,620,643,,true
-2026-05-31,CA,California,methadone,218,225,,true
-2026-06-30,CA,California,all_drugs,8132,8471,,true
-2026-06-30,CA,California,opioids,4654,4840,,true
-2026-06-30,CA,California,synthetic_opioids,4019,4175,,true
-2026-06-30,CA,California,psychostimulants,4743,4962,,true
-2026-06-30,CA,California,cocaine,1376,1434,,true
-2026-06-30,CA,California,heroin,166,172,,true
-2026-06-30,CA,California,natural_semisynthetic_opioids,600,631,,true
-2026-06-30,CA,California,methadone,217,228,,true
+2026-01-31,CA,California,methadone,238,240,,true
+2026-02-28,CA,California,all_drugs,8885,8946,,true
+2026-02-28,CA,California,opioids,5200,5236,,true
+2026-02-28,CA,California,synthetic_opioids,4501,4532,,true
+2026-02-28,CA,California,psychostimulants,5166,5211,,true
+2026-02-28,CA,California,cocaine,1490,1500,,true
+2026-02-28,CA,California,heroin,193,195,,true
+2026-02-28,CA,California,natural_semisynthetic_opioids,655,660,,true
+2026-02-28,CA,California,methadone,239,242,,true
+2026-03-31,CA,California,all_drugs,8720,8800,,true
+2026-03-31,CA,California,opioids,5058,5104,,true
+2026-03-31,CA,California,synthetic_opioids,4384,4423,,true
+2026-03-31,CA,California,psychostimulants,5093,5149,,true
+2026-03-31,CA,California,cocaine,1457,1469,,true
+2026-03-31,CA,California,heroin,181,183,,true
+2026-03-31,CA,California,natural_semisynthetic_opioids,639,646,,true
+2026-03-31,CA,California,methadone,220,224,,true
+2026-04-30,CA,California,all_drugs,8563,8677,,true
+2026-04-30,CA,California,opioids,4911,4973,,true
+2026-04-30,CA,California,synthetic_opioids,4244,4296,,true
+2026-04-30,CA,California,psychostimulants,4962,5039,,true
+2026-04-30,CA,California,cocaine,1442,1460,,true
+2026-04-30,CA,California,heroin,179,182,,true
+2026-04-30,CA,California,natural_semisynthetic_opioids,621,631,,true
+2026-04-30,CA,California,methadone,218,222,,true
+2026-05-31,CA,California,all_drugs,8416,8581,,true
+2026-05-31,CA,California,opioids,4793,4883,,true
+2026-05-31,CA,California,synthetic_opioids,4118,4194,,true
+2026-05-31,CA,California,psychostimulants,4883,4992,,true
+2026-05-31,CA,California,cocaine,1418,1445,,true
+2026-05-31,CA,California,heroin,182,186,,true
+2026-05-31,CA,California,natural_semisynthetic_opioids,626,641,,true
+2026-05-31,CA,California,methadone,220,225,,true
+2026-06-30,CA,California,all_drugs,8274,8497,,true
+2026-06-30,CA,California,opioids,4729,4850,,true
+2026-06-30,CA,California,synthetic_opioids,4082,4184,,true
+2026-06-30,CA,California,psychostimulants,4831,4977,,true
+2026-06-30,CA,California,cocaine,1394,1432,,true
+2026-06-30,CA,California,heroin,171,176,,true
+2026-06-30,CA,California,natural_semisynthetic_opioids,609,629,,true
+2026-06-30,CA,California,methadone,219,226,,true
+2026-07-31,CA,California,all_drugs,8099,8435,,true
+2026-07-31,CA,California,opioids,4616,4800,,true
+2026-07-31,CA,California,synthetic_opioids,3972,4125,,true
+2026-07-31,CA,California,psychostimulants,4695,4910,,true
+2026-07-31,CA,California,cocaine,1342,1400,,true
+2026-07-31,CA,California,heroin,163,169,,true
+2026-07-31,CA,California,natural_semisynthetic_opioids,602,633,,true
+2026-07-31,CA,California,methadone,223,234,,true
 2015-01-31,CO,Colorado,all_drugs,923,923,,false
 2015-01-31,CO,Colorado,opioids,,,low_quality,false
 2015-01-31,CO,Colorado,synthetic_opioids,,,low_quality,false
@@ -7687,7 +7735,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,CO,Colorado,heroin,30,30,,true
 2026-01-31,CO,Colorado,natural_semisynthetic_opioids,171,171,,true
 2026-01-31,CO,Colorado,methadone,105,105,,true
-2026-02-28,CO,Colorado,all_drugs,1855,1855,,true
+2026-02-28,CO,Colorado,all_drugs,1856,1856,,true
 2026-02-28,CO,Colorado,opioids,1276,1276,,true
 2026-02-28,CO,Colorado,synthetic_opioids,1078,1078,,true
 2026-02-28,CO,Colorado,psychostimulants,909,909,,true
@@ -7695,7 +7743,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,CO,Colorado,heroin,27,27,,true
 2026-02-28,CO,Colorado,natural_semisynthetic_opioids,178,178,,true
 2026-02-28,CO,Colorado,methadone,110,110,,true
-2026-03-31,CO,Colorado,all_drugs,1844,1844,,true
+2026-03-31,CO,Colorado,all_drugs,1845,1845,,true
 2026-03-31,CO,Colorado,opioids,1257,1257,,true
 2026-03-31,CO,Colorado,synthetic_opioids,1055,1055,,true
 2026-03-31,CO,Colorado,psychostimulants,908,908,,true
@@ -7703,7 +7751,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,CO,Colorado,heroin,25,25,,true
 2026-03-31,CO,Colorado,natural_semisynthetic_opioids,175,175,,true
 2026-03-31,CO,Colorado,methadone,109,109,,true
-2026-04-30,CO,Colorado,all_drugs,1845,1845,,true
+2026-04-30,CO,Colorado,all_drugs,1846,1846,,true
 2026-04-30,CO,Colorado,opioids,1254,1254,,true
 2026-04-30,CO,Colorado,synthetic_opioids,1045,1045,,true
 2026-04-30,CO,Colorado,psychostimulants,894,894,,true
@@ -7711,7 +7759,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,CO,Colorado,heroin,22,22,,true
 2026-04-30,CO,Colorado,natural_semisynthetic_opioids,180,180,,true
 2026-04-30,CO,Colorado,methadone,107,107,,true
-2026-05-31,CO,Colorado,all_drugs,1848,1848,,true
+2026-05-31,CO,Colorado,all_drugs,1849,1849,,true
 2026-05-31,CO,Colorado,opioids,1256,1256,,true
 2026-05-31,CO,Colorado,synthetic_opioids,1048,1048,,true
 2026-05-31,CO,Colorado,psychostimulants,906,906,,true
@@ -7719,14 +7767,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,CO,Colorado,heroin,19,19,,true
 2026-05-31,CO,Colorado,natural_semisynthetic_opioids,186,186,,true
 2026-05-31,CO,Colorado,methadone,112,112,,true
-2026-06-30,CO,Colorado,all_drugs,1865,1865,,true
-2026-06-30,CO,Colorado,opioids,1282,1282,,true
-2026-06-30,CO,Colorado,synthetic_opioids,1060,1060,,true
-2026-06-30,CO,Colorado,psychostimulants,916,916,,true
+2026-06-30,CO,Colorado,all_drugs,1866,1866,,true
+2026-06-30,CO,Colorado,opioids,1283,1283,,true
+2026-06-30,CO,Colorado,synthetic_opioids,1061,1061,,true
+2026-06-30,CO,Colorado,psychostimulants,917,917,,true
 2026-06-30,CO,Colorado,cocaine,363,363,,true
 2026-06-30,CO,Colorado,heroin,21,21,,true
 2026-06-30,CO,Colorado,natural_semisynthetic_opioids,202,202,,true
 2026-06-30,CO,Colorado,methadone,112,112,,true
+2026-07-31,CO,Colorado,all_drugs,1878,1878,,true
+2026-07-31,CO,Colorado,opioids,1306,1306,,true
+2026-07-31,CO,Colorado,synthetic_opioids,1080,1080,,true
+2026-07-31,CO,Colorado,psychostimulants,919,919,,true
+2026-07-31,CO,Colorado,cocaine,366,366,,true
+2026-07-31,CO,Colorado,heroin,21,21,,true
+2026-07-31,CO,Colorado,natural_semisynthetic_opioids,203,203,,true
+2026-07-31,CO,Colorado,methadone,111,111,,true
 2015-01-31,CT,Connecticut,all_drugs,631,631,,false
 2015-01-31,CT,Connecticut,opioids,532,532,,false
 2015-01-31,CT,Connecticut,synthetic_opioids,96,96,,false
@@ -8785,7 +8841,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,CT,Connecticut,methadone,112,112,,false
 2026-01-31,CT,Connecticut,all_drugs,855,855,,true
 2026-01-31,CT,Connecticut,opioids,680,680,,true
-2026-01-31,CT,Connecticut,synthetic_opioids,580,580,,true
+2026-01-31,CT,Connecticut,synthetic_opioids,581,581,,true
 2026-01-31,CT,Connecticut,psychostimulants,60,60,,true
 2026-01-31,CT,Connecticut,cocaine,425,425,,true
 2026-01-31,CT,Connecticut,heroin,36,36,,true
@@ -8793,7 +8849,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,CT,Connecticut,methadone,116,116,,true
 2026-02-28,CT,Connecticut,all_drugs,826,826,,true
 2026-02-28,CT,Connecticut,opioids,653,653,,true
-2026-02-28,CT,Connecticut,synthetic_opioids,554,554,,true
+2026-02-28,CT,Connecticut,synthetic_opioids,555,555,,true
 2026-02-28,CT,Connecticut,psychostimulants,62,62,,true
 2026-02-28,CT,Connecticut,cocaine,422,422,,true
 2026-02-28,CT,Connecticut,heroin,28,28,,true
@@ -8801,7 +8857,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,CT,Connecticut,methadone,114,114,,true
 2026-03-31,CT,Connecticut,all_drugs,809,809,,true
 2026-03-31,CT,Connecticut,opioids,633,633,,true
-2026-03-31,CT,Connecticut,synthetic_opioids,534,534,,true
+2026-03-31,CT,Connecticut,synthetic_opioids,535,535,,true
 2026-03-31,CT,Connecticut,psychostimulants,62,62,,true
 2026-03-31,CT,Connecticut,cocaine,404,404,,true
 2026-03-31,CT,Connecticut,heroin,28,28,,true
@@ -8809,7 +8865,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,CT,Connecticut,methadone,109,109,,true
 2026-04-30,CT,Connecticut,all_drugs,804,804,,true
 2026-04-30,CT,Connecticut,opioids,631,631,,true
-2026-04-30,CT,Connecticut,synthetic_opioids,529,529,,true
+2026-04-30,CT,Connecticut,synthetic_opioids,530,530,,true
 2026-04-30,CT,Connecticut,psychostimulants,61,61,,true
 2026-04-30,CT,Connecticut,cocaine,404,404,,true
 2026-04-30,CT,Connecticut,heroin,26,26,,true
@@ -8817,20 +8873,28 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,CT,Connecticut,methadone,107,107,,true
 2026-05-31,CT,Connecticut,all_drugs,795,795,,true
 2026-05-31,CT,Connecticut,opioids,629,629,,true
-2026-05-31,CT,Connecticut,synthetic_opioids,525,525,,true
+2026-05-31,CT,Connecticut,synthetic_opioids,526,526,,true
 2026-05-31,CT,Connecticut,psychostimulants,58,58,,true
 2026-05-31,CT,Connecticut,cocaine,406,406,,true
 2026-05-31,CT,Connecticut,heroin,24,24,,true
 2026-05-31,CT,Connecticut,natural_semisynthetic_opioids,117,117,,true
 2026-05-31,CT,Connecticut,methadone,104,104,,true
-2026-06-30,CT,Connecticut,all_drugs,775,775,,true
-2026-06-30,CT,Connecticut,opioids,615,615,,true
-2026-06-30,CT,Connecticut,synthetic_opioids,515,515,,true
+2026-06-30,CT,Connecticut,all_drugs,777,777,,true
+2026-06-30,CT,Connecticut,opioids,617,617,,true
+2026-06-30,CT,Connecticut,synthetic_opioids,516,516,,true
 2026-06-30,CT,Connecticut,psychostimulants,52,52,,true
-2026-06-30,CT,Connecticut,cocaine,388,388,,true
+2026-06-30,CT,Connecticut,cocaine,389,389,,true
 2026-06-30,CT,Connecticut,heroin,22,22,,true
 2026-06-30,CT,Connecticut,natural_semisynthetic_opioids,106,106,,true
-2026-06-30,CT,Connecticut,methadone,108,108,,true
+2026-06-30,CT,Connecticut,methadone,110,110,,true
+2026-07-31,CT,Connecticut,all_drugs,815,815,,true
+2026-07-31,CT,Connecticut,opioids,649,649,,true
+2026-07-31,CT,Connecticut,synthetic_opioids,548,548,,true
+2026-07-31,CT,Connecticut,psychostimulants,56,56,,true
+2026-07-31,CT,Connecticut,cocaine,393,393,,true
+2026-07-31,CT,Connecticut,heroin,24,24,,true
+2026-07-31,CT,Connecticut,natural_semisynthetic_opioids,107,107,,true
+2026-07-31,CT,Connecticut,methadone,115,115,,true
 2015-01-31,DC,District of Columbia,all_drugs,113,114,,false
 2015-01-31,DC,District of Columbia,opioids,81,82,,false
 2015-01-31,DC,District of Columbia,synthetic_opioids,15,16,,false
@@ -9919,22 +9983,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,DC,District of Columbia,heroin,20,20,,true
 2026-04-30,DC,District of Columbia,natural_semisynthetic_opioids,15,15,,true
 2026-04-30,DC,District of Columbia,methadone,15,15,,true
-2026-05-31,DC,District of Columbia,all_drugs,318,318,,true
-2026-05-31,DC,District of Columbia,opioids,213,213,,true
+2026-05-31,DC,District of Columbia,all_drugs,319,319,,true
+2026-05-31,DC,District of Columbia,opioids,214,214,,true
 2026-05-31,DC,District of Columbia,synthetic_opioids,205,205,,true
 2026-05-31,DC,District of Columbia,psychostimulants,28,28,,true
-2026-05-31,DC,District of Columbia,cocaine,176,176,,true
-2026-05-31,DC,District of Columbia,heroin,21,22,,true
+2026-05-31,DC,District of Columbia,cocaine,177,177,,true
+2026-05-31,DC,District of Columbia,heroin,21,21,,true
 2026-05-31,DC,District of Columbia,natural_semisynthetic_opioids,16,16,,true
-2026-05-31,DC,District of Columbia,methadone,13,13,,true
-2026-06-30,DC,District of Columbia,all_drugs,320,321,,true
-2026-06-30,DC,District of Columbia,opioids,213,214,,true
-2026-06-30,DC,District of Columbia,synthetic_opioids,205,206,,true
-2026-06-30,DC,District of Columbia,psychostimulants,26,27,,true
-2026-06-30,DC,District of Columbia,cocaine,184,185,,true
-2026-06-30,DC,District of Columbia,heroin,23,24,,true
-2026-06-30,DC,District of Columbia,natural_semisynthetic_opioids,16,17,,true
-2026-06-30,DC,District of Columbia,methadone,14,15,,true
+2026-05-31,DC,District of Columbia,methadone,14,14,,true
+2026-06-30,DC,District of Columbia,all_drugs,322,322,,true
+2026-06-30,DC,District of Columbia,opioids,215,215,,true
+2026-06-30,DC,District of Columbia,synthetic_opioids,206,206,,true
+2026-06-30,DC,District of Columbia,psychostimulants,26,26,,true
+2026-06-30,DC,District of Columbia,cocaine,186,186,,true
+2026-06-30,DC,District of Columbia,heroin,23,23,,true
+2026-06-30,DC,District of Columbia,natural_semisynthetic_opioids,16,16,,true
+2026-06-30,DC,District of Columbia,methadone,15,15,,true
+2026-07-31,DC,District of Columbia,all_drugs,333,334,,true
+2026-07-31,DC,District of Columbia,opioids,218,218,,true
+2026-07-31,DC,District of Columbia,synthetic_opioids,209,209,,true
+2026-07-31,DC,District of Columbia,psychostimulants,26,27,,true
+2026-07-31,DC,District of Columbia,cocaine,192,193,,true
+2026-07-31,DC,District of Columbia,heroin,20,21,,true
+2026-07-31,DC,District of Columbia,natural_semisynthetic_opioids,14,14,,true
+2026-07-31,DC,District of Columbia,methadone,14,14,,true
 2015-01-31,DE,Delaware,all_drugs,210,210,,false
 2015-01-31,DE,Delaware,opioids,,,low_quality,false
 2015-01-31,DE,Delaware,synthetic_opioids,,,low_quality,false
@@ -11031,14 +11103,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,DE,Delaware,heroin,11,11,,true
 2026-05-31,DE,Delaware,natural_semisynthetic_opioids,26,26,,true
 2026-05-31,DE,Delaware,methadone,34,34,,true
-2026-06-30,DE,Delaware,all_drugs,240,240,,true
-2026-06-30,DE,Delaware,opioids,184,184,,true
+2026-06-30,DE,Delaware,all_drugs,241,241,,true
+2026-06-30,DE,Delaware,opioids,185,185,,true
 2026-06-30,DE,Delaware,synthetic_opioids,155,155,,true
 2026-06-30,DE,Delaware,psychostimulants,24,24,,true
-2026-06-30,DE,Delaware,cocaine,93,93,,true
+2026-06-30,DE,Delaware,cocaine,94,94,,true
 2026-06-30,DE,Delaware,heroin,10,10,,true
-2026-06-30,DE,Delaware,natural_semisynthetic_opioids,28,28,,true
+2026-06-30,DE,Delaware,natural_semisynthetic_opioids,29,29,,true
 2026-06-30,DE,Delaware,methadone,34,34,,true
+2026-07-31,DE,Delaware,all_drugs,227,227,,true
+2026-07-31,DE,Delaware,opioids,171,171,,true
+2026-07-31,DE,Delaware,synthetic_opioids,141,141,,true
+2026-07-31,DE,Delaware,psychostimulants,23,23,,true
+2026-07-31,DE,Delaware,cocaine,87,87,,true
+2026-07-31,DE,Delaware,heroin,,,suppressed,true
+2026-07-31,DE,Delaware,natural_semisynthetic_opioids,27,27,,true
+2026-07-31,DE,Delaware,methadone,33,33,,true
 2015-01-31,FL,Florida,all_drugs,2755,2755,,false
 2015-01-31,FL,Florida,opioids,,,low_quality,false
 2015-01-31,FL,Florida,synthetic_opioids,,,low_quality,false
@@ -12095,7 +12175,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,FL,Florida,heroin,27,27,,false
 2025-12-31,FL,Florida,natural_semisynthetic_opioids,503,503,,false
 2025-12-31,FL,Florida,methadone,134,134,,false
-2026-01-31,FL,Florida,all_drugs,4040,4040,,true
+2026-01-31,FL,Florida,all_drugs,4042,4042,,true
 2026-01-31,FL,Florida,opioids,,,low_quality,true
 2026-01-31,FL,Florida,synthetic_opioids,,,low_quality,true
 2026-01-31,FL,Florida,psychostimulants,,,low_quality,true
@@ -12103,7 +12183,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,FL,Florida,heroin,,,low_quality,true
 2026-01-31,FL,Florida,natural_semisynthetic_opioids,,,low_quality,true
 2026-01-31,FL,Florida,methadone,,,low_quality,true
-2026-02-28,FL,Florida,all_drugs,4048,4048,,true
+2026-02-28,FL,Florida,all_drugs,4050,4050,,true
 2026-02-28,FL,Florida,opioids,,,low_quality,true
 2026-02-28,FL,Florida,synthetic_opioids,,,low_quality,true
 2026-02-28,FL,Florida,psychostimulants,,,low_quality,true
@@ -12111,7 +12191,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,FL,Florida,heroin,,,low_quality,true
 2026-02-28,FL,Florida,natural_semisynthetic_opioids,,,low_quality,true
 2026-02-28,FL,Florida,methadone,,,low_quality,true
-2026-03-31,FL,Florida,all_drugs,4000,4000,,true
+2026-03-31,FL,Florida,all_drugs,4005,4005,,true
 2026-03-31,FL,Florida,opioids,,,low_quality,true
 2026-03-31,FL,Florida,synthetic_opioids,,,low_quality,true
 2026-03-31,FL,Florida,psychostimulants,,,low_quality,true
@@ -12119,30 +12199,38 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,FL,Florida,heroin,,,low_quality,true
 2026-03-31,FL,Florida,natural_semisynthetic_opioids,,,low_quality,true
 2026-03-31,FL,Florida,methadone,,,low_quality,true
-2026-04-30,FL,Florida,all_drugs,4005,4005,,true
-2026-04-30,FL,Florida,opioids,2270,2270,,true
-2026-04-30,FL,Florida,synthetic_opioids,1808,1808,,true
-2026-04-30,FL,Florida,psychostimulants,1083,1084,,true
-2026-04-30,FL,Florida,cocaine,1267,1267,,true
-2026-04-30,FL,Florida,heroin,18,19,,true
-2026-04-30,FL,Florida,natural_semisynthetic_opioids,573,573,,true
-2026-04-30,FL,Florida,methadone,140,140,,true
-2026-05-31,FL,Florida,all_drugs,3993,4005,,true
-2026-05-31,FL,Florida,opioids,2272,2278,,true
-2026-05-31,FL,Florida,synthetic_opioids,1779,1784,,true
-2026-05-31,FL,Florida,psychostimulants,1075,1080,,true
-2026-05-31,FL,Florida,cocaine,1245,1248,,true
+2026-04-30,FL,Florida,all_drugs,4012,4012,,true
+2026-04-30,FL,Florida,opioids,,,low_quality,true
+2026-04-30,FL,Florida,synthetic_opioids,,,low_quality,true
+2026-04-30,FL,Florida,psychostimulants,,,low_quality,true
+2026-04-30,FL,Florida,cocaine,,,low_quality,true
+2026-04-30,FL,Florida,heroin,,,low_quality,true
+2026-04-30,FL,Florida,natural_semisynthetic_opioids,,,low_quality,true
+2026-04-30,FL,Florida,methadone,,,low_quality,true
+2026-05-31,FL,Florida,all_drugs,4007,4009,,true
+2026-05-31,FL,Florida,opioids,2280,2280,,true
+2026-05-31,FL,Florida,synthetic_opioids,1785,1786,,true
+2026-05-31,FL,Florida,psychostimulants,1078,1080,,true
+2026-05-31,FL,Florida,cocaine,1248,1248,,true
 2026-05-31,FL,Florida,heroin,18,19,,true
-2026-05-31,FL,Florida,natural_semisynthetic_opioids,609,611,,true
-2026-05-31,FL,Florida,methadone,139,140,,true
-2026-06-30,FL,Florida,all_drugs,3917,3950,,true
-2026-06-30,FL,Florida,opioids,2245,2262,,true
-2026-06-30,FL,Florida,synthetic_opioids,1733,1746,,true
-2026-06-30,FL,Florida,psychostimulants,1048,1059,,true
-2026-06-30,FL,Florida,cocaine,1193,1202,,true
-2026-06-30,FL,Florida,heroin,19,20,,true
-2026-06-30,FL,Florida,natural_semisynthetic_opioids,622,628,,true
-2026-06-30,FL,Florida,methadone,144,145,,true
+2026-05-31,FL,Florida,natural_semisynthetic_opioids,612,613,,true
+2026-05-31,FL,Florida,methadone,139,139,,true
+2026-06-30,FL,Florida,all_drugs,3937,3956,,true
+2026-06-30,FL,Florida,opioids,2257,2266,,true
+2026-06-30,FL,Florida,synthetic_opioids,1741,1748,,true
+2026-06-30,FL,Florida,psychostimulants,1052,1059,,true
+2026-06-30,FL,Florida,cocaine,1198,1203,,true
+2026-06-30,FL,Florida,heroin,20,21,,true
+2026-06-30,FL,Florida,natural_semisynthetic_opioids,626,629,,true
+2026-06-30,FL,Florida,methadone,145,146,,true
+2026-07-31,FL,Florida,all_drugs,3939,3980,,true
+2026-07-31,FL,Florida,opioids,2279,2301,,true
+2026-07-31,FL,Florida,synthetic_opioids,1743,1759,,true
+2026-07-31,FL,Florida,psychostimulants,1052,1065,,true
+2026-07-31,FL,Florida,cocaine,1189,1202,,true
+2026-07-31,FL,Florida,heroin,22,23,,true
+2026-07-31,FL,Florida,natural_semisynthetic_opioids,645,653,,true
+2026-07-31,FL,Florida,methadone,145,147,,true
 2015-01-31,GA,Georgia,all_drugs,1206,1207,,false
 2015-01-31,GA,Georgia,opioids,,,low_quality,false
 2015-01-31,GA,Georgia,synthetic_opioids,,,low_quality,false
@@ -13199,54 +13287,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,GA,Georgia,heroin,35,36,,false
 2025-12-31,GA,Georgia,natural_semisynthetic_opioids,244,248,,false
 2025-12-31,GA,Georgia,methadone,35,36,,false
-2026-01-31,GA,Georgia,all_drugs,1654,1672,,true
+2026-01-31,GA,Georgia,all_drugs,1655,1672,,true
 2026-01-31,GA,Georgia,opioids,919,929,,true
 2026-01-31,GA,Georgia,synthetic_opioids,739,747,,true
-2026-01-31,GA,Georgia,psychostimulants,625,633,,true
-2026-01-31,GA,Georgia,cocaine,453,459,,true
+2026-01-31,GA,Georgia,psychostimulants,625,632,,true
+2026-01-31,GA,Georgia,cocaine,453,458,,true
 2026-01-31,GA,Georgia,heroin,36,37,,true
 2026-01-31,GA,Georgia,natural_semisynthetic_opioids,249,252,,true
 2026-01-31,GA,Georgia,methadone,36,37,,true
-2026-02-28,GA,Georgia,all_drugs,1631,1650,,true
+2026-02-28,GA,Georgia,all_drugs,1632,1650,,true
 2026-02-28,GA,Georgia,opioids,895,905,,true
 2026-02-28,GA,Georgia,synthetic_opioids,718,726,,true
 2026-02-28,GA,Georgia,psychostimulants,624,633,,true
-2026-02-28,GA,Georgia,cocaine,455,461,,true
+2026-02-28,GA,Georgia,cocaine,455,460,,true
 2026-02-28,GA,Georgia,heroin,33,34,,true
 2026-02-28,GA,Georgia,natural_semisynthetic_opioids,233,236,,true
 2026-02-28,GA,Georgia,methadone,37,38,,true
-2026-03-31,GA,Georgia,all_drugs,1587,1608,,true
-2026-03-31,GA,Georgia,opioids,865,876,,true
-2026-03-31,GA,Georgia,synthetic_opioids,689,698,,true
+2026-03-31,GA,Georgia,all_drugs,1590,1609,,true
+2026-03-31,GA,Georgia,opioids,866,876,,true
+2026-03-31,GA,Georgia,synthetic_opioids,690,698,,true
 2026-03-31,GA,Georgia,psychostimulants,604,613,,true
-2026-03-31,GA,Georgia,cocaine,442,448,,true
+2026-03-31,GA,Georgia,cocaine,442,447,,true
 2026-03-31,GA,Georgia,heroin,34,35,,true
-2026-03-31,GA,Georgia,natural_semisynthetic_opioids,228,232,,true
+2026-03-31,GA,Georgia,natural_semisynthetic_opioids,229,233,,true
 2026-03-31,GA,Georgia,methadone,37,38,,true
-2026-04-30,GA,Georgia,all_drugs,1548,1571,,true
-2026-04-30,GA,Georgia,opioids,845,857,,true
-2026-04-30,GA,Georgia,synthetic_opioids,665,675,,true
-2026-04-30,GA,Georgia,psychostimulants,588,599,,true
-2026-04-30,GA,Georgia,cocaine,421,427,,true
+2026-04-30,GA,Georgia,all_drugs,1555,1575,,true
+2026-04-30,GA,Georgia,opioids,849,860,,true
+2026-04-30,GA,Georgia,synthetic_opioids,669,677,,true
+2026-04-30,GA,Georgia,psychostimulants,588,597,,true
+2026-04-30,GA,Georgia,cocaine,421,426,,true
 2026-04-30,GA,Georgia,heroin,35,36,,true
-2026-04-30,GA,Georgia,natural_semisynthetic_opioids,224,229,,true
+2026-04-30,GA,Georgia,natural_semisynthetic_opioids,225,229,,true
 2026-04-30,GA,Georgia,methadone,40,41,,true
-2026-05-31,GA,Georgia,all_drugs,1510,1536,,true
-2026-05-31,GA,Georgia,opioids,830,844,,true
-2026-05-31,GA,Georgia,synthetic_opioids,648,659,,true
-2026-05-31,GA,Georgia,psychostimulants,565,577,,true
-2026-05-31,GA,Georgia,cocaine,416,423,,true
+2026-05-31,GA,Georgia,all_drugs,1523,1545,,true
+2026-05-31,GA,Georgia,opioids,838,850,,true
+2026-05-31,GA,Georgia,synthetic_opioids,652,661,,true
+2026-05-31,GA,Georgia,psychostimulants,567,577,,true
+2026-05-31,GA,Georgia,cocaine,416,422,,true
 2026-05-31,GA,Georgia,heroin,33,34,,true
-2026-05-31,GA,Georgia,natural_semisynthetic_opioids,219,224,,true
-2026-05-31,GA,Georgia,methadone,37,38,,true
-2026-06-30,GA,Georgia,all_drugs,1496,1529,,true
-2026-06-30,GA,Georgia,opioids,814,831,,true
-2026-06-30,GA,Georgia,synthetic_opioids,626,639,,true
-2026-06-30,GA,Georgia,psychostimulants,545,559,,true
-2026-06-30,GA,Georgia,cocaine,422,432,,true
+2026-05-31,GA,Georgia,natural_semisynthetic_opioids,224,228,,true
+2026-05-31,GA,Georgia,methadone,38,39,,true
+2026-06-30,GA,Georgia,all_drugs,1521,1547,,true
+2026-06-30,GA,Georgia,opioids,828,841,,true
+2026-06-30,GA,Georgia,synthetic_opioids,632,642,,true
+2026-06-30,GA,Georgia,psychostimulants,551,562,,true
+2026-06-30,GA,Georgia,cocaine,424,431,,true
 2026-06-30,GA,Georgia,heroin,29,30,,true
-2026-06-30,GA,Georgia,natural_semisynthetic_opioids,225,231,,true
-2026-06-30,GA,Georgia,methadone,33,34,,true
+2026-06-30,GA,Georgia,natural_semisynthetic_opioids,235,240,,true
+2026-06-30,GA,Georgia,methadone,34,35,,true
+2026-07-31,GA,Georgia,all_drugs,1487,1522,,true
+2026-07-31,GA,Georgia,opioids,808,826,,true
+2026-07-31,GA,Georgia,synthetic_opioids,620,634,,true
+2026-07-31,GA,Georgia,psychostimulants,543,558,,true
+2026-07-31,GA,Georgia,cocaine,421,432,,true
+2026-07-31,GA,Georgia,heroin,26,27,,true
+2026-07-31,GA,Georgia,natural_semisynthetic_opioids,224,231,,true
+2026-07-31,GA,Georgia,methadone,31,32,,true
 2015-01-31,HI,Hawaii,all_drugs,157,157,,false
 2015-01-31,HI,Hawaii,opioids,,,low_quality,false
 2015-01-31,HI,Hawaii,synthetic_opioids,,,low_quality,false
@@ -14314,7 +14410,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,HI,Hawaii,all_drugs,307,307,,true
 2026-02-28,HI,Hawaii,opioids,90,90,,true
 2026-02-28,HI,Hawaii,synthetic_opioids,77,77,,true
-2026-02-28,HI,Hawaii,psychostimulants,208,209,,true
+2026-02-28,HI,Hawaii,psychostimulants,208,208,,true
 2026-02-28,HI,Hawaii,cocaine,29,29,,true
 2026-02-28,HI,Hawaii,heroin,,,suppressed,true
 2026-02-28,HI,Hawaii,natural_semisynthetic_opioids,12,12,,true
@@ -14327,15 +14423,15 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,HI,Hawaii,heroin,,,suppressed,true
 2026-03-31,HI,Hawaii,natural_semisynthetic_opioids,11,12,,true
 2026-03-31,HI,Hawaii,methadone,,,suppressed,true
-2026-04-30,HI,Hawaii,all_drugs,298,300,,true
+2026-04-30,HI,Hawaii,all_drugs,298,299,,true
 2026-04-30,HI,Hawaii,opioids,81,82,,true
 2026-04-30,HI,Hawaii,synthetic_opioids,66,67,,true
-2026-04-30,HI,Hawaii,psychostimulants,202,204,,true
+2026-04-30,HI,Hawaii,psychostimulants,202,203,,true
 2026-04-30,HI,Hawaii,cocaine,32,33,,true
 2026-04-30,HI,Hawaii,heroin,,,suppressed,true
 2026-04-30,HI,Hawaii,natural_semisynthetic_opioids,10,11,,true
 2026-04-30,HI,Hawaii,methadone,,,suppressed,true
-2026-05-31,HI,Hawaii,all_drugs,291,294,,true
+2026-05-31,HI,Hawaii,all_drugs,291,293,,true
 2026-05-31,HI,Hawaii,opioids,77,78,,true
 2026-05-31,HI,Hawaii,synthetic_opioids,63,64,,true
 2026-05-31,HI,Hawaii,psychostimulants,198,200,,true
@@ -14343,14 +14439,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,HI,Hawaii,heroin,,,suppressed,true
 2026-05-31,HI,Hawaii,natural_semisynthetic_opioids,10,11,,true
 2026-05-31,HI,Hawaii,methadone,,,suppressed,true
-2026-06-30,HI,Hawaii,all_drugs,284,291,,true
-2026-06-30,HI,Hawaii,opioids,73,75,,true
-2026-06-30,HI,Hawaii,synthetic_opioids,58,60,,true
-2026-06-30,HI,Hawaii,psychostimulants,196,201,,true
+2026-06-30,HI,Hawaii,all_drugs,289,292,,true
+2026-06-30,HI,Hawaii,opioids,75,76,,true
+2026-06-30,HI,Hawaii,synthetic_opioids,60,61,,true
+2026-06-30,HI,Hawaii,psychostimulants,201,203,,true
 2026-06-30,HI,Hawaii,cocaine,26,27,,true
 2026-06-30,HI,Hawaii,heroin,,,suppressed,true
 2026-06-30,HI,Hawaii,natural_semisynthetic_opioids,11,12,,true
 2026-06-30,HI,Hawaii,methadone,,10,suppressed,true
+2026-07-31,HI,Hawaii,all_drugs,272,279,,true
+2026-07-31,HI,Hawaii,opioids,75,77,,true
+2026-07-31,HI,Hawaii,synthetic_opioids,58,60,,true
+2026-07-31,HI,Hawaii,psychostimulants,190,196,,true
+2026-07-31,HI,Hawaii,cocaine,22,23,,true
+2026-07-31,HI,Hawaii,heroin,,,suppressed,true
+2026-07-31,HI,Hawaii,natural_semisynthetic_opioids,11,12,,true
+2026-07-31,HI,Hawaii,methadone,,10,suppressed,true
 2015-01-31,IA,Iowa,all_drugs,274,274,,false
 2015-01-31,IA,Iowa,opioids,165,165,,false
 2015-01-31,IA,Iowa,synthetic_opioids,30,30,,false
@@ -15417,44 +15521,52 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,IA,Iowa,methadone,,,suppressed,true
 2026-02-28,IA,Iowa,all_drugs,352,352,,true
 2026-02-28,IA,Iowa,opioids,119,119,,true
-2026-02-28,IA,Iowa,synthetic_opioids,71,71,,true
+2026-02-28,IA,Iowa,synthetic_opioids,70,70,,true
 2026-02-28,IA,Iowa,psychostimulants,188,188,,true
 2026-02-28,IA,Iowa,cocaine,37,37,,true
 2026-02-28,IA,Iowa,heroin,10,10,,true
-2026-02-28,IA,Iowa,natural_semisynthetic_opioids,50,50,,true
+2026-02-28,IA,Iowa,natural_semisynthetic_opioids,51,51,,true
 2026-02-28,IA,Iowa,methadone,,,suppressed,true
 2026-03-31,IA,Iowa,all_drugs,341,341,,true
 2026-03-31,IA,Iowa,opioids,111,111,,true
-2026-03-31,IA,Iowa,synthetic_opioids,60,60,,true
+2026-03-31,IA,Iowa,synthetic_opioids,59,59,,true
 2026-03-31,IA,Iowa,psychostimulants,177,177,,true
 2026-03-31,IA,Iowa,cocaine,35,35,,true
 2026-03-31,IA,Iowa,heroin,,,suppressed,true
-2026-03-31,IA,Iowa,natural_semisynthetic_opioids,52,52,,true
+2026-03-31,IA,Iowa,natural_semisynthetic_opioids,53,53,,true
 2026-03-31,IA,Iowa,methadone,,,suppressed,true
 2026-04-30,IA,Iowa,all_drugs,345,345,,true
 2026-04-30,IA,Iowa,opioids,113,113,,true
-2026-04-30,IA,Iowa,synthetic_opioids,65,65,,true
+2026-04-30,IA,Iowa,synthetic_opioids,64,64,,true
 2026-04-30,IA,Iowa,psychostimulants,182,182,,true
 2026-04-30,IA,Iowa,cocaine,39,39,,true
 2026-04-30,IA,Iowa,heroin,,,suppressed,true
-2026-04-30,IA,Iowa,natural_semisynthetic_opioids,49,49,,true
+2026-04-30,IA,Iowa,natural_semisynthetic_opioids,50,50,,true
 2026-04-30,IA,Iowa,methadone,,,suppressed,true
 2026-05-31,IA,Iowa,all_drugs,362,362,,true
 2026-05-31,IA,Iowa,opioids,128,128,,true
-2026-05-31,IA,Iowa,synthetic_opioids,75,75,,true
+2026-05-31,IA,Iowa,synthetic_opioids,74,74,,true
 2026-05-31,IA,Iowa,psychostimulants,186,186,,true
 2026-05-31,IA,Iowa,cocaine,45,45,,true
 2026-05-31,IA,Iowa,heroin,,,suppressed,true
-2026-05-31,IA,Iowa,natural_semisynthetic_opioids,53,53,,true
+2026-05-31,IA,Iowa,natural_semisynthetic_opioids,54,54,,true
 2026-05-31,IA,Iowa,methadone,,,suppressed,true
-2026-06-30,IA,Iowa,all_drugs,354,354,,true
+2026-06-30,IA,Iowa,all_drugs,355,355,,true
 2026-06-30,IA,Iowa,opioids,126,126,,true
-2026-06-30,IA,Iowa,synthetic_opioids,72,72,,true
+2026-06-30,IA,Iowa,synthetic_opioids,71,71,,true
 2026-06-30,IA,Iowa,psychostimulants,190,190,,true
 2026-06-30,IA,Iowa,cocaine,43,43,,true
 2026-06-30,IA,Iowa,heroin,,,suppressed,true
-2026-06-30,IA,Iowa,natural_semisynthetic_opioids,53,53,,true
+2026-06-30,IA,Iowa,natural_semisynthetic_opioids,54,54,,true
 2026-06-30,IA,Iowa,methadone,,,suppressed,true
+2026-07-31,IA,Iowa,all_drugs,352,352,,true
+2026-07-31,IA,Iowa,opioids,129,129,,true
+2026-07-31,IA,Iowa,synthetic_opioids,71,71,,true
+2026-07-31,IA,Iowa,psychostimulants,183,183,,true
+2026-07-31,IA,Iowa,cocaine,43,43,,true
+2026-07-31,IA,Iowa,heroin,,,suppressed,true
+2026-07-31,IA,Iowa,natural_semisynthetic_opioids,55,55,,true
+2026-07-31,IA,Iowa,methadone,10,10,,true
 2015-01-31,ID,Idaho,all_drugs,209,209,,false
 2015-01-31,ID,Idaho,opioids,,,low_quality,false
 2015-01-31,ID,Idaho,synthetic_opioids,,,low_quality,false
@@ -16551,14 +16663,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,ID,Idaho,heroin,,,suppressed,true
 2026-05-31,ID,Idaho,natural_semisynthetic_opioids,71,71,,true
 2026-05-31,ID,Idaho,methadone,,,suppressed,true
-2026-06-30,ID,Idaho,all_drugs,269,271,,true
-2026-06-30,ID,Idaho,opioids,163,164,,true
+2026-06-30,ID,Idaho,all_drugs,270,271,,true
+2026-06-30,ID,Idaho,opioids,164,165,,true
 2026-06-30,ID,Idaho,synthetic_opioids,103,104,,true
 2026-06-30,ID,Idaho,psychostimulants,118,119,,true
 2026-06-30,ID,Idaho,cocaine,10,11,,true
 2026-06-30,ID,Idaho,heroin,,,suppressed,true
-2026-06-30,ID,Idaho,natural_semisynthetic_opioids,75,76,,true
+2026-06-30,ID,Idaho,natural_semisynthetic_opioids,76,77,,true
 2026-06-30,ID,Idaho,methadone,,,suppressed,true
+2026-07-31,ID,Idaho,all_drugs,269,273,,true
+2026-07-31,ID,Idaho,opioids,155,157,,true
+2026-07-31,ID,Idaho,synthetic_opioids,96,97,,true
+2026-07-31,ID,Idaho,psychostimulants,120,122,,true
+2026-07-31,ID,Idaho,cocaine,11,12,,true
+2026-07-31,ID,Idaho,heroin,,,suppressed,true
+2026-07-31,ID,Idaho,natural_semisynthetic_opioids,71,72,,true
+2026-07-31,ID,Idaho,methadone,,,suppressed,true
 2015-01-31,IL,Illinois,all_drugs,1652,1652,,false
 2015-01-31,IL,Illinois,opioids,,,low_quality,false
 2015-01-31,IL,Illinois,synthetic_opioids,,,low_quality,false
@@ -17615,54 +17735,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,IL,Illinois,heroin,242,243,,false
 2025-12-31,IL,Illinois,natural_semisynthetic_opioids,207,207,,false
 2025-12-31,IL,Illinois,methadone,144,144,,false
-2026-01-31,IL,Illinois,all_drugs,1936,1937,,true
-2026-01-31,IL,Illinois,opioids,1259,1260,,true
+2026-01-31,IL,Illinois,all_drugs,1937,1937,,true
+2026-01-31,IL,Illinois,opioids,1260,1260,,true
 2026-01-31,IL,Illinois,synthetic_opioids,1061,1062,,true
-2026-01-31,IL,Illinois,psychostimulants,335,336,,true
+2026-01-31,IL,Illinois,psychostimulants,335,335,,true
 2026-01-31,IL,Illinois,cocaine,841,842,,true
 2026-01-31,IL,Illinois,heroin,228,228,,true
-2026-01-31,IL,Illinois,natural_semisynthetic_opioids,205,205,,true
+2026-01-31,IL,Illinois,natural_semisynthetic_opioids,206,206,,true
 2026-01-31,IL,Illinois,methadone,134,134,,true
-2026-02-28,IL,Illinois,all_drugs,1937,1939,,true
-2026-02-28,IL,Illinois,opioids,1250,1251,,true
+2026-02-28,IL,Illinois,all_drugs,1938,1938,,true
+2026-02-28,IL,Illinois,opioids,1251,1251,,true
 2026-02-28,IL,Illinois,synthetic_opioids,1054,1055,,true
 2026-02-28,IL,Illinois,psychostimulants,330,331,,true
-2026-02-28,IL,Illinois,cocaine,865,866,,true
-2026-02-28,IL,Illinois,heroin,223,224,,true
-2026-02-28,IL,Illinois,natural_semisynthetic_opioids,200,200,,true
+2026-02-28,IL,Illinois,cocaine,865,865,,true
+2026-02-28,IL,Illinois,heroin,223,223,,true
+2026-02-28,IL,Illinois,natural_semisynthetic_opioids,201,201,,true
 2026-02-28,IL,Illinois,methadone,133,134,,true
-2026-03-31,IL,Illinois,all_drugs,1895,1899,,true
-2026-03-31,IL,Illinois,opioids,1224,1227,,true
-2026-03-31,IL,Illinois,synthetic_opioids,1022,1024,,true
+2026-03-31,IL,Illinois,all_drugs,1896,1898,,true
+2026-03-31,IL,Illinois,opioids,1225,1226,,true
+2026-03-31,IL,Illinois,synthetic_opioids,1022,1023,,true
 2026-03-31,IL,Illinois,psychostimulants,329,330,,true
-2026-03-31,IL,Illinois,cocaine,842,843,,true
+2026-03-31,IL,Illinois,cocaine,842,842,,true
 2026-03-31,IL,Illinois,heroin,213,214,,true
-2026-03-31,IL,Illinois,natural_semisynthetic_opioids,193,194,,true
+2026-03-31,IL,Illinois,natural_semisynthetic_opioids,194,195,,true
 2026-03-31,IL,Illinois,methadone,133,134,,true
-2026-04-30,IL,Illinois,all_drugs,1904,1910,,true
-2026-04-30,IL,Illinois,opioids,1233,1237,,true
-2026-04-30,IL,Illinois,synthetic_opioids,1019,1022,,true
-2026-04-30,IL,Illinois,psychostimulants,324,326,,true
-2026-04-30,IL,Illinois,cocaine,847,849,,true
+2026-04-30,IL,Illinois,all_drugs,1905,1909,,true
+2026-04-30,IL,Illinois,opioids,1234,1236,,true
+2026-04-30,IL,Illinois,synthetic_opioids,1019,1021,,true
+2026-04-30,IL,Illinois,psychostimulants,324,325,,true
+2026-04-30,IL,Illinois,cocaine,847,848,,true
 2026-04-30,IL,Illinois,heroin,212,213,,true
-2026-04-30,IL,Illinois,natural_semisynthetic_opioids,201,202,,true
+2026-04-30,IL,Illinois,natural_semisynthetic_opioids,202,203,,true
 2026-04-30,IL,Illinois,methadone,129,130,,true
-2026-05-31,IL,Illinois,all_drugs,1899,1912,,true
-2026-05-31,IL,Illinois,opioids,1228,1236,,true
-2026-05-31,IL,Illinois,synthetic_opioids,1018,1025,,true
-2026-05-31,IL,Illinois,psychostimulants,318,321,,true
-2026-05-31,IL,Illinois,cocaine,851,856,,true
+2026-05-31,IL,Illinois,all_drugs,1905,1913,,true
+2026-05-31,IL,Illinois,opioids,1232,1237,,true
+2026-05-31,IL,Illinois,synthetic_opioids,1021,1025,,true
+2026-05-31,IL,Illinois,psychostimulants,318,320,,true
+2026-05-31,IL,Illinois,cocaine,853,856,,true
 2026-05-31,IL,Illinois,heroin,204,206,,true
-2026-05-31,IL,Illinois,natural_semisynthetic_opioids,201,203,,true
+2026-05-31,IL,Illinois,natural_semisynthetic_opioids,203,204,,true
 2026-05-31,IL,Illinois,methadone,128,129,,true
-2026-06-30,IL,Illinois,all_drugs,1849,1871,,true
-2026-06-30,IL,Illinois,opioids,1186,1199,,true
-2026-06-30,IL,Illinois,synthetic_opioids,991,1002,,true
-2026-06-30,IL,Illinois,psychostimulants,315,320,,true
-2026-06-30,IL,Illinois,cocaine,833,842,,true
+2026-06-30,IL,Illinois,all_drugs,1857,1871,,true
+2026-06-30,IL,Illinois,opioids,1191,1199,,true
+2026-06-30,IL,Illinois,synthetic_opioids,995,1002,,true
+2026-06-30,IL,Illinois,psychostimulants,315,318,,true
+2026-06-30,IL,Illinois,cocaine,836,842,,true
 2026-06-30,IL,Illinois,heroin,193,195,,true
-2026-06-30,IL,Illinois,natural_semisynthetic_opioids,193,196,,true
-2026-06-30,IL,Illinois,methadone,118,120,,true
+2026-06-30,IL,Illinois,natural_semisynthetic_opioids,195,197,,true
+2026-06-30,IL,Illinois,methadone,118,119,,true
+2026-07-31,IL,Illinois,all_drugs,1843,1867,,true
+2026-07-31,IL,Illinois,opioids,1174,1188,,true
+2026-07-31,IL,Illinois,synthetic_opioids,984,996,,true
+2026-07-31,IL,Illinois,psychostimulants,315,320,,true
+2026-07-31,IL,Illinois,cocaine,828,839,,true
+2026-07-31,IL,Illinois,heroin,183,185,,true
+2026-07-31,IL,Illinois,natural_semisynthetic_opioids,195,198,,true
+2026-07-31,IL,Illinois,methadone,115,117,,true
 2015-01-31,IN,Indiana,all_drugs,1162,1162,,false
 2015-01-31,IN,Indiana,opioids,,,low_quality,false
 2015-01-31,IN,Indiana,synthetic_opioids,,,low_quality,false
@@ -18759,14 +18887,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,IN,Indiana,heroin,13,13,,true
 2026-05-31,IN,Indiana,natural_semisynthetic_opioids,116,116,,true
 2026-05-31,IN,Indiana,methadone,39,39,,true
-2026-06-30,IN,Indiana,all_drugs,1185,1185,,true
-2026-06-30,IN,Indiana,opioids,664,664,,true
-2026-06-30,IN,Indiana,synthetic_opioids,562,562,,true
-2026-06-30,IN,Indiana,psychostimulants,418,418,,true
-2026-06-30,IN,Indiana,cocaine,291,291,,true
+2026-06-30,IN,Indiana,all_drugs,1187,1187,,true
+2026-06-30,IN,Indiana,opioids,665,665,,true
+2026-06-30,IN,Indiana,synthetic_opioids,563,563,,true
+2026-06-30,IN,Indiana,psychostimulants,419,419,,true
+2026-06-30,IN,Indiana,cocaine,292,292,,true
 2026-06-30,IN,Indiana,heroin,14,14,,true
 2026-06-30,IN,Indiana,natural_semisynthetic_opioids,115,115,,true
 2026-06-30,IN,Indiana,methadone,37,37,,true
+2026-07-31,IN,Indiana,all_drugs,1143,1143,,true
+2026-07-31,IN,Indiana,opioids,629,629,,true
+2026-07-31,IN,Indiana,synthetic_opioids,527,527,,true
+2026-07-31,IN,Indiana,psychostimulants,406,406,,true
+2026-07-31,IN,Indiana,cocaine,286,286,,true
+2026-07-31,IN,Indiana,heroin,14,14,,true
+2026-07-31,IN,Indiana,natural_semisynthetic_opioids,112,112,,true
+2026-07-31,IN,Indiana,methadone,40,40,,true
 2015-01-31,KS,Kansas,all_drugs,312,312,,false
 2015-01-31,KS,Kansas,opioids,,,low_quality,false
 2015-01-31,KS,Kansas,synthetic_opioids,,,low_quality,false
@@ -19863,14 +19999,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,KS,Kansas,heroin,,,suppressed,true
 2026-05-31,KS,Kansas,natural_semisynthetic_opioids,51,51,,true
 2026-05-31,KS,Kansas,methadone,,,suppressed,true
-2026-06-30,KS,Kansas,all_drugs,461,462,,true
-2026-06-30,KS,Kansas,opioids,248,248,,true
-2026-06-30,KS,Kansas,synthetic_opioids,198,199,,true
-2026-06-30,KS,Kansas,psychostimulants,233,234,,true
+2026-06-30,KS,Kansas,all_drugs,463,463,,true
+2026-06-30,KS,Kansas,opioids,249,249,,true
+2026-06-30,KS,Kansas,synthetic_opioids,199,199,,true
+2026-06-30,KS,Kansas,psychostimulants,234,234,,true
 2026-06-30,KS,Kansas,cocaine,63,63,,true
 2026-06-30,KS,Kansas,heroin,,,suppressed,true
 2026-06-30,KS,Kansas,natural_semisynthetic_opioids,55,55,,true
 2026-06-30,KS,Kansas,methadone,,,suppressed,true
+2026-07-31,KS,Kansas,all_drugs,451,452,,true
+2026-07-31,KS,Kansas,opioids,239,240,,true
+2026-07-31,KS,Kansas,synthetic_opioids,182,183,,true
+2026-07-31,KS,Kansas,psychostimulants,220,221,,true
+2026-07-31,KS,Kansas,cocaine,59,60,,true
+2026-07-31,KS,Kansas,heroin,,,suppressed,true
+2026-07-31,KS,Kansas,natural_semisynthetic_opioids,60,61,,true
+2026-07-31,KS,Kansas,methadone,,,suppressed,true
 2015-01-31,KY,Kentucky,all_drugs,1101,1101,,false
 2015-01-31,KY,Kentucky,opioids,,,low_quality,false
 2015-01-31,KY,Kentucky,synthetic_opioids,,,low_quality,false
@@ -20959,22 +21103,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,KY,Kentucky,heroin,20,20,,true
 2026-04-30,KY,Kentucky,natural_semisynthetic_opioids,169,169,,true
 2026-04-30,KY,Kentucky,methadone,61,61,,true
-2026-05-31,KY,Kentucky,all_drugs,1037,1037,,true
-2026-05-31,KY,Kentucky,opioids,617,617,,true
-2026-05-31,KY,Kentucky,synthetic_opioids,464,464,,true
+2026-05-31,KY,Kentucky,all_drugs,1038,1038,,true
+2026-05-31,KY,Kentucky,opioids,618,618,,true
+2026-05-31,KY,Kentucky,synthetic_opioids,465,465,,true
 2026-05-31,KY,Kentucky,psychostimulants,505,505,,true
 2026-05-31,KY,Kentucky,cocaine,141,141,,true
 2026-05-31,KY,Kentucky,heroin,18,18,,true
 2026-05-31,KY,Kentucky,natural_semisynthetic_opioids,151,151,,true
 2026-05-31,KY,Kentucky,methadone,67,67,,true
-2026-06-30,KY,Kentucky,all_drugs,1008,1008,,true
-2026-06-30,KY,Kentucky,opioids,602,602,,true
-2026-06-30,KY,Kentucky,synthetic_opioids,444,444,,true
-2026-06-30,KY,Kentucky,psychostimulants,500,500,,true
-2026-06-30,KY,Kentucky,cocaine,128,128,,true
+2026-06-30,KY,Kentucky,all_drugs,1012,1012,,true
+2026-06-30,KY,Kentucky,opioids,604,604,,true
+2026-06-30,KY,Kentucky,synthetic_opioids,445,445,,true
+2026-06-30,KY,Kentucky,psychostimulants,501,501,,true
+2026-06-30,KY,Kentucky,cocaine,129,129,,true
 2026-06-30,KY,Kentucky,heroin,16,16,,true
-2026-06-30,KY,Kentucky,natural_semisynthetic_opioids,151,151,,true
+2026-06-30,KY,Kentucky,natural_semisynthetic_opioids,152,152,,true
 2026-06-30,KY,Kentucky,methadone,67,67,,true
+2026-07-31,KY,Kentucky,all_drugs,1006,1006,,true
+2026-07-31,KY,Kentucky,opioids,594,594,,true
+2026-07-31,KY,Kentucky,synthetic_opioids,427,427,,true
+2026-07-31,KY,Kentucky,psychostimulants,498,498,,true
+2026-07-31,KY,Kentucky,cocaine,131,131,,true
+2026-07-31,KY,Kentucky,heroin,15,15,,true
+2026-07-31,KY,Kentucky,natural_semisynthetic_opioids,162,162,,true
+2026-07-31,KY,Kentucky,methadone,68,68,,true
 2015-01-31,LA,Louisiana,all_drugs,782,782,,false
 2015-02-28,LA,Louisiana,all_drugs,785,785,,false
 2015-03-31,LA,Louisiana,all_drugs,784,784,,false
@@ -21111,8 +21263,9 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,LA,Louisiana,all_drugs,1232,1232,,true
 2026-03-31,LA,Louisiana,all_drugs,1195,1195,,true
 2026-04-30,LA,Louisiana,all_drugs,1187,1187,,true
-2026-05-31,LA,Louisiana,all_drugs,1168,1168,,true
-2026-06-30,LA,Louisiana,all_drugs,1157,1157,,true
+2026-05-31,LA,Louisiana,all_drugs,1170,1170,,true
+2026-06-30,LA,Louisiana,all_drugs,1164,1164,,true
+2026-07-31,LA,Louisiana,all_drugs,1157,1157,,true
 2015-01-31,MA,Massachusetts,all_drugs,1296,1505,,false
 2015-01-31,MA,Massachusetts,opioids,,,low_quality,false
 2015-01-31,MA,Massachusetts,synthetic_opioids,,,low_quality,false
@@ -22217,6 +22370,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,MA,Massachusetts,heroin,35,35,,true
 2026-06-30,MA,Massachusetts,natural_semisynthetic_opioids,81,81,,true
 2026-06-30,MA,Massachusetts,methadone,155,155,,true
+2026-07-31,MA,Massachusetts,all_drugs,1292,1292,,true
+2026-07-31,MA,Massachusetts,opioids,907,907,,true
+2026-07-31,MA,Massachusetts,synthetic_opioids,798,798,,true
+2026-07-31,MA,Massachusetts,psychostimulants,136,136,,true
+2026-07-31,MA,Massachusetts,cocaine,769,769,,true
+2026-07-31,MA,Massachusetts,heroin,29,29,,true
+2026-07-31,MA,Massachusetts,natural_semisynthetic_opioids,78,78,,true
+2026-07-31,MA,Massachusetts,methadone,162,162,,true
 2015-01-31,MD,Maryland,all_drugs,1078,1078,,false
 2015-01-31,MD,Maryland,opioids,936,936,,false
 2015-01-31,MD,Maryland,synthetic_opioids,237,237,,false
@@ -23310,17 +23471,25 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,MD,Maryland,synthetic_opioids,862,862,,true
 2026-05-31,MD,Maryland,psychostimulants,77,77,,true
 2026-05-31,MD,Maryland,cocaine,603,603,,true
-2026-05-31,MD,Maryland,heroin,12,13,,true
+2026-05-31,MD,Maryland,heroin,12,12,,true
 2026-05-31,MD,Maryland,natural_semisynthetic_opioids,96,96,,true
 2026-05-31,MD,Maryland,methadone,188,188,,true
-2026-06-30,MD,Maryland,all_drugs,1293,1295,,true
-2026-06-30,MD,Maryland,opioids,1002,1003,,true
-2026-06-30,MD,Maryland,synthetic_opioids,854,855,,true
+2026-06-30,MD,Maryland,all_drugs,1294,1294,,true
+2026-06-30,MD,Maryland,opioids,1002,1002,,true
+2026-06-30,MD,Maryland,synthetic_opioids,854,854,,true
 2026-06-30,MD,Maryland,psychostimulants,79,80,,true
-2026-06-30,MD,Maryland,cocaine,587,588,,true
-2026-06-30,MD,Maryland,heroin,11,12,,true
-2026-06-30,MD,Maryland,natural_semisynthetic_opioids,101,102,,true
+2026-06-30,MD,Maryland,cocaine,587,587,,true
+2026-06-30,MD,Maryland,heroin,11,11,,true
+2026-06-30,MD,Maryland,natural_semisynthetic_opioids,101,101,,true
 2026-06-30,MD,Maryland,methadone,192,192,,true
+2026-07-31,MD,Maryland,all_drugs,1269,1272,,true
+2026-07-31,MD,Maryland,opioids,976,977,,true
+2026-07-31,MD,Maryland,synthetic_opioids,828,829,,true
+2026-07-31,MD,Maryland,psychostimulants,81,82,,true
+2026-07-31,MD,Maryland,cocaine,585,586,,true
+2026-07-31,MD,Maryland,heroin,,10,suppressed,true
+2026-07-31,MD,Maryland,natural_semisynthetic_opioids,98,99,,true
+2026-07-31,MD,Maryland,methadone,192,192,,true
 2015-01-31,ME,Maine,all_drugs,213,213,,false
 2015-01-31,ME,Maine,opioids,171,171,,false
 2015-01-31,ME,Maine,synthetic_opioids,59,59,,false
@@ -24417,14 +24586,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,ME,Maine,heroin,,,suppressed,true
 2026-05-31,ME,Maine,natural_semisynthetic_opioids,34,34,,true
 2026-05-31,ME,Maine,methadone,46,46,,true
-2026-06-30,ME,Maine,all_drugs,347,349,,true
-2026-06-30,ME,Maine,opioids,256,258,,true
-2026-06-30,ME,Maine,synthetic_opioids,207,208,,true
+2026-06-30,ME,Maine,all_drugs,347,348,,true
+2026-06-30,ME,Maine,opioids,256,256,,true
+2026-06-30,ME,Maine,synthetic_opioids,207,207,,true
 2026-06-30,ME,Maine,psychostimulants,106,107,,true
-2026-06-30,ME,Maine,cocaine,162,163,,true
+2026-06-30,ME,Maine,cocaine,162,162,,true
 2026-06-30,ME,Maine,heroin,,,suppressed,true
-2026-06-30,ME,Maine,natural_semisynthetic_opioids,35,36,,true
-2026-06-30,ME,Maine,methadone,47,48,,true
+2026-06-30,ME,Maine,natural_semisynthetic_opioids,35,35,,true
+2026-06-30,ME,Maine,methadone,47,47,,true
+2026-07-31,ME,Maine,all_drugs,347,350,,true
+2026-07-31,ME,Maine,opioids,260,262,,true
+2026-07-31,ME,Maine,synthetic_opioids,205,207,,true
+2026-07-31,ME,Maine,psychostimulants,103,104,,true
+2026-07-31,ME,Maine,cocaine,161,163,,true
+2026-07-31,ME,Maine,heroin,,,suppressed,true
+2026-07-31,ME,Maine,natural_semisynthetic_opioids,39,40,,true
+2026-07-31,ME,Maine,methadone,49,50,,true
 2015-01-31,MI,Michigan,all_drugs,1796,1796,,false
 2015-01-31,MI,Michigan,opioids,,,low_quality,false
 2015-01-31,MI,Michigan,synthetic_opioids,,,low_quality,false
@@ -25489,46 +25666,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,MI,Michigan,heroin,59,59,,true
 2026-01-31,MI,Michigan,natural_semisynthetic_opioids,223,223,,true
 2026-01-31,MI,Michigan,methadone,79,79,,true
-2026-02-28,MI,Michigan,all_drugs,1746,1746,,true
-2026-02-28,MI,Michigan,opioids,1142,1142,,true
-2026-02-28,MI,Michigan,synthetic_opioids,935,935,,true
+2026-02-28,MI,Michigan,all_drugs,1750,1750,,true
+2026-02-28,MI,Michigan,opioids,1144,1144,,true
+2026-02-28,MI,Michigan,synthetic_opioids,937,937,,true
 2026-02-28,MI,Michigan,psychostimulants,314,314,,true
-2026-02-28,MI,Michigan,cocaine,699,699,,true
+2026-02-28,MI,Michigan,cocaine,701,701,,true
 2026-02-28,MI,Michigan,heroin,55,55,,true
 2026-02-28,MI,Michigan,natural_semisynthetic_opioids,233,233,,true
 2026-02-28,MI,Michigan,methadone,80,80,,true
-2026-03-31,MI,Michigan,all_drugs,1748,1748,,true
-2026-03-31,MI,Michigan,opioids,1152,1152,,true
-2026-03-31,MI,Michigan,synthetic_opioids,944,944,,true
-2026-03-31,MI,Michigan,psychostimulants,314,315,,true
-2026-03-31,MI,Michigan,cocaine,704,704,,true
+2026-03-31,MI,Michigan,all_drugs,1755,1755,,true
+2026-03-31,MI,Michigan,opioids,1157,1157,,true
+2026-03-31,MI,Michigan,synthetic_opioids,949,949,,true
+2026-03-31,MI,Michigan,psychostimulants,315,315,,true
+2026-03-31,MI,Michigan,cocaine,708,708,,true
 2026-03-31,MI,Michigan,heroin,53,53,,true
 2026-03-31,MI,Michigan,natural_semisynthetic_opioids,234,234,,true
 2026-03-31,MI,Michigan,methadone,80,81,,true
-2026-04-30,MI,Michigan,all_drugs,1737,1740,,true
-2026-04-30,MI,Michigan,opioids,1149,1150,,true
-2026-04-30,MI,Michigan,synthetic_opioids,942,943,,true
-2026-04-30,MI,Michigan,psychostimulants,300,301,,true
-2026-04-30,MI,Michigan,cocaine,706,706,,true
-2026-04-30,MI,Michigan,heroin,49,50,,true
-2026-04-30,MI,Michigan,natural_semisynthetic_opioids,230,231,,true
-2026-04-30,MI,Michigan,methadone,79,80,,true
-2026-05-31,MI,Michigan,all_drugs,1713,1722,,true
-2026-05-31,MI,Michigan,opioids,1133,1138,,true
-2026-05-31,MI,Michigan,synthetic_opioids,930,934,,true
-2026-05-31,MI,Michigan,psychostimulants,294,296,,true
-2026-05-31,MI,Michigan,cocaine,687,690,,true
+2026-04-30,MI,Michigan,all_drugs,1747,1747,,true
+2026-04-30,MI,Michigan,opioids,1156,1156,,true
+2026-04-30,MI,Michigan,synthetic_opioids,949,949,,true
+2026-04-30,MI,Michigan,psychostimulants,301,301,,true
+2026-04-30,MI,Michigan,cocaine,712,712,,true
+2026-04-30,MI,Michigan,heroin,49,49,,true
+2026-04-30,MI,Michigan,natural_semisynthetic_opioids,230,230,,true
+2026-04-30,MI,Michigan,methadone,79,79,,true
+2026-05-31,MI,Michigan,all_drugs,1725,1728,,true
+2026-05-31,MI,Michigan,opioids,1142,1144,,true
+2026-05-31,MI,Michigan,synthetic_opioids,939,941,,true
+2026-05-31,MI,Michigan,psychostimulants,295,296,,true
+2026-05-31,MI,Michigan,cocaine,693,694,,true
 2026-05-31,MI,Michigan,heroin,48,49,,true
-2026-05-31,MI,Michigan,natural_semisynthetic_opioids,225,227,,true
-2026-05-31,MI,Michigan,methadone,79,80,,true
-2026-06-30,MI,Michigan,all_drugs,1670,1690,,true
-2026-06-30,MI,Michigan,opioids,1098,1110,,true
-2026-06-30,MI,Michigan,synthetic_opioids,893,903,,true
-2026-06-30,MI,Michigan,psychostimulants,293,298,,true
-2026-06-30,MI,Michigan,cocaine,663,671,,true
+2026-05-31,MI,Michigan,natural_semisynthetic_opioids,225,226,,true
+2026-05-31,MI,Michigan,methadone,79,79,,true
+2026-06-30,MI,Michigan,all_drugs,1688,1700,,true
+2026-06-30,MI,Michigan,opioids,1111,1118,,true
+2026-06-30,MI,Michigan,synthetic_opioids,904,910,,true
+2026-06-30,MI,Michigan,psychostimulants,298,301,,true
+2026-06-30,MI,Michigan,cocaine,671,675,,true
 2026-06-30,MI,Michigan,heroin,47,48,,true
-2026-06-30,MI,Michigan,natural_semisynthetic_opioids,224,228,,true
-2026-06-30,MI,Michigan,methadone,75,76,,true
+2026-06-30,MI,Michigan,natural_semisynthetic_opioids,226,228,,true
+2026-06-30,MI,Michigan,methadone,76,77,,true
+2026-07-31,MI,Michigan,all_drugs,1671,1705,,true
+2026-07-31,MI,Michigan,opioids,1090,1111,,true
+2026-07-31,MI,Michigan,synthetic_opioids,882,899,,true
+2026-07-31,MI,Michigan,psychostimulants,291,298,,true
+2026-07-31,MI,Michigan,cocaine,659,673,,true
+2026-07-31,MI,Michigan,heroin,44,45,,true
+2026-07-31,MI,Michigan,natural_semisynthetic_opioids,229,235,,true
+2026-07-31,MI,Michigan,methadone,71,73,,true
 2015-01-31,MN,Minnesota,all_drugs,530,530,,false
 2015-01-31,MN,Minnesota,opioids,,,low_quality,false
 2015-01-31,MN,Minnesota,synthetic_opioids,,,low_quality,false
@@ -26593,46 +26778,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,MN,Minnesota,heroin,,,suppressed,true
 2026-01-31,MN,Minnesota,natural_semisynthetic_opioids,85,85,,true
 2026-01-31,MN,Minnesota,methadone,53,53,,true
-2026-02-28,MN,Minnesota,all_drugs,1008,1008,,true
-2026-02-28,MN,Minnesota,opioids,653,653,,true
-2026-02-28,MN,Minnesota,synthetic_opioids,559,559,,true
+2026-02-28,MN,Minnesota,all_drugs,1009,1009,,true
+2026-02-28,MN,Minnesota,opioids,654,654,,true
+2026-02-28,MN,Minnesota,synthetic_opioids,560,560,,true
 2026-02-28,MN,Minnesota,psychostimulants,425,425,,true
 2026-02-28,MN,Minnesota,cocaine,218,218,,true
 2026-02-28,MN,Minnesota,heroin,,,suppressed,true
 2026-02-28,MN,Minnesota,natural_semisynthetic_opioids,84,84,,true
 2026-02-28,MN,Minnesota,methadone,53,53,,true
-2026-03-31,MN,Minnesota,all_drugs,991,991,,true
-2026-03-31,MN,Minnesota,opioids,639,639,,true
-2026-03-31,MN,Minnesota,synthetic_opioids,547,547,,true
+2026-03-31,MN,Minnesota,all_drugs,992,992,,true
+2026-03-31,MN,Minnesota,opioids,640,640,,true
+2026-03-31,MN,Minnesota,synthetic_opioids,548,548,,true
 2026-03-31,MN,Minnesota,psychostimulants,414,414,,true
 2026-03-31,MN,Minnesota,cocaine,216,216,,true
 2026-03-31,MN,Minnesota,heroin,,,suppressed,true
 2026-03-31,MN,Minnesota,natural_semisynthetic_opioids,76,76,,true
 2026-03-31,MN,Minnesota,methadone,56,56,,true
-2026-04-30,MN,Minnesota,all_drugs,974,974,,true
-2026-04-30,MN,Minnesota,opioids,622,622,,true
-2026-04-30,MN,Minnesota,synthetic_opioids,530,530,,true
+2026-04-30,MN,Minnesota,all_drugs,975,975,,true
+2026-04-30,MN,Minnesota,opioids,623,623,,true
+2026-04-30,MN,Minnesota,synthetic_opioids,531,531,,true
 2026-04-30,MN,Minnesota,psychostimulants,418,418,,true
 2026-04-30,MN,Minnesota,cocaine,214,214,,true
 2026-04-30,MN,Minnesota,heroin,,,suppressed,true
 2026-04-30,MN,Minnesota,natural_semisynthetic_opioids,78,78,,true
 2026-04-30,MN,Minnesota,methadone,56,56,,true
-2026-05-31,MN,Minnesota,all_drugs,981,981,,true
-2026-05-31,MN,Minnesota,opioids,633,633,,true
-2026-05-31,MN,Minnesota,synthetic_opioids,533,533,,true
+2026-05-31,MN,Minnesota,all_drugs,983,983,,true
+2026-05-31,MN,Minnesota,opioids,635,635,,true
+2026-05-31,MN,Minnesota,synthetic_opioids,535,535,,true
 2026-05-31,MN,Minnesota,psychostimulants,419,419,,true
-2026-05-31,MN,Minnesota,cocaine,211,211,,true
+2026-05-31,MN,Minnesota,cocaine,212,212,,true
 2026-05-31,MN,Minnesota,heroin,,,suppressed,true
 2026-05-31,MN,Minnesota,natural_semisynthetic_opioids,87,87,,true
 2026-05-31,MN,Minnesota,methadone,57,57,,true
-2026-06-30,MN,Minnesota,all_drugs,948,948,,true
-2026-06-30,MN,Minnesota,opioids,615,615,,true
-2026-06-30,MN,Minnesota,synthetic_opioids,514,514,,true
-2026-06-30,MN,Minnesota,psychostimulants,405,405,,true
-2026-06-30,MN,Minnesota,cocaine,197,197,,true
+2026-06-30,MN,Minnesota,all_drugs,951,951,,true
+2026-06-30,MN,Minnesota,opioids,617,617,,true
+2026-06-30,MN,Minnesota,synthetic_opioids,516,516,,true
+2026-06-30,MN,Minnesota,psychostimulants,406,406,,true
+2026-06-30,MN,Minnesota,cocaine,198,198,,true
 2026-06-30,MN,Minnesota,heroin,,,suppressed,true
 2026-06-30,MN,Minnesota,natural_semisynthetic_opioids,90,90,,true
 2026-06-30,MN,Minnesota,methadone,57,57,,true
+2026-07-31,MN,Minnesota,all_drugs,960,960,,true
+2026-07-31,MN,Minnesota,opioids,626,626,,true
+2026-07-31,MN,Minnesota,synthetic_opioids,523,523,,true
+2026-07-31,MN,Minnesota,psychostimulants,416,416,,true
+2026-07-31,MN,Minnesota,cocaine,201,201,,true
+2026-07-31,MN,Minnesota,heroin,,,suppressed,true
+2026-07-31,MN,Minnesota,natural_semisynthetic_opioids,94,94,,true
+2026-07-31,MN,Minnesota,methadone,55,55,,true
 2015-01-31,MO,Missouri,all_drugs,1108,1108,,false
 2015-01-31,MO,Missouri,opioids,,,low_quality,false
 2015-01-31,MO,Missouri,synthetic_opioids,,,low_quality,false
@@ -27705,38 +27898,46 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,MO,Missouri,heroin,28,28,,true
 2026-02-28,MO,Missouri,natural_semisynthetic_opioids,139,139,,true
 2026-02-28,MO,Missouri,methadone,30,30,,true
-2026-03-31,MO,Missouri,all_drugs,1212,1212,,true
-2026-03-31,MO,Missouri,opioids,711,711,,true
-2026-03-31,MO,Missouri,synthetic_opioids,618,618,,true
+2026-03-31,MO,Missouri,all_drugs,1213,1213,,true
+2026-03-31,MO,Missouri,opioids,712,712,,true
+2026-03-31,MO,Missouri,synthetic_opioids,619,619,,true
 2026-03-31,MO,Missouri,psychostimulants,484,484,,true
-2026-03-31,MO,Missouri,cocaine,244,244,,true
+2026-03-31,MO,Missouri,cocaine,245,245,,true
 2026-03-31,MO,Missouri,heroin,26,26,,true
 2026-03-31,MO,Missouri,natural_semisynthetic_opioids,146,146,,true
 2026-03-31,MO,Missouri,methadone,32,32,,true
-2026-04-30,MO,Missouri,all_drugs,1210,1210,,true
-2026-04-30,MO,Missouri,opioids,708,708,,true
-2026-04-30,MO,Missouri,synthetic_opioids,611,611,,true
+2026-04-30,MO,Missouri,all_drugs,1212,1212,,true
+2026-04-30,MO,Missouri,opioids,709,709,,true
+2026-04-30,MO,Missouri,synthetic_opioids,612,612,,true
 2026-04-30,MO,Missouri,psychostimulants,485,485,,true
-2026-04-30,MO,Missouri,cocaine,242,242,,true
+2026-04-30,MO,Missouri,cocaine,243,243,,true
 2026-04-30,MO,Missouri,heroin,23,23,,true
 2026-04-30,MO,Missouri,natural_semisynthetic_opioids,147,147,,true
 2026-04-30,MO,Missouri,methadone,30,30,,true
-2026-05-31,MO,Missouri,all_drugs,1212,1212,,true
-2026-05-31,MO,Missouri,opioids,705,705,,true
-2026-05-31,MO,Missouri,synthetic_opioids,608,608,,true
+2026-05-31,MO,Missouri,all_drugs,1216,1216,,true
+2026-05-31,MO,Missouri,opioids,708,708,,true
+2026-05-31,MO,Missouri,synthetic_opioids,610,610,,true
 2026-05-31,MO,Missouri,psychostimulants,494,494,,true
-2026-05-31,MO,Missouri,cocaine,231,231,,true
+2026-05-31,MO,Missouri,cocaine,233,233,,true
 2026-05-31,MO,Missouri,heroin,24,24,,true
-2026-05-31,MO,Missouri,natural_semisynthetic_opioids,145,145,,true
+2026-05-31,MO,Missouri,natural_semisynthetic_opioids,146,146,,true
 2026-05-31,MO,Missouri,methadone,33,33,,true
-2026-06-30,MO,Missouri,all_drugs,1173,1173,,true
-2026-06-30,MO,Missouri,opioids,678,678,,true
-2026-06-30,MO,Missouri,synthetic_opioids,581,581,,true
-2026-06-30,MO,Missouri,psychostimulants,472,472,,true
-2026-06-30,MO,Missouri,cocaine,229,229,,true
+2026-06-30,MO,Missouri,all_drugs,1183,1183,,true
+2026-06-30,MO,Missouri,opioids,684,684,,true
+2026-06-30,MO,Missouri,synthetic_opioids,585,585,,true
+2026-06-30,MO,Missouri,psychostimulants,474,474,,true
+2026-06-30,MO,Missouri,cocaine,233,233,,true
 2026-06-30,MO,Missouri,heroin,20,20,,true
-2026-06-30,MO,Missouri,natural_semisynthetic_opioids,142,142,,true
+2026-06-30,MO,Missouri,natural_semisynthetic_opioids,144,144,,true
 2026-06-30,MO,Missouri,methadone,34,34,,true
+2026-07-31,MO,Missouri,all_drugs,1191,1191,,true
+2026-07-31,MO,Missouri,opioids,691,691,,true
+2026-07-31,MO,Missouri,synthetic_opioids,584,584,,true
+2026-07-31,MO,Missouri,psychostimulants,467,467,,true
+2026-07-31,MO,Missouri,cocaine,221,221,,true
+2026-07-31,MO,Missouri,heroin,21,21,,true
+2026-07-31,MO,Missouri,natural_semisynthetic_opioids,149,149,,true
+2026-07-31,MO,Missouri,methadone,37,37,,true
 2015-01-31,MS,Mississippi,all_drugs,302,302,,false
 2015-01-31,MS,Mississippi,opioids,,,low_quality,false
 2015-01-31,MS,Mississippi,synthetic_opioids,,,low_quality,false
@@ -28801,46 +29002,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,MS,Mississippi,heroin,,,suppressed,true
 2026-01-31,MS,Mississippi,natural_semisynthetic_opioids,67,67,,true
 2026-01-31,MS,Mississippi,methadone,,,suppressed,true
-2026-02-28,MS,Mississippi,all_drugs,421,422,,true
-2026-02-28,MS,Mississippi,opioids,229,230,,true
+2026-02-28,MS,Mississippi,all_drugs,422,422,,true
+2026-02-28,MS,Mississippi,opioids,229,229,,true
 2026-02-28,MS,Mississippi,synthetic_opioids,172,173,,true
 2026-02-28,MS,Mississippi,psychostimulants,168,169,,true
-2026-02-28,MS,Mississippi,cocaine,72,73,,true
+2026-02-28,MS,Mississippi,cocaine,72,72,,true
 2026-02-28,MS,Mississippi,heroin,,,suppressed,true
 2026-02-28,MS,Mississippi,natural_semisynthetic_opioids,65,65,,true
 2026-02-28,MS,Mississippi,methadone,,,suppressed,true
-2026-03-31,MS,Mississippi,all_drugs,413,416,,true
-2026-03-31,MS,Mississippi,opioids,223,225,,true
+2026-03-31,MS,Mississippi,all_drugs,414,416,,true
+2026-03-31,MS,Mississippi,opioids,223,224,,true
 2026-03-31,MS,Mississippi,synthetic_opioids,161,162,,true
-2026-03-31,MS,Mississippi,psychostimulants,162,164,,true
+2026-03-31,MS,Mississippi,psychostimulants,162,163,,true
 2026-03-31,MS,Mississippi,cocaine,67,68,,true
 2026-03-31,MS,Mississippi,heroin,,,suppressed,true
 2026-03-31,MS,Mississippi,natural_semisynthetic_opioids,70,71,,true
 2026-03-31,MS,Mississippi,methadone,,,suppressed,true
-2026-04-30,MS,Mississippi,all_drugs,415,418,,true
-2026-04-30,MS,Mississippi,opioids,226,228,,true
-2026-04-30,MS,Mississippi,synthetic_opioids,164,166,,true
-2026-04-30,MS,Mississippi,psychostimulants,160,162,,true
+2026-04-30,MS,Mississippi,all_drugs,416,418,,true
+2026-04-30,MS,Mississippi,opioids,226,227,,true
+2026-04-30,MS,Mississippi,synthetic_opioids,164,165,,true
+2026-04-30,MS,Mississippi,psychostimulants,160,161,,true
 2026-04-30,MS,Mississippi,cocaine,70,71,,true
 2026-04-30,MS,Mississippi,heroin,,,suppressed,true
 2026-04-30,MS,Mississippi,natural_semisynthetic_opioids,66,67,,true
 2026-04-30,MS,Mississippi,methadone,,,suppressed,true
-2026-05-31,MS,Mississippi,all_drugs,413,417,,true
-2026-05-31,MS,Mississippi,opioids,221,223,,true
-2026-05-31,MS,Mississippi,synthetic_opioids,157,159,,true
-2026-05-31,MS,Mississippi,psychostimulants,158,160,,true
-2026-05-31,MS,Mississippi,cocaine,70,71,,true
+2026-05-31,MS,Mississippi,all_drugs,415,418,,true
+2026-05-31,MS,Mississippi,opioids,222,224,,true
+2026-05-31,MS,Mississippi,synthetic_opioids,158,159,,true
+2026-05-31,MS,Mississippi,psychostimulants,159,161,,true
+2026-05-31,MS,Mississippi,cocaine,71,72,,true
 2026-05-31,MS,Mississippi,heroin,,,suppressed,true
 2026-05-31,MS,Mississippi,natural_semisynthetic_opioids,69,70,,true
 2026-05-31,MS,Mississippi,methadone,,,suppressed,true
-2026-06-30,MS,Mississippi,all_drugs,400,405,,true
-2026-06-30,MS,Mississippi,opioids,207,210,,true
-2026-06-30,MS,Mississippi,synthetic_opioids,147,149,,true
-2026-06-30,MS,Mississippi,psychostimulants,155,158,,true
-2026-06-30,MS,Mississippi,cocaine,65,66,,true
+2026-06-30,MS,Mississippi,all_drugs,402,406,,true
+2026-06-30,MS,Mississippi,opioids,208,210,,true
+2026-06-30,MS,Mississippi,synthetic_opioids,148,150,,true
+2026-06-30,MS,Mississippi,psychostimulants,156,158,,true
+2026-06-30,MS,Mississippi,cocaine,66,67,,true
 2026-06-30,MS,Mississippi,heroin,,,suppressed,true
 2026-06-30,MS,Mississippi,natural_semisynthetic_opioids,64,65,,true
 2026-06-30,MS,Mississippi,methadone,,,suppressed,true
+2026-07-31,MS,Mississippi,all_drugs,383,390,,true
+2026-07-31,MS,Mississippi,opioids,200,204,,true
+2026-07-31,MS,Mississippi,synthetic_opioids,139,142,,true
+2026-07-31,MS,Mississippi,psychostimulants,146,149,,true
+2026-07-31,MS,Mississippi,cocaine,63,65,,true
+2026-07-31,MS,Mississippi,heroin,,,suppressed,true
+2026-07-31,MS,Mississippi,natural_semisynthetic_opioids,63,65,,true
+2026-07-31,MS,Mississippi,methadone,,,suppressed,true
 2015-01-31,MT,Montana,all_drugs,121,123,,false
 2015-01-31,MT,Montana,opioids,,,low_quality,false
 2015-01-31,MT,Montana,synthetic_opioids,,,low_quality,false
@@ -29929,22 +30138,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,MT,Montana,heroin,0,0,,true
 2026-04-30,MT,Montana,natural_semisynthetic_opioids,19,19,,true
 2026-04-30,MT,Montana,methadone,10,10,,true
-2026-05-31,MT,Montana,all_drugs,165,165,,true
-2026-05-31,MT,Montana,opioids,92,92,,true
-2026-05-31,MT,Montana,synthetic_opioids,62,62,,true
-2026-05-31,MT,Montana,psychostimulants,77,77,,true
+2026-05-31,MT,Montana,all_drugs,166,166,,true
+2026-05-31,MT,Montana,opioids,93,93,,true
+2026-05-31,MT,Montana,synthetic_opioids,63,63,,true
+2026-05-31,MT,Montana,psychostimulants,78,78,,true
 2026-05-31,MT,Montana,cocaine,,,suppressed,true
 2026-05-31,MT,Montana,heroin,0,0,,true
 2026-05-31,MT,Montana,natural_semisynthetic_opioids,20,20,,true
 2026-05-31,MT,Montana,methadone,10,10,,true
-2026-06-30,MT,Montana,all_drugs,164,165,,true
-2026-06-30,MT,Montana,opioids,90,91,,true
-2026-06-30,MT,Montana,synthetic_opioids,61,62,,true
-2026-06-30,MT,Montana,psychostimulants,80,81,,true
+2026-06-30,MT,Montana,all_drugs,167,167,,true
+2026-06-30,MT,Montana,opioids,93,93,,true
+2026-06-30,MT,Montana,synthetic_opioids,62,62,,true
+2026-06-30,MT,Montana,psychostimulants,81,81,,true
 2026-06-30,MT,Montana,cocaine,,,suppressed,true
 2026-06-30,MT,Montana,heroin,0,0,,true
-2026-06-30,MT,Montana,natural_semisynthetic_opioids,23,24,,true
+2026-06-30,MT,Montana,natural_semisynthetic_opioids,25,25,,true
 2026-06-30,MT,Montana,methadone,,,suppressed,true
+2026-07-31,MT,Montana,all_drugs,169,170,,true
+2026-07-31,MT,Montana,opioids,91,92,,true
+2026-07-31,MT,Montana,synthetic_opioids,61,62,,true
+2026-07-31,MT,Montana,psychostimulants,82,83,,true
+2026-07-31,MT,Montana,cocaine,10,11,,true
+2026-07-31,MT,Montana,heroin,0,0,,true
+2026-07-31,MT,Montana,natural_semisynthetic_opioids,26,27,,true
+2026-07-31,MT,Montana,methadone,,,suppressed,true
 2015-01-31,NC,North Carolina,all_drugs,1359,1401,,false
 2015-01-31,NC,North Carolina,opioids,979,1009,,false
 2015-01-31,NC,North Carolina,synthetic_opioids,209,216,,false
@@ -31001,54 +31218,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,NC,North Carolina,heroin,21,22,,false
 2025-12-31,NC,North Carolina,natural_semisynthetic_opioids,274,280,,false
 2025-12-31,NC,North Carolina,methadone,118,121,,false
-2026-01-31,NC,North Carolina,all_drugs,2358,2416,,true
-2026-01-31,NC,North Carolina,opioids,1717,1759,,true
-2026-01-31,NC,North Carolina,synthetic_opioids,1502,1538,,true
-2026-01-31,NC,North Carolina,psychostimulants,717,736,,true
-2026-01-31,NC,North Carolina,cocaine,938,963,,true
-2026-01-31,NC,North Carolina,heroin,22,23,,true
-2026-01-31,NC,North Carolina,natural_semisynthetic_opioids,260,268,,true
-2026-01-31,NC,North Carolina,methadone,119,123,,true
-2026-02-28,NC,North Carolina,all_drugs,2328,2392,,true
-2026-02-28,NC,North Carolina,opioids,1690,1736,,true
-2026-02-28,NC,North Carolina,synthetic_opioids,1465,1504,,true
-2026-02-28,NC,North Carolina,psychostimulants,709,731,,true
-2026-02-28,NC,North Carolina,cocaine,935,962,,true
-2026-02-28,NC,North Carolina,heroin,21,22,,true
-2026-02-28,NC,North Carolina,natural_semisynthetic_opioids,262,271,,true
-2026-02-28,NC,North Carolina,methadone,120,125,,true
-2026-03-31,NC,North Carolina,all_drugs,2216,2293,,true
-2026-03-31,NC,North Carolina,opioids,1601,1655,,true
-2026-03-31,NC,North Carolina,synthetic_opioids,1382,1428,,true
-2026-03-31,NC,North Carolina,psychostimulants,688,715,,true
-2026-03-31,NC,North Carolina,cocaine,896,927,,true
-2026-03-31,NC,North Carolina,heroin,20,21,,true
-2026-03-31,NC,North Carolina,natural_semisynthetic_opioids,253,264,,true
-2026-03-31,NC,North Carolina,methadone,112,118,,true
-2026-04-30,NC,North Carolina,all_drugs,2112,2198,,true
-2026-04-30,NC,North Carolina,opioids,1509,1569,,true
-2026-04-30,NC,North Carolina,synthetic_opioids,1288,1337,,true
-2026-04-30,NC,North Carolina,psychostimulants,626,655,,true
-2026-04-30,NC,North Carolina,cocaine,881,917,,true
-2026-04-30,NC,North Carolina,heroin,18,19,,true
-2026-04-30,NC,North Carolina,natural_semisynthetic_opioids,248,261,,true
-2026-04-30,NC,North Carolina,methadone,101,106,,true
-2026-05-31,NC,North Carolina,all_drugs,2062,2159,,true
-2026-05-31,NC,North Carolina,opioids,1459,1525,,true
-2026-05-31,NC,North Carolina,synthetic_opioids,1233,1288,,true
-2026-05-31,NC,North Carolina,psychostimulants,634,667,,true
-2026-05-31,NC,North Carolina,cocaine,852,893,,true
-2026-05-31,NC,North Carolina,heroin,19,20,,true
-2026-05-31,NC,North Carolina,natural_semisynthetic_opioids,248,263,,true
-2026-05-31,NC,North Carolina,methadone,104,110,,true
-2026-06-30,NC,North Carolina,all_drugs,1974,2084,,true
-2026-06-30,NC,North Carolina,opioids,1393,1468,,true
-2026-06-30,NC,North Carolina,synthetic_opioids,1173,1235,,true
-2026-06-30,NC,North Carolina,psychostimulants,614,652,,true
-2026-06-30,NC,North Carolina,cocaine,813,860,,true
-2026-06-30,NC,North Carolina,heroin,17,18,,true
-2026-06-30,NC,North Carolina,natural_semisynthetic_opioids,246,263,,true
-2026-06-30,NC,North Carolina,methadone,94,100,,true
+2026-01-31,NC,North Carolina,all_drugs,2318,2395,,true
+2026-01-31,NC,North Carolina,opioids,1688,1743,,true
+2026-01-31,NC,North Carolina,synthetic_opioids,1480,1528,,true
+2026-01-31,NC,North Carolina,psychostimulants,700,726,,true
+2026-01-31,NC,North Carolina,cocaine,921,954,,true
+2026-01-31,NC,North Carolina,heroin,20,21,,true
+2026-01-31,NC,North Carolina,natural_semisynthetic_opioids,256,267,,true
+2026-01-31,NC,North Carolina,methadone,114,119,,true
+2026-02-28,NC,North Carolina,all_drugs,2288,2371,,true
+2026-02-28,NC,North Carolina,opioids,1661,1721,,true
+2026-02-28,NC,North Carolina,synthetic_opioids,1443,1493,,true
+2026-02-28,NC,North Carolina,psychostimulants,692,721,,true
+2026-02-28,NC,North Carolina,cocaine,918,953,,true
+2026-02-28,NC,North Carolina,heroin,19,20,,true
+2026-02-28,NC,North Carolina,natural_semisynthetic_opioids,258,270,,true
+2026-02-28,NC,North Carolina,methadone,115,121,,true
+2026-03-31,NC,North Carolina,all_drugs,2176,2272,,true
+2026-03-31,NC,North Carolina,opioids,1573,1641,,true
+2026-03-31,NC,North Carolina,synthetic_opioids,1361,1418,,true
+2026-03-31,NC,North Carolina,psychostimulants,672,705,,true
+2026-03-31,NC,North Carolina,cocaine,880,919,,true
+2026-03-31,NC,North Carolina,heroin,18,19,,true
+2026-03-31,NC,North Carolina,natural_semisynthetic_opioids,249,263,,true
+2026-03-31,NC,North Carolina,methadone,108,115,,true
+2026-04-30,NC,North Carolina,all_drugs,2077,2176,,true
+2026-04-30,NC,North Carolina,opioids,1485,1554,,true
+2026-04-30,NC,North Carolina,synthetic_opioids,1270,1327,,true
+2026-04-30,NC,North Carolina,psychostimulants,611,644,,true
+2026-04-30,NC,North Carolina,cocaine,867,909,,true
+2026-04-30,NC,North Carolina,heroin,16,17,,true
+2026-04-30,NC,North Carolina,natural_semisynthetic_opioids,246,261,,true
+2026-04-30,NC,North Carolina,methadone,98,104,,true
+2026-05-31,NC,North Carolina,all_drugs,2033,2138,,true
+2026-05-31,NC,North Carolina,opioids,1438,1510,,true
+2026-05-31,NC,North Carolina,synthetic_opioids,1218,1278,,true
+2026-05-31,NC,North Carolina,psychostimulants,620,656,,true
+2026-05-31,NC,North Carolina,cocaine,841,885,,true
+2026-05-31,NC,North Carolina,heroin,17,18,,true
+2026-05-31,NC,North Carolina,natural_semisynthetic_opioids,246,262,,true
+2026-05-31,NC,North Carolina,methadone,101,107,,true
+2026-06-30,NC,North Carolina,all_drugs,1955,2070,,true
+2026-06-30,NC,North Carolina,opioids,1377,1455,,true
+2026-06-30,NC,North Carolina,synthetic_opioids,1163,1227,,true
+2026-06-30,NC,North Carolina,psychostimulants,602,641,,true
+2026-06-30,NC,North Carolina,cocaine,809,858,,true
+2026-06-30,NC,North Carolina,heroin,15,16,,true
+2026-06-30,NC,North Carolina,natural_semisynthetic_opioids,244,262,,true
+2026-06-30,NC,North Carolina,methadone,91,98,,true
+2026-07-31,NC,North Carolina,all_drugs,1906,2045,,true
+2026-07-31,NC,North Carolina,opioids,1319,1412,,true
+2026-07-31,NC,North Carolina,synthetic_opioids,1105,1180,,true
+2026-07-31,NC,North Carolina,psychostimulants,602,651,,true
+2026-07-31,NC,North Carolina,cocaine,784,844,,true
+2026-07-31,NC,North Carolina,heroin,16,17,,true
+2026-07-31,NC,North Carolina,natural_semisynthetic_opioids,232,253,,true
+2026-07-31,NC,North Carolina,methadone,96,104,,true
 2015-01-31,ND,North Dakota,all_drugs,65,67,,false
 2015-01-31,ND,North Dakota,opioids,,,low_quality,false
 2015-01-31,ND,North Dakota,synthetic_opioids,,,low_quality,false
@@ -32153,6 +32378,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,ND,North Dakota,heroin,0,0,,true
 2026-06-30,ND,North Dakota,natural_semisynthetic_opioids,17,18,,true
 2026-06-30,ND,North Dakota,methadone,,,suppressed,true
+2026-07-31,ND,North Dakota,all_drugs,104,105,,true
+2026-07-31,ND,North Dakota,opioids,64,65,,true
+2026-07-31,ND,North Dakota,synthetic_opioids,36,37,,true
+2026-07-31,ND,North Dakota,psychostimulants,33,34,,true
+2026-07-31,ND,North Dakota,cocaine,,,suppressed,true
+2026-07-31,ND,North Dakota,heroin,0,0,,true
+2026-07-31,ND,North Dakota,natural_semisynthetic_opioids,20,21,,true
+2026-07-31,ND,North Dakota,methadone,10,11,,true
 2015-01-31,NE,Nebraska,all_drugs,121,121,,false
 2015-01-31,NE,Nebraska,opioids,,,low_quality,false
 2015-01-31,NE,Nebraska,synthetic_opioids,,,low_quality,false
@@ -33236,27 +33469,35 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,NE,Nebraska,all_drugs,168,168,,true
 2026-04-30,NE,Nebraska,opioids,70,70,,true
 2026-04-30,NE,Nebraska,synthetic_opioids,33,33,,true
-2026-04-30,NE,Nebraska,psychostimulants,51,52,,true
+2026-04-30,NE,Nebraska,psychostimulants,51,51,,true
 2026-04-30,NE,Nebraska,cocaine,15,15,,true
 2026-04-30,NE,Nebraska,heroin,0,0,,true
 2026-04-30,NE,Nebraska,natural_semisynthetic_opioids,32,32,,true
 2026-04-30,NE,Nebraska,methadone,12,12,,true
-2026-05-31,NE,Nebraska,all_drugs,168,169,,true
-2026-05-31,NE,Nebraska,opioids,69,70,,true
-2026-05-31,NE,Nebraska,synthetic_opioids,32,33,,true
-2026-05-31,NE,Nebraska,psychostimulants,53,54,,true
-2026-05-31,NE,Nebraska,cocaine,14,15,,true
+2026-05-31,NE,Nebraska,all_drugs,168,168,,true
+2026-05-31,NE,Nebraska,opioids,69,69,,true
+2026-05-31,NE,Nebraska,synthetic_opioids,32,32,,true
+2026-05-31,NE,Nebraska,psychostimulants,53,53,,true
+2026-05-31,NE,Nebraska,cocaine,14,14,,true
 2026-05-31,NE,Nebraska,heroin,0,0,,true
-2026-05-31,NE,Nebraska,natural_semisynthetic_opioids,30,31,,true
+2026-05-31,NE,Nebraska,natural_semisynthetic_opioids,30,30,,true
 2026-05-31,NE,Nebraska,methadone,13,13,,true
-2026-06-30,NE,Nebraska,all_drugs,169,171,,true
-2026-06-30,NE,Nebraska,opioids,67,68,,true
-2026-06-30,NE,Nebraska,synthetic_opioids,28,29,,true
+2026-06-30,NE,Nebraska,all_drugs,170,171,,true
+2026-06-30,NE,Nebraska,opioids,67,67,,true
+2026-06-30,NE,Nebraska,synthetic_opioids,28,28,,true
 2026-06-30,NE,Nebraska,psychostimulants,51,52,,true
-2026-06-30,NE,Nebraska,cocaine,17,18,,true
+2026-06-30,NE,Nebraska,cocaine,17,17,,true
 2026-06-30,NE,Nebraska,heroin,0,0,,true
-2026-06-30,NE,Nebraska,natural_semisynthetic_opioids,30,31,,true
-2026-06-30,NE,Nebraska,methadone,13,14,,true
+2026-06-30,NE,Nebraska,natural_semisynthetic_opioids,30,30,,true
+2026-06-30,NE,Nebraska,methadone,13,13,,true
+2026-07-31,NE,Nebraska,all_drugs,171,172,,true
+2026-07-31,NE,Nebraska,opioids,69,70,,true
+2026-07-31,NE,Nebraska,synthetic_opioids,29,30,,true
+2026-07-31,NE,Nebraska,psychostimulants,51,52,,true
+2026-07-31,NE,Nebraska,cocaine,17,18,,true
+2026-07-31,NE,Nebraska,heroin,0,0,,true
+2026-07-31,NE,Nebraska,natural_semisynthetic_opioids,31,32,,true
+2026-07-31,NE,Nebraska,methadone,13,14,,true
 2015-01-31,NH,New Hampshire,all_drugs,350,350,,false
 2015-01-31,NH,New Hampshire,opioids,317,317,,false
 2015-01-31,NH,New Hampshire,synthetic_opioids,171,171,,false
@@ -34313,7 +34554,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,NH,New Hampshire,heroin,,,suppressed,false
 2025-12-31,NH,New Hampshire,natural_semisynthetic_opioids,18,18,,false
 2025-12-31,NH,New Hampshire,methadone,13,13,,false
-2026-01-31,NH,New Hampshire,all_drugs,267,267,,true
+2026-01-31,NH,New Hampshire,all_drugs,268,268,,true
 2026-01-31,NH,New Hampshire,opioids,197,197,,true
 2026-01-31,NH,New Hampshire,synthetic_opioids,177,177,,true
 2026-01-31,NH,New Hampshire,psychostimulants,48,48,,true
@@ -34321,7 +34562,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,NH,New Hampshire,heroin,,,suppressed,true
 2026-01-31,NH,New Hampshire,natural_semisynthetic_opioids,19,19,,true
 2026-01-31,NH,New Hampshire,methadone,13,13,,true
-2026-02-28,NH,New Hampshire,all_drugs,256,256,,true
+2026-02-28,NH,New Hampshire,all_drugs,257,257,,true
 2026-02-28,NH,New Hampshire,opioids,188,188,,true
 2026-02-28,NH,New Hampshire,synthetic_opioids,169,169,,true
 2026-02-28,NH,New Hampshire,psychostimulants,46,46,,true
@@ -34329,23 +34570,23 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,NH,New Hampshire,heroin,,,suppressed,true
 2026-02-28,NH,New Hampshire,natural_semisynthetic_opioids,21,21,,true
 2026-02-28,NH,New Hampshire,methadone,11,11,,true
-2026-03-31,NH,New Hampshire,all_drugs,254,254,,true
+2026-03-31,NH,New Hampshire,all_drugs,255,255,,true
 2026-03-31,NH,New Hampshire,opioids,184,184,,true
 2026-03-31,NH,New Hampshire,synthetic_opioids,166,166,,true
-2026-03-31,NH,New Hampshire,psychostimulants,47,48,,true
+2026-03-31,NH,New Hampshire,psychostimulants,47,47,,true
 2026-03-31,NH,New Hampshire,cocaine,66,66,,true
 2026-03-31,NH,New Hampshire,heroin,,,suppressed,true
 2026-03-31,NH,New Hampshire,natural_semisynthetic_opioids,20,20,,true
 2026-03-31,NH,New Hampshire,methadone,11,12,,true
-2026-04-30,NH,New Hampshire,all_drugs,252,253,,true
-2026-04-30,NH,New Hampshire,opioids,182,183,,true
-2026-04-30,NH,New Hampshire,synthetic_opioids,164,165,,true
+2026-04-30,NH,New Hampshire,all_drugs,253,253,,true
+2026-04-30,NH,New Hampshire,opioids,182,182,,true
+2026-04-30,NH,New Hampshire,synthetic_opioids,164,164,,true
 2026-04-30,NH,New Hampshire,psychostimulants,46,47,,true
 2026-04-30,NH,New Hampshire,cocaine,67,67,,true
 2026-04-30,NH,New Hampshire,heroin,,,suppressed,true
-2026-04-30,NH,New Hampshire,natural_semisynthetic_opioids,19,20,,true
+2026-04-30,NH,New Hampshire,natural_semisynthetic_opioids,19,19,,true
 2026-04-30,NH,New Hampshire,methadone,11,12,,true
-2026-05-31,NH,New Hampshire,all_drugs,244,246,,true
+2026-05-31,NH,New Hampshire,all_drugs,245,247,,true
 2026-05-31,NH,New Hampshire,opioids,177,178,,true
 2026-05-31,NH,New Hampshire,synthetic_opioids,159,160,,true
 2026-05-31,NH,New Hampshire,psychostimulants,40,41,,true
@@ -34353,14 +34594,22 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,NH,New Hampshire,heroin,,,suppressed,true
 2026-05-31,NH,New Hampshire,natural_semisynthetic_opioids,17,18,,true
 2026-05-31,NH,New Hampshire,methadone,11,12,,true
-2026-06-30,NH,New Hampshire,all_drugs,229,233,,true
-2026-06-30,NH,New Hampshire,opioids,166,169,,true
+2026-06-30,NH,New Hampshire,all_drugs,231,234,,true
+2026-06-30,NH,New Hampshire,opioids,166,168,,true
 2026-06-30,NH,New Hampshire,synthetic_opioids,149,151,,true
 2026-06-30,NH,New Hampshire,psychostimulants,35,36,,true
 2026-06-30,NH,New Hampshire,cocaine,55,56,,true
 2026-06-30,NH,New Hampshire,heroin,,,suppressed,true
 2026-06-30,NH,New Hampshire,natural_semisynthetic_opioids,17,18,,true
 2026-06-30,NH,New Hampshire,methadone,10,11,,true
+2026-07-31,NH,New Hampshire,all_drugs,221,225,,true
+2026-07-31,NH,New Hampshire,opioids,160,163,,true
+2026-07-31,NH,New Hampshire,synthetic_opioids,143,145,,true
+2026-07-31,NH,New Hampshire,psychostimulants,33,34,,true
+2026-07-31,NH,New Hampshire,cocaine,50,51,,true
+2026-07-31,NH,New Hampshire,heroin,,,suppressed,true
+2026-07-31,NH,New Hampshire,natural_semisynthetic_opioids,17,18,,true
+2026-07-31,NH,New Hampshire,methadone,10,11,,true
 2015-01-31,NJ,New Jersey,all_drugs,1210,1235,,false
 2015-01-31,NJ,New Jersey,opioids,,,low_quality,false
 2015-01-31,NJ,New Jersey,synthetic_opioids,,,low_quality,false
@@ -35417,54 +35666,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,NJ,New Jersey,heroin,74,75,,false
 2025-12-31,NJ,New Jersey,natural_semisynthetic_opioids,159,160,,false
 2025-12-31,NJ,New Jersey,methadone,123,124,,false
-2026-01-31,NJ,New Jersey,all_drugs,1585,1592,,true
-2026-01-31,NJ,New Jersey,opioids,1247,1253,,true
-2026-01-31,NJ,New Jersey,synthetic_opioids,1101,1106,,true
+2026-01-31,NJ,New Jersey,all_drugs,1588,1594,,true
+2026-01-31,NJ,New Jersey,opioids,1249,1254,,true
+2026-01-31,NJ,New Jersey,synthetic_opioids,1103,1108,,true
 2026-01-31,NJ,New Jersey,psychostimulants,151,152,,true
-2026-01-31,NJ,New Jersey,cocaine,734,738,,true
+2026-01-31,NJ,New Jersey,cocaine,736,739,,true
 2026-01-31,NJ,New Jersey,heroin,78,79,,true
-2026-01-31,NJ,New Jersey,natural_semisynthetic_opioids,163,164,,true
+2026-01-31,NJ,New Jersey,natural_semisynthetic_opioids,164,165,,true
 2026-01-31,NJ,New Jersey,methadone,127,128,,true
-2026-02-28,NJ,New Jersey,all_drugs,1545,1552,,true
-2026-02-28,NJ,New Jersey,opioids,1210,1216,,true
-2026-02-28,NJ,New Jersey,synthetic_opioids,1067,1072,,true
+2026-02-28,NJ,New Jersey,all_drugs,1549,1554,,true
+2026-02-28,NJ,New Jersey,opioids,1212,1216,,true
+2026-02-28,NJ,New Jersey,synthetic_opioids,1069,1073,,true
 2026-02-28,NJ,New Jersey,psychostimulants,149,150,,true
-2026-02-28,NJ,New Jersey,cocaine,713,716,,true
+2026-02-28,NJ,New Jersey,cocaine,715,717,,true
 2026-02-28,NJ,New Jersey,heroin,73,74,,true
-2026-02-28,NJ,New Jersey,natural_semisynthetic_opioids,154,155,,true
+2026-02-28,NJ,New Jersey,natural_semisynthetic_opioids,155,156,,true
 2026-02-28,NJ,New Jersey,methadone,120,121,,true
-2026-03-31,NJ,New Jersey,all_drugs,1538,1547,,true
-2026-03-31,NJ,New Jersey,opioids,1202,1209,,true
-2026-03-31,NJ,New Jersey,synthetic_opioids,1058,1064,,true
-2026-03-31,NJ,New Jersey,psychostimulants,144,146,,true
-2026-03-31,NJ,New Jersey,cocaine,703,707,,true
+2026-03-31,NJ,New Jersey,all_drugs,1543,1550,,true
+2026-03-31,NJ,New Jersey,opioids,1205,1210,,true
+2026-03-31,NJ,New Jersey,synthetic_opioids,1061,1066,,true
+2026-03-31,NJ,New Jersey,psychostimulants,145,146,,true
+2026-03-31,NJ,New Jersey,cocaine,706,709,,true
 2026-03-31,NJ,New Jersey,heroin,73,74,,true
-2026-03-31,NJ,New Jersey,natural_semisynthetic_opioids,155,156,,true
-2026-03-31,NJ,New Jersey,methadone,121,123,,true
-2026-04-30,NJ,New Jersey,all_drugs,1519,1531,,true
-2026-04-30,NJ,New Jersey,opioids,1190,1199,,true
-2026-04-30,NJ,New Jersey,synthetic_opioids,1045,1053,,true
-2026-04-30,NJ,New Jersey,psychostimulants,144,146,,true
-2026-04-30,NJ,New Jersey,cocaine,698,703,,true
+2026-03-31,NJ,New Jersey,natural_semisynthetic_opioids,156,157,,true
+2026-03-31,NJ,New Jersey,methadone,121,122,,true
+2026-04-30,NJ,New Jersey,all_drugs,1526,1535,,true
+2026-04-30,NJ,New Jersey,opioids,1194,1201,,true
+2026-04-30,NJ,New Jersey,synthetic_opioids,1049,1055,,true
+2026-04-30,NJ,New Jersey,psychostimulants,145,147,,true
+2026-04-30,NJ,New Jersey,cocaine,702,706,,true
 2026-04-30,NJ,New Jersey,heroin,74,75,,true
-2026-04-30,NJ,New Jersey,natural_semisynthetic_opioids,154,156,,true
-2026-04-30,NJ,New Jersey,methadone,123,125,,true
-2026-05-31,NJ,New Jersey,all_drugs,1466,1484,,true
-2026-05-31,NJ,New Jersey,opioids,1141,1155,,true
-2026-05-31,NJ,New Jersey,synthetic_opioids,995,1007,,true
-2026-05-31,NJ,New Jersey,psychostimulants,135,137,,true
-2026-05-31,NJ,New Jersey,cocaine,670,678,,true
+2026-04-30,NJ,New Jersey,natural_semisynthetic_opioids,155,157,,true
+2026-04-30,NJ,New Jersey,methadone,123,124,,true
+2026-05-31,NJ,New Jersey,all_drugs,1475,1490,,true
+2026-05-31,NJ,New Jersey,opioids,1147,1158,,true
+2026-05-31,NJ,New Jersey,synthetic_opioids,1000,1009,,true
+2026-05-31,NJ,New Jersey,psychostimulants,136,138,,true
+2026-05-31,NJ,New Jersey,cocaine,675,681,,true
 2026-05-31,NJ,New Jersey,heroin,68,69,,true
-2026-05-31,NJ,New Jersey,natural_semisynthetic_opioids,159,162,,true
+2026-05-31,NJ,New Jersey,natural_semisynthetic_opioids,161,163,,true
 2026-05-31,NJ,New Jersey,methadone,126,128,,true
-2026-06-30,NJ,New Jersey,all_drugs,1414,1441,,true
-2026-06-30,NJ,New Jersey,opioids,1094,1114,,true
-2026-06-30,NJ,New Jersey,synthetic_opioids,943,960,,true
-2026-06-30,NJ,New Jersey,psychostimulants,125,128,,true
-2026-06-30,NJ,New Jersey,cocaine,651,664,,true
-2026-06-30,NJ,New Jersey,heroin,66,68,,true
-2026-06-30,NJ,New Jersey,natural_semisynthetic_opioids,162,166,,true
-2026-06-30,NJ,New Jersey,methadone,124,127,,true
+2026-06-30,NJ,New Jersey,all_drugs,1427,1449,,true
+2026-06-30,NJ,New Jersey,opioids,1103,1119,,true
+2026-06-30,NJ,New Jersey,synthetic_opioids,950,963,,true
+2026-06-30,NJ,New Jersey,psychostimulants,126,129,,true
+2026-06-30,NJ,New Jersey,cocaine,658,668,,true
+2026-06-30,NJ,New Jersey,heroin,66,67,,true
+2026-06-30,NJ,New Jersey,natural_semisynthetic_opioids,165,168,,true
+2026-06-30,NJ,New Jersey,methadone,125,127,,true
+2026-07-31,NJ,New Jersey,all_drugs,1403,1437,,true
+2026-07-31,NJ,New Jersey,opioids,1081,1106,,true
+2026-07-31,NJ,New Jersey,synthetic_opioids,932,953,,true
+2026-07-31,NJ,New Jersey,psychostimulants,128,132,,true
+2026-07-31,NJ,New Jersey,cocaine,647,664,,true
+2026-07-31,NJ,New Jersey,heroin,64,66,,true
+2026-07-31,NJ,New Jersey,natural_semisynthetic_opioids,169,174,,true
+2026-07-31,NJ,New Jersey,methadone,122,126,,true
 2015-01-31,NM,New Mexico,all_drugs,548,548,,false
 2015-01-31,NM,New Mexico,opioids,413,413,,false
 2015-01-31,NM,New Mexico,synthetic_opioids,67,67,,false
@@ -36524,7 +36781,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,NM,New Mexico,all_drugs,1000,1010,,true
 2026-01-31,NM,New Mexico,opioids,724,731,,true
 2026-01-31,NM,New Mexico,synthetic_opioids,660,667,,true
-2026-01-31,NM,New Mexico,psychostimulants,586,593,,true
+2026-01-31,NM,New Mexico,psychostimulants,586,592,,true
 2026-01-31,NM,New Mexico,cocaine,207,210,,true
 2026-01-31,NM,New Mexico,heroin,41,42,,true
 2026-01-31,NM,New Mexico,natural_semisynthetic_opioids,63,64,,true
@@ -36545,7 +36802,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,NM,New Mexico,heroin,32,33,,true
 2026-03-31,NM,New Mexico,natural_semisynthetic_opioids,59,60,,true
 2026-03-31,NM,New Mexico,methadone,90,92,,true
-2026-04-30,NM,New Mexico,all_drugs,1080,1093,,true
+2026-04-30,NM,New Mexico,all_drugs,1081,1094,,true
 2026-04-30,NM,New Mexico,opioids,780,789,,true
 2026-04-30,NM,New Mexico,synthetic_opioids,714,722,,true
 2026-04-30,NM,New Mexico,psychostimulants,616,625,,true
@@ -36553,22 +36810,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,NM,New Mexico,heroin,29,30,,true
 2026-04-30,NM,New Mexico,natural_semisynthetic_opioids,58,59,,true
 2026-04-30,NM,New Mexico,methadone,85,87,,true
-2026-05-31,NM,New Mexico,all_drugs,1103,1124,,true
-2026-05-31,NM,New Mexico,opioids,794,809,,true
-2026-05-31,NM,New Mexico,synthetic_opioids,724,737,,true
-2026-05-31,NM,New Mexico,psychostimulants,627,641,,true
-2026-05-31,NM,New Mexico,cocaine,229,234,,true
+2026-05-31,NM,New Mexico,all_drugs,1105,1125,,true
+2026-05-31,NM,New Mexico,opioids,795,809,,true
+2026-05-31,NM,New Mexico,synthetic_opioids,725,738,,true
+2026-05-31,NM,New Mexico,psychostimulants,628,641,,true
+2026-05-31,NM,New Mexico,cocaine,229,233,,true
 2026-05-31,NM,New Mexico,heroin,26,27,,true
 2026-05-31,NM,New Mexico,natural_semisynthetic_opioids,59,61,,true
 2026-05-31,NM,New Mexico,methadone,85,87,,true
-2026-06-30,NM,New Mexico,all_drugs,1122,1152,,true
-2026-06-30,NM,New Mexico,opioids,814,834,,true
-2026-06-30,NM,New Mexico,synthetic_opioids,747,765,,true
-2026-06-30,NM,New Mexico,psychostimulants,639,658,,true
+2026-06-30,NM,New Mexico,all_drugs,1124,1150,,true
+2026-06-30,NM,New Mexico,opioids,815,833,,true
+2026-06-30,NM,New Mexico,synthetic_opioids,748,764,,true
+2026-06-30,NM,New Mexico,psychostimulants,640,657,,true
 2026-06-30,NM,New Mexico,cocaine,231,237,,true
 2026-06-30,NM,New Mexico,heroin,21,22,,true
 2026-06-30,NM,New Mexico,natural_semisynthetic_opioids,62,64,,true
 2026-06-30,NM,New Mexico,methadone,85,88,,true
+2026-07-31,NM,New Mexico,all_drugs,1139,1181,,true
+2026-07-31,NM,New Mexico,opioids,837,866,,true
+2026-07-31,NM,New Mexico,synthetic_opioids,769,795,,true
+2026-07-31,NM,New Mexico,psychostimulants,657,684,,true
+2026-07-31,NM,New Mexico,cocaine,222,231,,true
+2026-07-31,NM,New Mexico,heroin,19,20,,true
+2026-07-31,NM,New Mexico,natural_semisynthetic_opioids,57,60,,true
+2026-07-31,NM,New Mexico,methadone,82,86,,true
 2015-01-31,NV,Nevada,all_drugs,578,578,,false
 2015-01-31,NV,Nevada,opioids,394,394,,false
 2015-01-31,NV,Nevada,synthetic_opioids,31,31,,false
@@ -37633,7 +37898,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,NV,Nevada,heroin,,,low_quality,true
 2026-01-31,NV,Nevada,natural_semisynthetic_opioids,,,low_quality,true
 2026-01-31,NV,Nevada,methadone,,,low_quality,true
-2026-02-28,NV,Nevada,all_drugs,1252,1411,,true
+2026-02-28,NV,Nevada,all_drugs,1252,1410,,true
 2026-02-28,NV,Nevada,opioids,,,low_quality,true
 2026-02-28,NV,Nevada,synthetic_opioids,,,low_quality,true
 2026-02-28,NV,Nevada,psychostimulants,,,low_quality,true
@@ -37641,7 +37906,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,NV,Nevada,heroin,,,low_quality,true
 2026-02-28,NV,Nevada,natural_semisynthetic_opioids,,,low_quality,true
 2026-02-28,NV,Nevada,methadone,,,low_quality,true
-2026-03-31,NV,Nevada,all_drugs,1222,1385,,true
+2026-03-31,NV,Nevada,all_drugs,1222,1381,,true
 2026-03-31,NV,Nevada,opioids,,,low_quality,true
 2026-03-31,NV,Nevada,synthetic_opioids,,,low_quality,true
 2026-03-31,NV,Nevada,psychostimulants,,,low_quality,true
@@ -37649,7 +37914,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,NV,Nevada,heroin,,,low_quality,true
 2026-03-31,NV,Nevada,natural_semisynthetic_opioids,,,low_quality,true
 2026-03-31,NV,Nevada,methadone,,,low_quality,true
-2026-04-30,NV,Nevada,all_drugs,1214,1359,,true
+2026-04-30,NV,Nevada,all_drugs,1214,1355,,true
 2026-04-30,NV,Nevada,opioids,,,low_quality,true
 2026-04-30,NV,Nevada,synthetic_opioids,,,low_quality,true
 2026-04-30,NV,Nevada,psychostimulants,,,low_quality,true
@@ -37657,22 +37922,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,NV,Nevada,heroin,,,low_quality,true
 2026-04-30,NV,Nevada,natural_semisynthetic_opioids,,,low_quality,true
 2026-04-30,NV,Nevada,methadone,,,low_quality,true
-2026-05-31,NV,Nevada,all_drugs,1199,1320,,true
-2026-05-31,NV,Nevada,opioids,777,854,,true
-2026-05-31,NV,Nevada,synthetic_opioids,659,722,,true
-2026-05-31,NV,Nevada,psychostimulants,712,792,,true
+2026-05-31,NV,Nevada,all_drugs,1199,1316,,true
+2026-05-31,NV,Nevada,opioids,777,851,,true
+2026-05-31,NV,Nevada,synthetic_opioids,659,720,,true
+2026-05-31,NV,Nevada,psychostimulants,712,789,,true
 2026-05-31,NV,Nevada,cocaine,154,170,,true
 2026-05-31,NV,Nevada,heroin,20,22,,true
-2026-05-31,NV,Nevada,natural_semisynthetic_opioids,120,136,,true
+2026-05-31,NV,Nevada,natural_semisynthetic_opioids,120,135,,true
 2026-05-31,NV,Nevada,methadone,20,23,,true
-2026-06-30,NV,Nevada,all_drugs,1179,1314,,true
-2026-06-30,NV,Nevada,opioids,753,837,,true
-2026-06-30,NV,Nevada,synthetic_opioids,637,706,,true
-2026-06-30,NV,Nevada,psychostimulants,694,782,,true
-2026-06-30,NV,Nevada,cocaine,155,174,,true
+2026-06-30,NV,Nevada,all_drugs,1184,1308,,true
+2026-06-30,NV,Nevada,opioids,756,833,,true
+2026-06-30,NV,Nevada,synthetic_opioids,640,703,,true
+2026-06-30,NV,Nevada,psychostimulants,698,779,,true
+2026-06-30,NV,Nevada,cocaine,155,172,,true
 2026-06-30,NV,Nevada,heroin,19,21,,true
-2026-06-30,NV,Nevada,natural_semisynthetic_opioids,116,133,,true
+2026-06-30,NV,Nevada,natural_semisynthetic_opioids,116,132,,true
 2026-06-30,NV,Nevada,methadone,17,20,,true
+2026-07-31,NV,Nevada,all_drugs,1211,1363,,true
+2026-07-31,NV,Nevada,opioids,,,low_quality,true
+2026-07-31,NV,Nevada,synthetic_opioids,,,low_quality,true
+2026-07-31,NV,Nevada,psychostimulants,,,low_quality,true
+2026-07-31,NV,Nevada,cocaine,,,low_quality,true
+2026-07-31,NV,Nevada,heroin,,,low_quality,true
+2026-07-31,NV,Nevada,natural_semisynthetic_opioids,,,low_quality,true
+2026-07-31,NV,Nevada,methadone,,,low_quality,true
 2015-01-31,NY,New York,all_drugs,1510,1545,,false
 2015-01-31,NY,New York,opioids,1172,1198,,false
 2015-01-31,NY,New York,synthetic_opioids,248,254,,false
@@ -38731,52 +39004,60 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,NY,New York,methadone,119,120,,false
 2026-01-31,NY,New York,all_drugs,1802,1809,,true
 2026-01-31,NY,New York,opioids,1230,1235,,true
-2026-01-31,NY,New York,synthetic_opioids,1030,1035,,true
+2026-01-31,NY,New York,synthetic_opioids,1030,1034,,true
 2026-01-31,NY,New York,psychostimulants,252,254,,true
-2026-01-31,NY,New York,cocaine,902,907,,true
+2026-01-31,NY,New York,cocaine,902,906,,true
 2026-01-31,NY,New York,heroin,58,59,,true
 2026-01-31,NY,New York,natural_semisynthetic_opioids,247,248,,true
 2026-01-31,NY,New York,methadone,119,120,,true
-2026-02-28,NY,New York,all_drugs,1812,1828,,true
-2026-02-28,NY,New York,opioids,1236,1247,,true
-2026-02-28,NY,New York,synthetic_opioids,1030,1039,,true
+2026-02-28,NY,New York,all_drugs,1813,1827,,true
+2026-02-28,NY,New York,opioids,1237,1247,,true
+2026-02-28,NY,New York,synthetic_opioids,1031,1039,,true
 2026-02-28,NY,New York,psychostimulants,262,265,,true
-2026-02-28,NY,New York,cocaine,899,907,,true
+2026-02-28,NY,New York,cocaine,900,907,,true
 2026-02-28,NY,New York,heroin,59,60,,true
-2026-02-28,NY,New York,natural_semisynthetic_opioids,246,249,,true
+2026-02-28,NY,New York,natural_semisynthetic_opioids,246,248,,true
 2026-02-28,NY,New York,methadone,119,121,,true
-2026-03-31,NY,New York,all_drugs,1784,1809,,true
-2026-03-31,NY,New York,opioids,1204,1221,,true
-2026-03-31,NY,New York,synthetic_opioids,993,1007,,true
+2026-03-31,NY,New York,all_drugs,1790,1811,,true
+2026-03-31,NY,New York,opioids,1207,1221,,true
+2026-03-31,NY,New York,synthetic_opioids,996,1007,,true
 2026-03-31,NY,New York,psychostimulants,246,250,,true
-2026-03-31,NY,New York,cocaine,879,891,,true
+2026-03-31,NY,New York,cocaine,883,893,,true
 2026-03-31,NY,New York,heroin,56,57,,true
-2026-03-31,NY,New York,natural_semisynthetic_opioids,242,246,,true
-2026-03-31,NY,New York,methadone,119,122,,true
-2026-04-30,NY,New York,all_drugs,1761,1799,,true
-2026-04-30,NY,New York,opioids,1184,1209,,true
-2026-04-30,NY,New York,synthetic_opioids,971,991,,true
+2026-03-31,NY,New York,natural_semisynthetic_opioids,243,247,,true
+2026-03-31,NY,New York,methadone,119,121,,true
+2026-04-30,NY,New York,all_drugs,1770,1802,,true
+2026-04-30,NY,New York,opioids,1189,1210,,true
+2026-04-30,NY,New York,synthetic_opioids,976,993,,true
 2026-04-30,NY,New York,psychostimulants,244,250,,true
-2026-04-30,NY,New York,cocaine,866,884,,true
-2026-04-30,NY,New York,heroin,54,56,,true
-2026-04-30,NY,New York,natural_semisynthetic_opioids,244,251,,true
-2026-04-30,NY,New York,methadone,116,120,,true
-2026-05-31,NY,New York,all_drugs,1736,1790,,true
-2026-05-31,NY,New York,opioids,1165,1200,,true
-2026-05-31,NY,New York,synthetic_opioids,954,982,,true
-2026-05-31,NY,New York,psychostimulants,237,246,,true
-2026-05-31,NY,New York,cocaine,849,875,,true
+2026-04-30,NY,New York,cocaine,871,886,,true
+2026-04-30,NY,New York,heroin,54,55,,true
+2026-04-30,NY,New York,natural_semisynthetic_opioids,246,252,,true
+2026-04-30,NY,New York,methadone,116,119,,true
+2026-05-31,NY,New York,all_drugs,1745,1792,,true
+2026-05-31,NY,New York,opioids,1170,1200,,true
+2026-05-31,NY,New York,synthetic_opioids,959,983,,true
+2026-05-31,NY,New York,psychostimulants,237,245,,true
+2026-05-31,NY,New York,cocaine,854,877,,true
 2026-05-31,NY,New York,heroin,53,55,,true
-2026-05-31,NY,New York,natural_semisynthetic_opioids,237,246,,true
+2026-05-31,NY,New York,natural_semisynthetic_opioids,239,247,,true
 2026-05-31,NY,New York,methadone,116,120,,true
-2026-06-30,NY,New York,all_drugs,1693,1767,,true
-2026-06-30,NY,New York,opioids,1124,1171,,true
-2026-06-30,NY,New York,synthetic_opioids,919,957,,true
-2026-06-30,NY,New York,psychostimulants,226,237,,true
-2026-06-30,NY,New York,cocaine,839,877,,true
-2026-06-30,NY,New York,heroin,51,53,,true
-2026-06-30,NY,New York,natural_semisynthetic_opioids,227,240,,true
-2026-06-30,NY,New York,methadone,112,118,,true
+2026-06-30,NY,New York,all_drugs,1707,1772,,true
+2026-06-30,NY,New York,opioids,1133,1175,,true
+2026-06-30,NY,New York,synthetic_opioids,928,961,,true
+2026-06-30,NY,New York,psychostimulants,227,237,,true
+2026-06-30,NY,New York,cocaine,846,879,,true
+2026-06-30,NY,New York,heroin,52,54,,true
+2026-06-30,NY,New York,natural_semisynthetic_opioids,229,240,,true
+2026-06-30,NY,New York,methadone,112,117,,true
+2026-07-31,NY,New York,all_drugs,1638,1720,,true
+2026-07-31,NY,New York,opioids,1089,1142,,true
+2026-07-31,NY,New York,synthetic_opioids,887,929,,true
+2026-07-31,NY,New York,psychostimulants,221,234,,true
+2026-07-31,NY,New York,cocaine,827,870,,true
+2026-07-31,NY,New York,heroin,42,44,,true
+2026-07-31,NY,New York,natural_semisynthetic_opioids,223,237,,true
+2026-07-31,NY,New York,methadone,110,117,,true
 2015-01-31,OH,Ohio,all_drugs,2829,2829,,false
 2015-01-31,OH,Ohio,opioids,,,low_quality,false
 2015-01-31,OH,Ohio,synthetic_opioids,,,low_quality,false
@@ -39865,22 +40146,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,OH,Ohio,heroin,50,50,,true
 2026-04-30,OH,Ohio,natural_semisynthetic_opioids,203,203,,true
 2026-04-30,OH,Ohio,methadone,127,127,,true
-2026-05-31,OH,Ohio,all_drugs,2323,2323,,true
-2026-05-31,OH,Ohio,opioids,1470,1470,,true
-2026-05-31,OH,Ohio,synthetic_opioids,1239,1239,,true
+2026-05-31,OH,Ohio,all_drugs,2325,2325,,true
+2026-05-31,OH,Ohio,opioids,1472,1472,,true
+2026-05-31,OH,Ohio,synthetic_opioids,1241,1241,,true
 2026-05-31,OH,Ohio,psychostimulants,576,576,,true
 2026-05-31,OH,Ohio,cocaine,925,925,,true
 2026-05-31,OH,Ohio,heroin,50,50,,true
 2026-05-31,OH,Ohio,natural_semisynthetic_opioids,213,213,,true
 2026-05-31,OH,Ohio,methadone,125,125,,true
-2026-06-30,OH,Ohio,all_drugs,2312,2312,,true
-2026-06-30,OH,Ohio,opioids,1448,1448,,true
-2026-06-30,OH,Ohio,synthetic_opioids,1210,1210,,true
+2026-06-30,OH,Ohio,all_drugs,2315,2315,,true
+2026-06-30,OH,Ohio,opioids,1450,1450,,true
+2026-06-30,OH,Ohio,synthetic_opioids,1212,1212,,true
 2026-06-30,OH,Ohio,psychostimulants,558,558,,true
 2026-06-30,OH,Ohio,cocaine,933,933,,true
 2026-06-30,OH,Ohio,heroin,46,46,,true
 2026-06-30,OH,Ohio,natural_semisynthetic_opioids,216,216,,true
 2026-06-30,OH,Ohio,methadone,130,130,,true
+2026-07-31,OH,Ohio,all_drugs,2315,2315,,true
+2026-07-31,OH,Ohio,opioids,1434,1434,,true
+2026-07-31,OH,Ohio,synthetic_opioids,1188,1188,,true
+2026-07-31,OH,Ohio,psychostimulants,568,568,,true
+2026-07-31,OH,Ohio,cocaine,954,954,,true
+2026-07-31,OH,Ohio,heroin,44,44,,true
+2026-07-31,OH,Ohio,natural_semisynthetic_opioids,218,218,,true
+2026-07-31,OH,Ohio,methadone,140,140,,true
 2015-01-31,OK,Oklahoma,all_drugs,794,794,,false
 2015-01-31,OK,Oklahoma,opioids,505,505,,false
 2015-01-31,OK,Oklahoma,synthetic_opioids,72,72,,false
@@ -40961,30 +41250,38 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,OK,Oklahoma,heroin,,,suppressed,true
 2026-03-31,OK,Oklahoma,natural_semisynthetic_opioids,77,77,,true
 2026-03-31,OK,Oklahoma,methadone,16,16,,true
-2026-04-30,OK,Oklahoma,all_drugs,817,817,,true
-2026-04-30,OK,Oklahoma,opioids,444,444,,true
-2026-04-30,OK,Oklahoma,synthetic_opioids,352,352,,true
-2026-04-30,OK,Oklahoma,psychostimulants,450,450,,true
+2026-04-30,OK,Oklahoma,all_drugs,820,820,,true
+2026-04-30,OK,Oklahoma,opioids,447,447,,true
+2026-04-30,OK,Oklahoma,synthetic_opioids,354,354,,true
+2026-04-30,OK,Oklahoma,psychostimulants,451,451,,true
 2026-04-30,OK,Oklahoma,cocaine,88,88,,true
 2026-04-30,OK,Oklahoma,heroin,,,suppressed,true
-2026-04-30,OK,Oklahoma,natural_semisynthetic_opioids,84,84,,true
+2026-04-30,OK,Oklahoma,natural_semisynthetic_opioids,85,85,,true
 2026-04-30,OK,Oklahoma,methadone,16,16,,true
-2026-05-31,OK,Oklahoma,all_drugs,790,795,,true
-2026-05-31,OK,Oklahoma,opioids,434,437,,true
-2026-05-31,OK,Oklahoma,synthetic_opioids,342,344,,true
-2026-05-31,OK,Oklahoma,psychostimulants,424,428,,true
-2026-05-31,OK,Oklahoma,cocaine,85,86,,true
+2026-05-31,OK,Oklahoma,all_drugs,812,812,,true
+2026-05-31,OK,Oklahoma,opioids,448,448,,true
+2026-05-31,OK,Oklahoma,synthetic_opioids,351,351,,true
+2026-05-31,OK,Oklahoma,psychostimulants,438,438,,true
+2026-05-31,OK,Oklahoma,cocaine,87,87,,true
 2026-05-31,OK,Oklahoma,heroin,,,suppressed,true
-2026-05-31,OK,Oklahoma,natural_semisynthetic_opioids,84,85,,true
-2026-05-31,OK,Oklahoma,methadone,15,16,,true
-2026-06-30,OK,Oklahoma,all_drugs,743,762,,true
-2026-06-30,OK,Oklahoma,opioids,412,422,,true
-2026-06-30,OK,Oklahoma,synthetic_opioids,321,329,,true
-2026-06-30,OK,Oklahoma,psychostimulants,402,414,,true
-2026-06-30,OK,Oklahoma,cocaine,81,84,,true
+2026-05-31,OK,Oklahoma,natural_semisynthetic_opioids,89,89,,true
+2026-05-31,OK,Oklahoma,methadone,16,16,,true
+2026-06-30,OK,Oklahoma,all_drugs,785,787,,true
+2026-06-30,OK,Oklahoma,opioids,439,440,,true
+2026-06-30,OK,Oklahoma,synthetic_opioids,341,342,,true
+2026-06-30,OK,Oklahoma,psychostimulants,426,428,,true
+2026-06-30,OK,Oklahoma,cocaine,85,86,,true
 2026-06-30,OK,Oklahoma,heroin,,,suppressed,true
-2026-06-30,OK,Oklahoma,natural_semisynthetic_opioids,83,86,,true
-2026-06-30,OK,Oklahoma,methadone,15,16,,true
+2026-06-30,OK,Oklahoma,natural_semisynthetic_opioids,89,90,,true
+2026-06-30,OK,Oklahoma,methadone,17,17,,true
+2026-07-31,OK,Oklahoma,all_drugs,732,753,,true
+2026-07-31,OK,Oklahoma,opioids,419,430,,true
+2026-07-31,OK,Oklahoma,synthetic_opioids,324,333,,true
+2026-07-31,OK,Oklahoma,psychostimulants,394,407,,true
+2026-07-31,OK,Oklahoma,cocaine,76,79,,true
+2026-07-31,OK,Oklahoma,heroin,,,suppressed,true
+2026-07-31,OK,Oklahoma,natural_semisynthetic_opioids,87,90,,true
+2026-07-31,OK,Oklahoma,methadone,16,17,,true
 2015-01-31,OR,Oregon,all_drugs,520,520,,false
 2015-01-31,OR,Oregon,opioids,340,340,,false
 2015-01-31,OR,Oregon,synthetic_opioids,32,32,,false
@@ -42041,7 +42338,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,OR,Oregon,heroin,10,11,,false
 2025-12-31,OR,Oregon,natural_semisynthetic_opioids,93,105,,false
 2025-12-31,OR,Oregon,methadone,58,66,,false
-2026-01-31,OR,Oregon,all_drugs,1026,1161,,true
+2026-01-31,OR,Oregon,all_drugs,1027,1161,,true
 2026-01-31,OR,Oregon,opioids,,,low_quality,true
 2026-01-31,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-01-31,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42049,7 +42346,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,OR,Oregon,heroin,,,low_quality,true
 2026-01-31,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-01-31,OR,Oregon,methadone,,,low_quality,true
-2026-02-28,OR,Oregon,all_drugs,932,1084,,true
+2026-02-28,OR,Oregon,all_drugs,934,1084,,true
 2026-02-28,OR,Oregon,opioids,,,low_quality,true
 2026-02-28,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-02-28,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42057,7 +42354,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-02-28,OR,Oregon,heroin,,,low_quality,true
 2026-02-28,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-02-28,OR,Oregon,methadone,,,low_quality,true
-2026-03-31,OR,Oregon,all_drugs,828,1002,,true
+2026-03-31,OR,Oregon,all_drugs,834,1004,,true
 2026-03-31,OR,Oregon,opioids,,,low_quality,true
 2026-03-31,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-03-31,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42065,7 +42362,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,OR,Oregon,heroin,,,low_quality,true
 2026-03-31,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-03-31,OR,Oregon,methadone,,,low_quality,true
-2026-04-30,OR,Oregon,all_drugs,717,915,,true
+2026-04-30,OR,Oregon,all_drugs,728,920,,true
 2026-04-30,OR,Oregon,opioids,,,low_quality,true
 2026-04-30,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-04-30,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42073,7 +42370,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,OR,Oregon,heroin,,,low_quality,true
 2026-04-30,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-04-30,OR,Oregon,methadone,,,low_quality,true
-2026-05-31,OR,Oregon,all_drugs,632,851,,true
+2026-05-31,OR,Oregon,all_drugs,644,857,,true
 2026-05-31,OR,Oregon,opioids,,,low_quality,true
 2026-05-31,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-05-31,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42081,7 +42378,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-05-31,OR,Oregon,heroin,,,low_quality,true
 2026-05-31,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-05-31,OR,Oregon,methadone,,,low_quality,true
-2026-06-30,OR,Oregon,all_drugs,535,758,,true
+2026-06-30,OR,Oregon,all_drugs,548,767,,true
 2026-06-30,OR,Oregon,opioids,,,low_quality,true
 2026-06-30,OR,Oregon,synthetic_opioids,,,low_quality,true
 2026-06-30,OR,Oregon,psychostimulants,,,low_quality,true
@@ -42089,6 +42386,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,OR,Oregon,heroin,,,low_quality,true
 2026-06-30,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
 2026-06-30,OR,Oregon,methadone,,,low_quality,true
+2026-07-31,OR,Oregon,all_drugs,441,656,,true
+2026-07-31,OR,Oregon,opioids,,,low_quality,true
+2026-07-31,OR,Oregon,synthetic_opioids,,,low_quality,true
+2026-07-31,OR,Oregon,psychostimulants,,,low_quality,true
+2026-07-31,OR,Oregon,cocaine,,,low_quality,true
+2026-07-31,OR,Oregon,heroin,,,low_quality,true
+2026-07-31,OR,Oregon,natural_semisynthetic_opioids,,,low_quality,true
+2026-07-31,OR,Oregon,methadone,,,low_quality,true
 2015-01-31,PA,Pennsylvania,all_drugs,2788,2847,,false
 2015-01-31,PA,Pennsylvania,opioids,,,low_quality,false
 2015-01-31,PA,Pennsylvania,synthetic_opioids,,,low_quality,false
@@ -43145,54 +43450,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,PA,Pennsylvania,heroin,48,49,,false
 2025-12-31,PA,Pennsylvania,natural_semisynthetic_opioids,222,225,,false
 2025-12-31,PA,Pennsylvania,methadone,191,193,,false
-2026-01-31,PA,Pennsylvania,all_drugs,2813,2839,,true
-2026-01-31,PA,Pennsylvania,opioids,1788,1805,,true
-2026-01-31,PA,Pennsylvania,synthetic_opioids,1582,1597,,true
+2026-01-31,PA,Pennsylvania,all_drugs,2815,2840,,true
+2026-01-31,PA,Pennsylvania,opioids,1788,1804,,true
+2026-01-31,PA,Pennsylvania,synthetic_opioids,1582,1596,,true
 2026-01-31,PA,Pennsylvania,psychostimulants,548,554,,true
-2026-01-31,PA,Pennsylvania,cocaine,903,912,,true
+2026-01-31,PA,Pennsylvania,cocaine,905,914,,true
 2026-01-31,PA,Pennsylvania,heroin,46,47,,true
 2026-01-31,PA,Pennsylvania,natural_semisynthetic_opioids,220,223,,true
 2026-01-31,PA,Pennsylvania,methadone,180,182,,true
-2026-02-28,PA,Pennsylvania,all_drugs,2777,2803,,true
-2026-02-28,PA,Pennsylvania,opioids,1755,1772,,true
-2026-02-28,PA,Pennsylvania,synthetic_opioids,1551,1566,,true
+2026-02-28,PA,Pennsylvania,all_drugs,2779,2804,,true
+2026-02-28,PA,Pennsylvania,opioids,1755,1771,,true
+2026-02-28,PA,Pennsylvania,synthetic_opioids,1551,1565,,true
 2026-02-28,PA,Pennsylvania,psychostimulants,552,559,,true
-2026-02-28,PA,Pennsylvania,cocaine,898,907,,true
+2026-02-28,PA,Pennsylvania,cocaine,900,908,,true
 2026-02-28,PA,Pennsylvania,heroin,45,46,,true
 2026-02-28,PA,Pennsylvania,natural_semisynthetic_opioids,214,217,,true
 2026-02-28,PA,Pennsylvania,methadone,180,183,,true
-2026-03-31,PA,Pennsylvania,all_drugs,2749,2786,,true
-2026-03-31,PA,Pennsylvania,opioids,1722,1745,,true
-2026-03-31,PA,Pennsylvania,synthetic_opioids,1508,1528,,true
-2026-03-31,PA,Pennsylvania,psychostimulants,545,554,,true
-2026-03-31,PA,Pennsylvania,cocaine,913,925,,true
+2026-03-31,PA,Pennsylvania,all_drugs,2754,2789,,true
+2026-03-31,PA,Pennsylvania,opioids,1723,1744,,true
+2026-03-31,PA,Pennsylvania,synthetic_opioids,1508,1526,,true
+2026-03-31,PA,Pennsylvania,psychostimulants,545,553,,true
+2026-03-31,PA,Pennsylvania,cocaine,916,927,,true
 2026-03-31,PA,Pennsylvania,heroin,41,42,,true
-2026-03-31,PA,Pennsylvania,natural_semisynthetic_opioids,220,224,,true
+2026-03-31,PA,Pennsylvania,natural_semisynthetic_opioids,221,225,,true
 2026-03-31,PA,Pennsylvania,methadone,174,178,,true
-2026-04-30,PA,Pennsylvania,all_drugs,2673,2715,,true
-2026-04-30,PA,Pennsylvania,opioids,1643,1668,,true
-2026-04-30,PA,Pennsylvania,synthetic_opioids,1435,1456,,true
-2026-04-30,PA,Pennsylvania,psychostimulants,534,544,,true
-2026-04-30,PA,Pennsylvania,cocaine,902,915,,true
+2026-04-30,PA,Pennsylvania,all_drugs,2680,2717,,true
+2026-04-30,PA,Pennsylvania,opioids,1646,1668,,true
+2026-04-30,PA,Pennsylvania,synthetic_opioids,1436,1454,,true
+2026-04-30,PA,Pennsylvania,psychostimulants,534,543,,true
+2026-04-30,PA,Pennsylvania,cocaine,905,917,,true
 2026-04-30,PA,Pennsylvania,heroin,35,36,,true
-2026-04-30,PA,Pennsylvania,natural_semisynthetic_opioids,214,218,,true
-2026-04-30,PA,Pennsylvania,methadone,174,178,,true
-2026-05-31,PA,Pennsylvania,all_drugs,2569,2622,,true
-2026-05-31,PA,Pennsylvania,opioids,1572,1603,,true
-2026-05-31,PA,Pennsylvania,synthetic_opioids,1355,1381,,true
-2026-05-31,PA,Pennsylvania,psychostimulants,522,535,,true
-2026-05-31,PA,Pennsylvania,cocaine,878,896,,true
+2026-04-30,PA,Pennsylvania,natural_semisynthetic_opioids,217,221,,true
+2026-04-30,PA,Pennsylvania,methadone,174,177,,true
+2026-05-31,PA,Pennsylvania,all_drugs,2582,2625,,true
+2026-05-31,PA,Pennsylvania,opioids,1580,1605,,true
+2026-05-31,PA,Pennsylvania,synthetic_opioids,1360,1381,,true
+2026-05-31,PA,Pennsylvania,psychostimulants,525,535,,true
+2026-05-31,PA,Pennsylvania,cocaine,884,898,,true
 2026-05-31,PA,Pennsylvania,heroin,33,34,,true
-2026-05-31,PA,Pennsylvania,natural_semisynthetic_opioids,219,225,,true
-2026-05-31,PA,Pennsylvania,methadone,168,172,,true
-2026-06-30,PA,Pennsylvania,all_drugs,2496,2559,,true
-2026-06-30,PA,Pennsylvania,opioids,1526,1562,,true
-2026-06-30,PA,Pennsylvania,synthetic_opioids,1311,1342,,true
-2026-06-30,PA,Pennsylvania,psychostimulants,506,521,,true
-2026-06-30,PA,Pennsylvania,cocaine,858,880,,true
-2026-06-30,PA,Pennsylvania,heroin,35,36,,true
-2026-06-30,PA,Pennsylvania,natural_semisynthetic_opioids,223,230,,true
-2026-06-30,PA,Pennsylvania,methadone,164,169,,true
+2026-05-31,PA,Pennsylvania,natural_semisynthetic_opioids,222,227,,true
+2026-05-31,PA,Pennsylvania,methadone,169,172,,true
+2026-06-30,PA,Pennsylvania,all_drugs,2514,2561,,true
+2026-06-30,PA,Pennsylvania,opioids,1541,1568,,true
+2026-06-30,PA,Pennsylvania,synthetic_opioids,1322,1345,,true
+2026-06-30,PA,Pennsylvania,psychostimulants,511,522,,true
+2026-06-30,PA,Pennsylvania,cocaine,868,884,,true
+2026-06-30,PA,Pennsylvania,heroin,36,37,,true
+2026-06-30,PA,Pennsylvania,natural_semisynthetic_opioids,228,234,,true
+2026-06-30,PA,Pennsylvania,methadone,165,169,,true
+2026-07-31,PA,Pennsylvania,all_drugs,2455,2510,,true
+2026-07-31,PA,Pennsylvania,opioids,1472,1504,,true
+2026-07-31,PA,Pennsylvania,synthetic_opioids,1253,1279,,true
+2026-07-31,PA,Pennsylvania,psychostimulants,494,507,,true
+2026-07-31,PA,Pennsylvania,cocaine,883,904,,true
+2026-07-31,PA,Pennsylvania,heroin,33,34,,true
+2026-07-31,PA,Pennsylvania,natural_semisynthetic_opioids,224,231,,true
+2026-07-31,PA,Pennsylvania,methadone,160,164,,true
 2015-01-31,PR,Puerto Rico,all_drugs,53,63,,false
 2015-01-31,PR,Puerto Rico,opioids,,,low_quality,false
 2015-01-31,PR,Puerto Rico,synthetic_opioids,,,low_quality,false
@@ -44273,30 +44586,38 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-03-31,PR,Puerto Rico,heroin,,10,suppressed,true
 2026-03-31,PR,Puerto Rico,natural_semisynthetic_opioids,10,11,,true
 2026-03-31,PR,Puerto Rico,methadone,,,suppressed,true
-2026-04-30,PR,Puerto Rico,all_drugs,403,413,,true
+2026-04-30,PR,Puerto Rico,all_drugs,404,414,,true
 2026-04-30,PR,Puerto Rico,opioids,255,261,,true
 2026-04-30,PR,Puerto Rico,synthetic_opioids,251,257,,true
 2026-04-30,PR,Puerto Rico,psychostimulants,,,suppressed,true
-2026-04-30,PR,Puerto Rico,cocaine,286,293,,true
+2026-04-30,PR,Puerto Rico,cocaine,287,294,,true
 2026-04-30,PR,Puerto Rico,heroin,,10,suppressed,true
 2026-04-30,PR,Puerto Rico,natural_semisynthetic_opioids,,,suppressed,true
 2026-04-30,PR,Puerto Rico,methadone,,,suppressed,true
-2026-05-31,PR,Puerto Rico,all_drugs,404,416,,true
+2026-05-31,PR,Puerto Rico,all_drugs,406,418,,true
 2026-05-31,PR,Puerto Rico,opioids,250,257,,true
 2026-05-31,PR,Puerto Rico,synthetic_opioids,245,252,,true
 2026-05-31,PR,Puerto Rico,psychostimulants,,,suppressed,true
-2026-05-31,PR,Puerto Rico,cocaine,284,293,,true
+2026-05-31,PR,Puerto Rico,cocaine,286,294,,true
 2026-05-31,PR,Puerto Rico,heroin,12,13,,true
 2026-05-31,PR,Puerto Rico,natural_semisynthetic_opioids,,,suppressed,true
 2026-05-31,PR,Puerto Rico,methadone,,,suppressed,true
-2026-06-30,PR,Puerto Rico,all_drugs,388,401,,true
+2026-06-30,PR,Puerto Rico,all_drugs,390,403,,true
 2026-06-30,PR,Puerto Rico,opioids,235,243,,true
-2026-06-30,PR,Puerto Rico,synthetic_opioids,231,239,,true
+2026-06-30,PR,Puerto Rico,synthetic_opioids,231,238,,true
 2026-06-30,PR,Puerto Rico,psychostimulants,,,suppressed,true
-2026-06-30,PR,Puerto Rico,cocaine,280,290,,true
+2026-06-30,PR,Puerto Rico,cocaine,282,292,,true
 2026-06-30,PR,Puerto Rico,heroin,12,13,,true
 2026-06-30,PR,Puerto Rico,natural_semisynthetic_opioids,,,suppressed,true
 2026-06-30,PR,Puerto Rico,methadone,,,suppressed,true
+2026-07-31,PR,Puerto Rico,all_drugs,383,399,,true
+2026-07-31,PR,Puerto Rico,opioids,228,237,,true
+2026-07-31,PR,Puerto Rico,synthetic_opioids,223,232,,true
+2026-07-31,PR,Puerto Rico,psychostimulants,,,suppressed,true
+2026-07-31,PR,Puerto Rico,cocaine,277,289,,true
+2026-07-31,PR,Puerto Rico,heroin,12,13,,true
+2026-07-31,PR,Puerto Rico,natural_semisynthetic_opioids,,,suppressed,true
+2026-07-31,PR,Puerto Rico,methadone,,,suppressed,true
 2015-01-31,RI,Rhode Island,all_drugs,250,250,,false
 2015-01-31,RI,Rhode Island,opioids,214,214,,false
 2015-01-31,RI,Rhode Island,synthetic_opioids,90,90,,false
@@ -45353,54 +45674,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,RI,Rhode Island,heroin,0,0,,false
 2025-12-31,RI,Rhode Island,natural_semisynthetic_opioids,30,30,,false
 2025-12-31,RI,Rhode Island,methadone,34,34,,false
-2026-01-31,RI,Rhode Island,all_drugs,211,212,,true
-2026-01-31,RI,Rhode Island,opioids,158,159,,true
-2026-01-31,RI,Rhode Island,synthetic_opioids,134,135,,true
-2026-01-31,RI,Rhode Island,psychostimulants,27,28,,true
-2026-01-31,RI,Rhode Island,cocaine,110,111,,true
+2026-01-31,RI,Rhode Island,all_drugs,212,212,,true
+2026-01-31,RI,Rhode Island,opioids,159,159,,true
+2026-01-31,RI,Rhode Island,synthetic_opioids,135,135,,true
+2026-01-31,RI,Rhode Island,psychostimulants,27,27,,true
+2026-01-31,RI,Rhode Island,cocaine,111,111,,true
 2026-01-31,RI,Rhode Island,heroin,,,suppressed,true
-2026-01-31,RI,Rhode Island,natural_semisynthetic_opioids,27,28,,true
-2026-01-31,RI,Rhode Island,methadone,33,34,,true
-2026-02-28,RI,Rhode Island,all_drugs,203,204,,true
-2026-02-28,RI,Rhode Island,opioids,148,149,,true
-2026-02-28,RI,Rhode Island,synthetic_opioids,125,126,,true
-2026-02-28,RI,Rhode Island,psychostimulants,25,26,,true
-2026-02-28,RI,Rhode Island,cocaine,105,105,,true
+2026-01-31,RI,Rhode Island,natural_semisynthetic_opioids,27,27,,true
+2026-01-31,RI,Rhode Island,methadone,33,33,,true
+2026-02-28,RI,Rhode Island,all_drugs,204,204,,true
+2026-02-28,RI,Rhode Island,opioids,149,149,,true
+2026-02-28,RI,Rhode Island,synthetic_opioids,126,126,,true
+2026-02-28,RI,Rhode Island,psychostimulants,25,25,,true
+2026-02-28,RI,Rhode Island,cocaine,106,106,,true
 2026-02-28,RI,Rhode Island,heroin,,,suppressed,true
 2026-02-28,RI,Rhode Island,natural_semisynthetic_opioids,29,29,,true
-2026-02-28,RI,Rhode Island,methadone,30,31,,true
-2026-03-31,RI,Rhode Island,all_drugs,187,190,,true
-2026-03-31,RI,Rhode Island,opioids,128,130,,true
-2026-03-31,RI,Rhode Island,synthetic_opioids,106,108,,true
-2026-03-31,RI,Rhode Island,psychostimulants,19,20,,true
-2026-03-31,RI,Rhode Island,cocaine,96,98,,true
+2026-02-28,RI,Rhode Island,methadone,30,30,,true
+2026-03-31,RI,Rhode Island,all_drugs,188,188,,true
+2026-03-31,RI,Rhode Island,opioids,129,129,,true
+2026-03-31,RI,Rhode Island,synthetic_opioids,107,107,,true
+2026-03-31,RI,Rhode Island,psychostimulants,19,19,,true
+2026-03-31,RI,Rhode Island,cocaine,97,97,,true
 2026-03-31,RI,Rhode Island,heroin,,,suppressed,true
-2026-03-31,RI,Rhode Island,natural_semisynthetic_opioids,28,29,,true
-2026-03-31,RI,Rhode Island,methadone,28,29,,true
-2026-04-30,RI,Rhode Island,all_drugs,188,192,,true
-2026-04-30,RI,Rhode Island,opioids,130,133,,true
-2026-04-30,RI,Rhode Island,synthetic_opioids,105,107,,true
-2026-04-30,RI,Rhode Island,psychostimulants,20,21,,true
-2026-04-30,RI,Rhode Island,cocaine,99,101,,true
+2026-03-31,RI,Rhode Island,natural_semisynthetic_opioids,28,28,,true
+2026-03-31,RI,Rhode Island,methadone,28,28,,true
+2026-04-30,RI,Rhode Island,all_drugs,192,192,,true
+2026-04-30,RI,Rhode Island,opioids,134,134,,true
+2026-04-30,RI,Rhode Island,synthetic_opioids,108,108,,true
+2026-04-30,RI,Rhode Island,psychostimulants,21,21,,true
+2026-04-30,RI,Rhode Island,cocaine,101,101,,true
 2026-04-30,RI,Rhode Island,heroin,,,suppressed,true
-2026-04-30,RI,Rhode Island,natural_semisynthetic_opioids,30,31,,true
-2026-04-30,RI,Rhode Island,methadone,29,30,,true
-2026-05-31,RI,Rhode Island,all_drugs,181,187,,true
-2026-05-31,RI,Rhode Island,opioids,123,127,,true
-2026-05-31,RI,Rhode Island,synthetic_opioids,98,101,,true
-2026-05-31,RI,Rhode Island,psychostimulants,19,20,,true
-2026-05-31,RI,Rhode Island,cocaine,99,103,,true
+2026-04-30,RI,Rhode Island,natural_semisynthetic_opioids,31,31,,true
+2026-04-30,RI,Rhode Island,methadone,29,29,,true
+2026-05-31,RI,Rhode Island,all_drugs,189,189,,true
+2026-05-31,RI,Rhode Island,opioids,129,129,,true
+2026-05-31,RI,Rhode Island,synthetic_opioids,103,103,,true
+2026-05-31,RI,Rhode Island,psychostimulants,20,20,,true
+2026-05-31,RI,Rhode Island,cocaine,103,103,,true
 2026-05-31,RI,Rhode Island,heroin,,,suppressed,true
-2026-05-31,RI,Rhode Island,natural_semisynthetic_opioids,27,29,,true
-2026-05-31,RI,Rhode Island,methadone,25,26,,true
-2026-06-30,RI,Rhode Island,all_drugs,182,190,,true
-2026-06-30,RI,Rhode Island,opioids,125,130,,true
-2026-06-30,RI,Rhode Island,synthetic_opioids,97,101,,true
-2026-06-30,RI,Rhode Island,psychostimulants,20,21,,true
-2026-06-30,RI,Rhode Island,cocaine,97,101,,true
+2026-05-31,RI,Rhode Island,natural_semisynthetic_opioids,28,28,,true
+2026-05-31,RI,Rhode Island,methadone,25,25,,true
+2026-06-30,RI,Rhode Island,all_drugs,192,193,,true
+2026-06-30,RI,Rhode Island,opioids,133,133,,true
+2026-06-30,RI,Rhode Island,synthetic_opioids,103,103,,true
+2026-06-30,RI,Rhode Island,psychostimulants,21,22,,true
+2026-06-30,RI,Rhode Island,cocaine,103,103,,true
 2026-06-30,RI,Rhode Island,heroin,,,suppressed,true
-2026-06-30,RI,Rhode Island,natural_semisynthetic_opioids,24,26,,true
-2026-06-30,RI,Rhode Island,methadone,30,32,,true
+2026-06-30,RI,Rhode Island,natural_semisynthetic_opioids,25,25,,true
+2026-06-30,RI,Rhode Island,methadone,31,31,,true
+2026-07-31,RI,Rhode Island,all_drugs,194,195,,true
+2026-07-31,RI,Rhode Island,opioids,132,133,,true
+2026-07-31,RI,Rhode Island,synthetic_opioids,101,102,,true
+2026-07-31,RI,Rhode Island,psychostimulants,20,21,,true
+2026-07-31,RI,Rhode Island,cocaine,108,109,,true
+2026-07-31,RI,Rhode Island,heroin,,,suppressed,true
+2026-07-31,RI,Rhode Island,natural_semisynthetic_opioids,24,25,,true
+2026-07-31,RI,Rhode Island,methadone,31,32,,true
 2015-01-31,SC,South Carolina,all_drugs,692,692,,false
 2015-01-31,SC,South Carolina,opioids,508,508,,false
 2015-01-31,SC,South Carolina,synthetic_opioids,110,110,,false
@@ -46457,7 +46786,7 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,SC,South Carolina,heroin,16,16,,false
 2025-12-31,SC,South Carolina,natural_semisynthetic_opioids,169,169,,false
 2025-12-31,SC,South Carolina,methadone,56,56,,false
-2026-01-31,SC,South Carolina,all_drugs,1317,1317,,true
+2026-01-31,SC,South Carolina,all_drugs,1318,1318,,true
 2026-01-31,SC,South Carolina,opioids,836,836,,true
 2026-01-31,SC,South Carolina,synthetic_opioids,690,690,,true
 2026-01-31,SC,South Carolina,psychostimulants,490,490,,true
@@ -46465,46 +46794,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,SC,South Carolina,heroin,15,15,,true
 2026-01-31,SC,South Carolina,natural_semisynthetic_opioids,169,169,,true
 2026-01-31,SC,South Carolina,methadone,57,57,,true
-2026-02-28,SC,South Carolina,all_drugs,1286,1286,,true
-2026-02-28,SC,South Carolina,opioids,807,807,,true
-2026-02-28,SC,South Carolina,synthetic_opioids,664,664,,true
+2026-02-28,SC,South Carolina,all_drugs,1289,1289,,true
+2026-02-28,SC,South Carolina,opioids,809,809,,true
+2026-02-28,SC,South Carolina,synthetic_opioids,665,665,,true
 2026-02-28,SC,South Carolina,psychostimulants,487,487,,true
-2026-02-28,SC,South Carolina,cocaine,354,354,,true
+2026-02-28,SC,South Carolina,cocaine,355,355,,true
 2026-02-28,SC,South Carolina,heroin,14,14,,true
-2026-02-28,SC,South Carolina,natural_semisynthetic_opioids,166,166,,true
+2026-02-28,SC,South Carolina,natural_semisynthetic_opioids,167,167,,true
 2026-02-28,SC,South Carolina,methadone,55,55,,true
-2026-03-31,SC,South Carolina,all_drugs,1252,1252,,true
-2026-03-31,SC,South Carolina,opioids,784,784,,true
-2026-03-31,SC,South Carolina,synthetic_opioids,635,635,,true
+2026-03-31,SC,South Carolina,all_drugs,1255,1255,,true
+2026-03-31,SC,South Carolina,opioids,786,786,,true
+2026-03-31,SC,South Carolina,synthetic_opioids,636,636,,true
 2026-03-31,SC,South Carolina,psychostimulants,477,477,,true
-2026-03-31,SC,South Carolina,cocaine,345,345,,true
+2026-03-31,SC,South Carolina,cocaine,346,346,,true
 2026-03-31,SC,South Carolina,heroin,15,15,,true
-2026-03-31,SC,South Carolina,natural_semisynthetic_opioids,173,173,,true
+2026-03-31,SC,South Carolina,natural_semisynthetic_opioids,174,174,,true
 2026-03-31,SC,South Carolina,methadone,54,54,,true
-2026-04-30,SC,South Carolina,all_drugs,1203,1203,,true
-2026-04-30,SC,South Carolina,opioids,753,753,,true
-2026-04-30,SC,South Carolina,synthetic_opioids,601,601,,true
+2026-04-30,SC,South Carolina,all_drugs,1206,1206,,true
+2026-04-30,SC,South Carolina,opioids,755,755,,true
+2026-04-30,SC,South Carolina,synthetic_opioids,602,602,,true
 2026-04-30,SC,South Carolina,psychostimulants,459,459,,true
-2026-04-30,SC,South Carolina,cocaine,334,334,,true
+2026-04-30,SC,South Carolina,cocaine,335,335,,true
 2026-04-30,SC,South Carolina,heroin,13,13,,true
-2026-04-30,SC,South Carolina,natural_semisynthetic_opioids,169,169,,true
+2026-04-30,SC,South Carolina,natural_semisynthetic_opioids,170,170,,true
 2026-04-30,SC,South Carolina,methadone,56,56,,true
-2026-05-31,SC,South Carolina,all_drugs,1194,1195,,true
-2026-05-31,SC,South Carolina,opioids,731,731,,true
-2026-05-31,SC,South Carolina,synthetic_opioids,575,575,,true
-2026-05-31,SC,South Carolina,psychostimulants,463,464,,true
-2026-05-31,SC,South Carolina,cocaine,347,347,,true
-2026-05-31,SC,South Carolina,heroin,13,14,,true
-2026-05-31,SC,South Carolina,natural_semisynthetic_opioids,170,170,,true
+2026-05-31,SC,South Carolina,all_drugs,1198,1198,,true
+2026-05-31,SC,South Carolina,opioids,734,734,,true
+2026-05-31,SC,South Carolina,synthetic_opioids,576,576,,true
+2026-05-31,SC,South Carolina,psychostimulants,463,463,,true
+2026-05-31,SC,South Carolina,cocaine,348,348,,true
+2026-05-31,SC,South Carolina,heroin,13,13,,true
+2026-05-31,SC,South Carolina,natural_semisynthetic_opioids,172,172,,true
 2026-05-31,SC,South Carolina,methadone,54,54,,true
-2026-06-30,SC,South Carolina,all_drugs,1176,1187,,true
-2026-06-30,SC,South Carolina,opioids,729,735,,true
-2026-06-30,SC,South Carolina,synthetic_opioids,565,570,,true
-2026-06-30,SC,South Carolina,psychostimulants,448,453,,true
-2026-06-30,SC,South Carolina,cocaine,342,345,,true
+2026-06-30,SC,South Carolina,all_drugs,1190,1192,,true
+2026-06-30,SC,South Carolina,opioids,738,739,,true
+2026-06-30,SC,South Carolina,synthetic_opioids,572,573,,true
+2026-06-30,SC,South Carolina,psychostimulants,451,453,,true
+2026-06-30,SC,South Carolina,cocaine,345,346,,true
 2026-06-30,SC,South Carolina,heroin,11,12,,true
-2026-06-30,SC,South Carolina,natural_semisynthetic_opioids,177,179,,true
-2026-06-30,SC,South Carolina,methadone,54,55,,true
+2026-06-30,SC,South Carolina,natural_semisynthetic_opioids,179,180,,true
+2026-06-30,SC,South Carolina,methadone,54,54,,true
+2026-07-31,SC,South Carolina,all_drugs,1178,1190,,true
+2026-07-31,SC,South Carolina,opioids,730,737,,true
+2026-07-31,SC,South Carolina,synthetic_opioids,560,565,,true
+2026-07-31,SC,South Carolina,psychostimulants,441,447,,true
+2026-07-31,SC,South Carolina,cocaine,355,359,,true
+2026-07-31,SC,South Carolina,heroin,,,suppressed,true
+2026-07-31,SC,South Carolina,natural_semisynthetic_opioids,180,183,,true
+2026-07-31,SC,South Carolina,methadone,54,55,,true
 2015-01-31,SD,South Dakota,all_drugs,60,60,,false
 2015-01-31,SD,South Dakota,opioids,32,32,,false
 2015-01-31,SD,South Dakota,synthetic_opioids,,,suppressed,false
@@ -47593,22 +47930,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,SD,South Dakota,heroin,0,0,,true
 2026-04-30,SD,South Dakota,natural_semisynthetic_opioids,19,19,,true
 2026-04-30,SD,South Dakota,methadone,0,0,,true
-2026-05-31,SD,South Dakota,all_drugs,82,82,,true
+2026-05-31,SD,South Dakota,all_drugs,83,83,,true
 2026-05-31,SD,South Dakota,opioids,32,32,,true
 2026-05-31,SD,South Dakota,synthetic_opioids,11,11,,true
-2026-05-31,SD,South Dakota,psychostimulants,26,26,,true
+2026-05-31,SD,South Dakota,psychostimulants,27,27,,true
 2026-05-31,SD,South Dakota,cocaine,,,suppressed,true
 2026-05-31,SD,South Dakota,heroin,0,0,,true
 2026-05-31,SD,South Dakota,natural_semisynthetic_opioids,22,22,,true
 2026-05-31,SD,South Dakota,methadone,0,0,,true
-2026-06-30,SD,South Dakota,all_drugs,82,82,,true
+2026-06-30,SD,South Dakota,all_drugs,83,83,,true
 2026-06-30,SD,South Dakota,opioids,34,34,,true
 2026-06-30,SD,South Dakota,synthetic_opioids,13,13,,true
-2026-06-30,SD,South Dakota,psychostimulants,27,27,,true
+2026-06-30,SD,South Dakota,psychostimulants,28,28,,true
 2026-06-30,SD,South Dakota,cocaine,,,suppressed,true
 2026-06-30,SD,South Dakota,heroin,0,0,,true
 2026-06-30,SD,South Dakota,natural_semisynthetic_opioids,22,22,,true
 2026-06-30,SD,South Dakota,methadone,0,0,,true
+2026-07-31,SD,South Dakota,all_drugs,85,85,,true
+2026-07-31,SD,South Dakota,opioids,38,38,,true
+2026-07-31,SD,South Dakota,synthetic_opioids,16,16,,true
+2026-07-31,SD,South Dakota,psychostimulants,28,28,,true
+2026-07-31,SD,South Dakota,cocaine,,,suppressed,true
+2026-07-31,SD,South Dakota,heroin,0,0,,true
+2026-07-31,SD,South Dakota,natural_semisynthetic_opioids,23,23,,true
+2026-07-31,SD,South Dakota,methadone,0,0,,true
 2015-01-31,TN,Tennessee,all_drugs,1296,1309,,false
 2015-01-31,TN,Tennessee,opioids,,,low_quality,false
 2015-01-31,TN,Tennessee,synthetic_opioids,,,low_quality,false
@@ -48673,46 +49018,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,TN,Tennessee,heroin,19,19,,true
 2026-01-31,TN,Tennessee,natural_semisynthetic_opioids,218,218,,true
 2026-01-31,TN,Tennessee,methadone,49,49,,true
-2026-02-28,TN,Tennessee,all_drugs,2078,2078,,true
-2026-02-28,TN,Tennessee,opioids,1392,1392,,true
-2026-02-28,TN,Tennessee,synthetic_opioids,1219,1219,,true
-2026-02-28,TN,Tennessee,psychostimulants,864,864,,true
+2026-02-28,TN,Tennessee,all_drugs,2080,2080,,true
+2026-02-28,TN,Tennessee,opioids,1394,1394,,true
+2026-02-28,TN,Tennessee,synthetic_opioids,1221,1221,,true
+2026-02-28,TN,Tennessee,psychostimulants,865,865,,true
 2026-02-28,TN,Tennessee,cocaine,576,576,,true
 2026-02-28,TN,Tennessee,heroin,17,17,,true
 2026-02-28,TN,Tennessee,natural_semisynthetic_opioids,234,234,,true
 2026-02-28,TN,Tennessee,methadone,52,52,,true
-2026-03-31,TN,Tennessee,all_drugs,2037,2037,,true
-2026-03-31,TN,Tennessee,opioids,1347,1347,,true
-2026-03-31,TN,Tennessee,synthetic_opioids,1166,1166,,true
-2026-03-31,TN,Tennessee,psychostimulants,834,834,,true
+2026-03-31,TN,Tennessee,all_drugs,2040,2040,,true
+2026-03-31,TN,Tennessee,opioids,1350,1350,,true
+2026-03-31,TN,Tennessee,synthetic_opioids,1169,1169,,true
+2026-03-31,TN,Tennessee,psychostimulants,835,835,,true
 2026-03-31,TN,Tennessee,cocaine,567,567,,true
 2026-03-31,TN,Tennessee,heroin,15,15,,true
 2026-03-31,TN,Tennessee,natural_semisynthetic_opioids,239,239,,true
-2026-03-31,TN,Tennessee,methadone,50,51,,true
-2026-04-30,TN,Tennessee,all_drugs,2007,2007,,true
-2026-04-30,TN,Tennessee,opioids,1327,1327,,true
-2026-04-30,TN,Tennessee,synthetic_opioids,1143,1143,,true
-2026-04-30,TN,Tennessee,psychostimulants,830,831,,true
+2026-03-31,TN,Tennessee,methadone,50,50,,true
+2026-04-30,TN,Tennessee,all_drugs,2010,2010,,true
+2026-04-30,TN,Tennessee,opioids,1330,1330,,true
+2026-04-30,TN,Tennessee,synthetic_opioids,1146,1146,,true
+2026-04-30,TN,Tennessee,psychostimulants,831,831,,true
 2026-04-30,TN,Tennessee,cocaine,553,553,,true
-2026-04-30,TN,Tennessee,heroin,13,14,,true
+2026-04-30,TN,Tennessee,heroin,13,13,,true
 2026-04-30,TN,Tennessee,natural_semisynthetic_opioids,250,250,,true
 2026-04-30,TN,Tennessee,methadone,52,52,,true
-2026-05-31,TN,Tennessee,all_drugs,1966,1969,,true
-2026-05-31,TN,Tennessee,opioids,1286,1288,,true
-2026-05-31,TN,Tennessee,synthetic_opioids,1093,1095,,true
-2026-05-31,TN,Tennessee,psychostimulants,823,825,,true
-2026-05-31,TN,Tennessee,cocaine,535,536,,true
+2026-05-31,TN,Tennessee,all_drugs,1969,1970,,true
+2026-05-31,TN,Tennessee,opioids,1289,1289,,true
+2026-05-31,TN,Tennessee,synthetic_opioids,1096,1096,,true
+2026-05-31,TN,Tennessee,psychostimulants,824,825,,true
+2026-05-31,TN,Tennessee,cocaine,535,535,,true
 2026-05-31,TN,Tennessee,heroin,15,16,,true
-2026-05-31,TN,Tennessee,natural_semisynthetic_opioids,249,250,,true
+2026-05-31,TN,Tennessee,natural_semisynthetic_opioids,249,249,,true
 2026-05-31,TN,Tennessee,methadone,54,54,,true
-2026-06-30,TN,Tennessee,all_drugs,1930,1941,,true
-2026-06-30,TN,Tennessee,opioids,1258,1264,,true
-2026-06-30,TN,Tennessee,synthetic_opioids,1064,1069,,true
-2026-06-30,TN,Tennessee,psychostimulants,799,805,,true
-2026-06-30,TN,Tennessee,cocaine,518,521,,true
+2026-06-30,TN,Tennessee,all_drugs,1935,1942,,true
+2026-06-30,TN,Tennessee,opioids,1262,1266,,true
+2026-06-30,TN,Tennessee,synthetic_opioids,1068,1071,,true
+2026-06-30,TN,Tennessee,psychostimulants,800,804,,true
+2026-06-30,TN,Tennessee,cocaine,518,520,,true
 2026-06-30,TN,Tennessee,heroin,14,15,,true
-2026-06-30,TN,Tennessee,natural_semisynthetic_opioids,250,252,,true
+2026-06-30,TN,Tennessee,natural_semisynthetic_opioids,251,252,,true
 2026-06-30,TN,Tennessee,methadone,53,54,,true
+2026-07-31,TN,Tennessee,all_drugs,1919,1931,,true
+2026-07-31,TN,Tennessee,opioids,1255,1262,,true
+2026-07-31,TN,Tennessee,synthetic_opioids,1051,1057,,true
+2026-07-31,TN,Tennessee,psychostimulants,773,779,,true
+2026-07-31,TN,Tennessee,cocaine,517,521,,true
+2026-07-31,TN,Tennessee,heroin,13,14,,true
+2026-07-31,TN,Tennessee,natural_semisynthetic_opioids,260,262,,true
+2026-07-31,TN,Tennessee,methadone,50,51,,true
 2015-01-31,TX,Texas,all_drugs,2577,2608,,false
 2015-01-31,TX,Texas,opioids,,,low_quality,false
 2015-01-31,TX,Texas,synthetic_opioids,,,low_quality,false
@@ -49769,54 +50122,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,TX,Texas,heroin,215,215,,false
 2025-12-31,TX,Texas,natural_semisynthetic_opioids,429,429,,false
 2025-12-31,TX,Texas,methadone,106,106,,false
-2026-01-31,TX,Texas,all_drugs,4446,4446,,true
-2026-01-31,TX,Texas,opioids,1908,1908,,true
-2026-01-31,TX,Texas,synthetic_opioids,1403,1403,,true
-2026-01-31,TX,Texas,psychostimulants,1852,1852,,true
-2026-01-31,TX,Texas,cocaine,1418,1418,,true
+2026-01-31,TX,Texas,all_drugs,4453,4453,,true
+2026-01-31,TX,Texas,opioids,1912,1912,,true
+2026-01-31,TX,Texas,synthetic_opioids,1407,1407,,true
+2026-01-31,TX,Texas,psychostimulants,1855,1855,,true
+2026-01-31,TX,Texas,cocaine,1419,1419,,true
 2026-01-31,TX,Texas,heroin,209,209,,true
 2026-01-31,TX,Texas,natural_semisynthetic_opioids,419,419,,true
 2026-01-31,TX,Texas,methadone,103,103,,true
-2026-02-28,TX,Texas,all_drugs,4449,4458,,true
-2026-02-28,TX,Texas,opioids,1942,1946,,true
-2026-02-28,TX,Texas,synthetic_opioids,1422,1426,,true
-2026-02-28,TX,Texas,psychostimulants,1831,1838,,true
-2026-02-28,TX,Texas,cocaine,1424,1427,,true
+2026-02-28,TX,Texas,all_drugs,4457,4461,,true
+2026-02-28,TX,Texas,opioids,1946,1948,,true
+2026-02-28,TX,Texas,synthetic_opioids,1426,1428,,true
+2026-02-28,TX,Texas,psychostimulants,1835,1840,,true
+2026-02-28,TX,Texas,cocaine,1425,1426,,true
 2026-02-28,TX,Texas,heroin,208,209,,true
-2026-02-28,TX,Texas,natural_semisynthetic_opioids,436,437,,true
+2026-02-28,TX,Texas,natural_semisynthetic_opioids,436,436,,true
 2026-02-28,TX,Texas,methadone,111,112,,true
-2026-03-31,TX,Texas,all_drugs,4443,4472,,true
-2026-03-31,TX,Texas,opioids,1909,1922,,true
-2026-03-31,TX,Texas,synthetic_opioids,1377,1386,,true
-2026-03-31,TX,Texas,psychostimulants,1819,1834,,true
-2026-03-31,TX,Texas,cocaine,1408,1416,,true
+2026-03-31,TX,Texas,all_drugs,4453,4476,,true
+2026-03-31,TX,Texas,opioids,1913,1923,,true
+2026-03-31,TX,Texas,synthetic_opioids,1381,1388,,true
+2026-03-31,TX,Texas,psychostimulants,1823,1835,,true
+2026-03-31,TX,Texas,cocaine,1411,1417,,true
 2026-03-31,TX,Texas,heroin,206,208,,true
-2026-03-31,TX,Texas,natural_semisynthetic_opioids,445,449,,true
+2026-03-31,TX,Texas,natural_semisynthetic_opioids,445,448,,true
 2026-03-31,TX,Texas,methadone,113,115,,true
-2026-04-30,TX,Texas,all_drugs,4450,4492,,true
-2026-04-30,TX,Texas,opioids,1891,1908,,true
-2026-04-30,TX,Texas,synthetic_opioids,1350,1362,,true
-2026-04-30,TX,Texas,psychostimulants,1834,1855,,true
-2026-04-30,TX,Texas,cocaine,1419,1431,,true
+2026-04-30,TX,Texas,all_drugs,4465,4498,,true
+2026-04-30,TX,Texas,opioids,1897,1910,,true
+2026-04-30,TX,Texas,synthetic_opioids,1355,1364,,true
+2026-04-30,TX,Texas,psychostimulants,1838,1855,,true
+2026-04-30,TX,Texas,cocaine,1422,1431,,true
 2026-04-30,TX,Texas,heroin,195,197,,true
-2026-04-30,TX,Texas,natural_semisynthetic_opioids,446,452,,true
+2026-04-30,TX,Texas,natural_semisynthetic_opioids,447,451,,true
 2026-04-30,TX,Texas,methadone,109,111,,true
-2026-05-31,TX,Texas,all_drugs,4392,4452,,true
-2026-05-31,TX,Texas,opioids,1841,1865,,true
-2026-05-31,TX,Texas,synthetic_opioids,1285,1302,,true
-2026-05-31,TX,Texas,psychostimulants,1814,1843,,true
-2026-05-31,TX,Texas,cocaine,1392,1410,,true
+2026-05-31,TX,Texas,all_drugs,4413,4461,,true
+2026-05-31,TX,Texas,opioids,1850,1869,,true
+2026-05-31,TX,Texas,synthetic_opioids,1290,1303,,true
+2026-05-31,TX,Texas,psychostimulants,1820,1843,,true
+2026-05-31,TX,Texas,cocaine,1395,1409,,true
 2026-05-31,TX,Texas,heroin,193,196,,true
-2026-05-31,TX,Texas,natural_semisynthetic_opioids,454,462,,true
+2026-05-31,TX,Texas,natural_semisynthetic_opioids,458,464,,true
 2026-05-31,TX,Texas,methadone,107,109,,true
-2026-06-30,TX,Texas,all_drugs,4383,4471,,true
-2026-06-30,TX,Texas,opioids,1820,1855,,true
-2026-06-30,TX,Texas,synthetic_opioids,1246,1269,,true
-2026-06-30,TX,Texas,psychostimulants,1816,1857,,true
-2026-06-30,TX,Texas,cocaine,1372,1399,,true
-2026-06-30,TX,Texas,heroin,178,182,,true
-2026-06-30,TX,Texas,natural_semisynthetic_opioids,473,485,,true
-2026-06-30,TX,Texas,methadone,104,107,,true
+2026-06-30,TX,Texas,all_drugs,4413,4483,,true
+2026-06-30,TX,Texas,opioids,1832,1859,,true
+2026-06-30,TX,Texas,synthetic_opioids,1254,1273,,true
+2026-06-30,TX,Texas,psychostimulants,1825,1858,,true
+2026-06-30,TX,Texas,cocaine,1379,1401,,true
+2026-06-30,TX,Texas,heroin,178,181,,true
+2026-06-30,TX,Texas,natural_semisynthetic_opioids,477,486,,true
+2026-06-30,TX,Texas,methadone,104,106,,true
+2026-07-31,TX,Texas,all_drugs,4428,4536,,true
+2026-07-31,TX,Texas,opioids,1873,1917,,true
+2026-07-31,TX,Texas,synthetic_opioids,1271,1300,,true
+2026-07-31,TX,Texas,psychostimulants,1819,1869,,true
+2026-07-31,TX,Texas,cocaine,1367,1402,,true
+2026-07-31,TX,Texas,heroin,171,175,,true
+2026-07-31,TX,Texas,natural_semisynthetic_opioids,497,512,,true
+2026-07-31,TX,Texas,methadone,107,110,,true
 2015-01-31,UT,Utah,all_drugs,619,638,,false
 2015-01-31,UT,Utah,opioids,464,478,,false
 2015-01-31,UT,Utah,synthetic_opioids,68,70,,false
@@ -50905,22 +51266,30 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-04-30,UT,Utah,heroin,34,35,,true
 2026-04-30,UT,Utah,natural_semisynthetic_opioids,142,143,,true
 2026-04-30,UT,Utah,methadone,31,32,,true
-2026-05-31,UT,Utah,all_drugs,639,645,,true
-2026-05-31,UT,Utah,opioids,420,424,,true
-2026-05-31,UT,Utah,synthetic_opioids,267,270,,true
-2026-05-31,UT,Utah,psychostimulants,283,287,,true
+2026-05-31,UT,Utah,all_drugs,640,646,,true
+2026-05-31,UT,Utah,opioids,421,425,,true
+2026-05-31,UT,Utah,synthetic_opioids,268,270,,true
+2026-05-31,UT,Utah,psychostimulants,284,287,,true
 2026-05-31,UT,Utah,cocaine,61,62,,true
 2026-05-31,UT,Utah,heroin,33,34,,true
 2026-05-31,UT,Utah,natural_semisynthetic_opioids,140,142,,true
 2026-05-31,UT,Utah,methadone,31,32,,true
-2026-06-30,UT,Utah,all_drugs,636,644,,true
-2026-06-30,UT,Utah,opioids,429,434,,true
-2026-06-30,UT,Utah,synthetic_opioids,274,278,,true
-2026-06-30,UT,Utah,psychostimulants,281,285,,true
+2026-06-30,UT,Utah,all_drugs,637,645,,true
+2026-06-30,UT,Utah,opioids,430,435,,true
+2026-06-30,UT,Utah,synthetic_opioids,275,278,,true
+2026-06-30,UT,Utah,psychostimulants,282,286,,true
 2026-06-30,UT,Utah,cocaine,70,71,,true
 2026-06-30,UT,Utah,heroin,31,32,,true
-2026-06-30,UT,Utah,natural_semisynthetic_opioids,142,145,,true
+2026-06-30,UT,Utah,natural_semisynthetic_opioids,142,144,,true
 2026-06-30,UT,Utah,methadone,36,37,,true
+2026-07-31,UT,Utah,all_drugs,631,642,,true
+2026-07-31,UT,Utah,opioids,430,437,,true
+2026-07-31,UT,Utah,synthetic_opioids,285,290,,true
+2026-07-31,UT,Utah,psychostimulants,282,288,,true
+2026-07-31,UT,Utah,cocaine,77,79,,true
+2026-07-31,UT,Utah,heroin,27,28,,true
+2026-07-31,UT,Utah,natural_semisynthetic_opioids,139,142,,true
+2026-07-31,UT,Utah,methadone,32,33,,true
 2015-01-31,VA,Virginia,all_drugs,959,959,,false
 2015-01-31,VA,Virginia,opioids,748,748,,false
 2015-01-31,VA,Virginia,synthetic_opioids,182,182,,false
@@ -51985,46 +52354,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,VA,Virginia,heroin,65,65,,true
 2026-01-31,VA,Virginia,natural_semisynthetic_opioids,116,116,,true
 2026-01-31,VA,Virginia,methadone,77,77,,true
-2026-02-28,VA,Virginia,all_drugs,1270,1270,,true
-2026-02-28,VA,Virginia,opioids,848,848,,true
-2026-02-28,VA,Virginia,synthetic_opioids,714,714,,true
+2026-02-28,VA,Virginia,all_drugs,1271,1271,,true
+2026-02-28,VA,Virginia,opioids,849,849,,true
+2026-02-28,VA,Virginia,synthetic_opioids,715,715,,true
 2026-02-28,VA,Virginia,psychostimulants,303,303,,true
 2026-02-28,VA,Virginia,cocaine,470,470,,true
 2026-02-28,VA,Virginia,heroin,59,59,,true
 2026-02-28,VA,Virginia,natural_semisynthetic_opioids,126,126,,true
 2026-02-28,VA,Virginia,methadone,83,83,,true
-2026-03-31,VA,Virginia,all_drugs,1265,1265,,true
-2026-03-31,VA,Virginia,opioids,827,827,,true
-2026-03-31,VA,Virginia,synthetic_opioids,704,704,,true
+2026-03-31,VA,Virginia,all_drugs,1267,1267,,true
+2026-03-31,VA,Virginia,opioids,829,829,,true
+2026-03-31,VA,Virginia,synthetic_opioids,706,706,,true
 2026-03-31,VA,Virginia,psychostimulants,310,310,,true
 2026-03-31,VA,Virginia,cocaine,472,472,,true
 2026-03-31,VA,Virginia,heroin,51,51,,true
 2026-03-31,VA,Virginia,natural_semisynthetic_opioids,115,115,,true
 2026-03-31,VA,Virginia,methadone,80,80,,true
-2026-04-30,VA,Virginia,all_drugs,1238,1238,,true
-2026-04-30,VA,Virginia,opioids,816,816,,true
-2026-04-30,VA,Virginia,synthetic_opioids,694,694,,true
+2026-04-30,VA,Virginia,all_drugs,1240,1240,,true
+2026-04-30,VA,Virginia,opioids,818,818,,true
+2026-04-30,VA,Virginia,synthetic_opioids,696,696,,true
 2026-04-30,VA,Virginia,psychostimulants,294,294,,true
 2026-04-30,VA,Virginia,cocaine,471,471,,true
 2026-04-30,VA,Virginia,heroin,44,44,,true
 2026-04-30,VA,Virginia,natural_semisynthetic_opioids,114,114,,true
 2026-04-30,VA,Virginia,methadone,79,79,,true
-2026-05-31,VA,Virginia,all_drugs,1222,1222,,true
-2026-05-31,VA,Virginia,opioids,802,802,,true
-2026-05-31,VA,Virginia,synthetic_opioids,673,673,,true
+2026-05-31,VA,Virginia,all_drugs,1227,1227,,true
+2026-05-31,VA,Virginia,opioids,806,806,,true
+2026-05-31,VA,Virginia,synthetic_opioids,677,677,,true
 2026-05-31,VA,Virginia,psychostimulants,283,283,,true
-2026-05-31,VA,Virginia,cocaine,466,466,,true
+2026-05-31,VA,Virginia,cocaine,467,467,,true
 2026-05-31,VA,Virginia,heroin,38,38,,true
-2026-05-31,VA,Virginia,natural_semisynthetic_opioids,117,117,,true
+2026-05-31,VA,Virginia,natural_semisynthetic_opioids,118,118,,true
 2026-05-31,VA,Virginia,methadone,79,79,,true
-2026-06-30,VA,Virginia,all_drugs,1214,1216,,true
-2026-06-30,VA,Virginia,opioids,811,812,,true
-2026-06-30,VA,Virginia,synthetic_opioids,679,680,,true
-2026-06-30,VA,Virginia,psychostimulants,277,278,,true
-2026-06-30,VA,Virginia,cocaine,466,467,,true
-2026-06-30,VA,Virginia,heroin,31,32,,true
-2026-06-30,VA,Virginia,natural_semisynthetic_opioids,120,121,,true
-2026-06-30,VA,Virginia,methadone,79,79,,true
+2026-06-30,VA,Virginia,all_drugs,1230,1230,,true
+2026-06-30,VA,Virginia,opioids,825,825,,true
+2026-06-30,VA,Virginia,synthetic_opioids,692,692,,true
+2026-06-30,VA,Virginia,psychostimulants,278,278,,true
+2026-06-30,VA,Virginia,cocaine,471,471,,true
+2026-06-30,VA,Virginia,heroin,31,31,,true
+2026-06-30,VA,Virginia,natural_semisynthetic_opioids,123,123,,true
+2026-06-30,VA,Virginia,methadone,80,80,,true
+2026-07-31,VA,Virginia,all_drugs,1208,1214,,true
+2026-07-31,VA,Virginia,opioids,814,818,,true
+2026-07-31,VA,Virginia,synthetic_opioids,674,677,,true
+2026-07-31,VA,Virginia,psychostimulants,279,281,,true
+2026-07-31,VA,Virginia,cocaine,470,473,,true
+2026-07-31,VA,Virginia,heroin,31,32,,true
+2026-07-31,VA,Virginia,natural_semisynthetic_opioids,133,134,,true
+2026-07-31,VA,Virginia,methadone,80,81,,true
 2015-01-31,VT,Vermont,all_drugs,76,76,,false
 2015-01-31,VT,Vermont,opioids,58,58,,false
 2015-01-31,VT,Vermont,synthetic_opioids,20,20,,false
@@ -53129,6 +53506,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,VT,Vermont,heroin,0,0,,true
 2026-06-30,VT,Vermont,natural_semisynthetic_opioids,10,10,,true
 2026-06-30,VT,Vermont,methadone,16,16,,true
+2026-07-31,VT,Vermont,all_drugs,151,151,,true
+2026-07-31,VT,Vermont,opioids,116,116,,true
+2026-07-31,VT,Vermont,synthetic_opioids,100,100,,true
+2026-07-31,VT,Vermont,psychostimulants,15,15,,true
+2026-07-31,VT,Vermont,cocaine,81,81,,true
+2026-07-31,VT,Vermont,heroin,0,0,,true
+2026-07-31,VT,Vermont,natural_semisynthetic_opioids,,,suppressed,true
+2026-07-31,VT,Vermont,methadone,17,17,,true
 2015-01-31,WA,Washington,all_drugs,996,996,,false
 2015-01-31,WA,Washington,opioids,678,678,,false
 2015-01-31,WA,Washington,synthetic_opioids,67,67,,false
@@ -54193,46 +54578,54 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-01-31,WA,Washington,heroin,26,26,,true
 2026-01-31,WA,Washington,natural_semisynthetic_opioids,175,175,,true
 2026-01-31,WA,Washington,methadone,153,153,,true
-2026-02-28,WA,Washington,all_drugs,2755,2755,,true
-2026-02-28,WA,Washington,opioids,2139,2139,,true
+2026-02-28,WA,Washington,all_drugs,2756,2756,,true
+2026-02-28,WA,Washington,opioids,2140,2140,,true
 2026-02-28,WA,Washington,synthetic_opioids,1957,1957,,true
 2026-02-28,WA,Washington,psychostimulants,1621,1621,,true
 2026-02-28,WA,Washington,cocaine,467,467,,true
 2026-02-28,WA,Washington,heroin,24,24,,true
 2026-02-28,WA,Washington,natural_semisynthetic_opioids,171,171,,true
-2026-02-28,WA,Washington,methadone,153,153,,true
-2026-03-31,WA,Washington,all_drugs,2630,2630,,true
+2026-02-28,WA,Washington,methadone,154,154,,true
+2026-03-31,WA,Washington,all_drugs,2631,2631,,true
 2026-03-31,WA,Washington,opioids,2017,2017,,true
 2026-03-31,WA,Washington,synthetic_opioids,1838,1838,,true
-2026-03-31,WA,Washington,psychostimulants,1530,1530,,true
-2026-03-31,WA,Washington,cocaine,444,444,,true
+2026-03-31,WA,Washington,psychostimulants,1531,1531,,true
+2026-03-31,WA,Washington,cocaine,443,443,,true
 2026-03-31,WA,Washington,heroin,21,21,,true
 2026-03-31,WA,Washington,natural_semisynthetic_opioids,154,154,,true
 2026-03-31,WA,Washington,methadone,146,146,,true
-2026-04-30,WA,Washington,all_drugs,2547,2547,,true
-2026-04-30,WA,Washington,opioids,1931,1931,,true
-2026-04-30,WA,Washington,synthetic_opioids,1741,1741,,true
-2026-04-30,WA,Washington,psychostimulants,1463,1463,,true
+2026-04-30,WA,Washington,all_drugs,2549,2549,,true
+2026-04-30,WA,Washington,opioids,1932,1932,,true
+2026-04-30,WA,Washington,synthetic_opioids,1742,1742,,true
+2026-04-30,WA,Washington,psychostimulants,1464,1464,,true
 2026-04-30,WA,Washington,cocaine,424,424,,true
 2026-04-30,WA,Washington,heroin,20,20,,true
 2026-04-30,WA,Washington,natural_semisynthetic_opioids,164,164,,true
 2026-04-30,WA,Washington,methadone,148,148,,true
-2026-05-31,WA,Washington,all_drugs,2521,2527,,true
-2026-05-31,WA,Washington,opioids,1895,1899,,true
-2026-05-31,WA,Washington,synthetic_opioids,1704,1708,,true
-2026-05-31,WA,Washington,psychostimulants,1428,1433,,true
-2026-05-31,WA,Washington,cocaine,418,419,,true
+2026-05-31,WA,Washington,all_drugs,2526,2526,,true
+2026-05-31,WA,Washington,opioids,1898,1898,,true
+2026-05-31,WA,Washington,synthetic_opioids,1707,1707,,true
+2026-05-31,WA,Washington,psychostimulants,1431,1432,,true
+2026-05-31,WA,Washington,cocaine,418,418,,true
 2026-05-31,WA,Washington,heroin,20,21,,true
-2026-05-31,WA,Washington,natural_semisynthetic_opioids,163,164,,true
+2026-05-31,WA,Washington,natural_semisynthetic_opioids,163,163,,true
 2026-05-31,WA,Washington,methadone,144,144,,true
-2026-06-30,WA,Washington,all_drugs,2495,2522,,true
-2026-06-30,WA,Washington,opioids,1886,1904,,true
-2026-06-30,WA,Washington,synthetic_opioids,1708,1725,,true
-2026-06-30,WA,Washington,psychostimulants,1420,1438,,true
-2026-06-30,WA,Washington,cocaine,424,429,,true
+2026-06-30,WA,Washington,all_drugs,2507,2520,,true
+2026-06-30,WA,Washington,opioids,1895,1903,,true
+2026-06-30,WA,Washington,synthetic_opioids,1715,1722,,true
+2026-06-30,WA,Washington,psychostimulants,1425,1434,,true
+2026-06-30,WA,Washington,cocaine,425,427,,true
 2026-06-30,WA,Washington,heroin,21,22,,true
-2026-06-30,WA,Washington,natural_semisynthetic_opioids,151,153,,true
-2026-06-30,WA,Washington,methadone,148,150,,true
+2026-06-30,WA,Washington,natural_semisynthetic_opioids,154,155,,true
+2026-06-30,WA,Washington,methadone,148,149,,true
+2026-07-31,WA,Washington,all_drugs,2467,2496,,true
+2026-07-31,WA,Washington,opioids,1854,1874,,true
+2026-07-31,WA,Washington,synthetic_opioids,1676,1693,,true
+2026-07-31,WA,Washington,psychostimulants,1400,1419,,true
+2026-07-31,WA,Washington,cocaine,420,425,,true
+2026-07-31,WA,Washington,heroin,20,21,,true
+2026-07-31,WA,Washington,natural_semisynthetic_opioids,148,150,,true
+2026-07-31,WA,Washington,methadone,147,149,,true
 2015-01-31,WI,Wisconsin,all_drugs,849,849,,false
 2015-01-31,WI,Wisconsin,opioids,,,low_quality,false
 2015-01-31,WI,Wisconsin,synthetic_opioids,,,low_quality,false
@@ -55289,54 +55682,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,WI,Wisconsin,heroin,76,77,,false
 2025-12-31,WI,Wisconsin,natural_semisynthetic_opioids,137,138,,false
 2025-12-31,WI,Wisconsin,methadone,39,40,,false
-2026-01-31,WI,Wisconsin,all_drugs,978,984,,true
-2026-01-31,WI,Wisconsin,opioids,623,627,,true
-2026-01-31,WI,Wisconsin,synthetic_opioids,521,525,,true
-2026-01-31,WI,Wisconsin,psychostimulants,219,221,,true
+2026-01-31,WI,Wisconsin,all_drugs,980,985,,true
+2026-01-31,WI,Wisconsin,opioids,623,626,,true
+2026-01-31,WI,Wisconsin,synthetic_opioids,521,524,,true
+2026-01-31,WI,Wisconsin,psychostimulants,221,223,,true
 2026-01-31,WI,Wisconsin,cocaine,426,429,,true
 2026-01-31,WI,Wisconsin,heroin,74,75,,true
 2026-01-31,WI,Wisconsin,natural_semisynthetic_opioids,129,130,,true
 2026-01-31,WI,Wisconsin,methadone,41,42,,true
-2026-02-28,WI,Wisconsin,all_drugs,965,977,,true
-2026-02-28,WI,Wisconsin,opioids,618,626,,true
-2026-02-28,WI,Wisconsin,synthetic_opioids,511,518,,true
-2026-02-28,WI,Wisconsin,psychostimulants,218,222,,true
-2026-02-28,WI,Wisconsin,cocaine,417,423,,true
+2026-02-28,WI,Wisconsin,all_drugs,970,979,,true
+2026-02-28,WI,Wisconsin,opioids,620,626,,true
+2026-02-28,WI,Wisconsin,synthetic_opioids,513,518,,true
+2026-02-28,WI,Wisconsin,psychostimulants,221,224,,true
+2026-02-28,WI,Wisconsin,cocaine,417,421,,true
 2026-02-28,WI,Wisconsin,heroin,67,68,,true
 2026-02-28,WI,Wisconsin,natural_semisynthetic_opioids,127,129,,true
 2026-02-28,WI,Wisconsin,methadone,38,39,,true
-2026-03-31,WI,Wisconsin,all_drugs,966,989,,true
-2026-03-31,WI,Wisconsin,opioids,625,640,,true
-2026-03-31,WI,Wisconsin,synthetic_opioids,521,533,,true
-2026-03-31,WI,Wisconsin,psychostimulants,220,226,,true
-2026-03-31,WI,Wisconsin,cocaine,415,425,,true
+2026-03-31,WI,Wisconsin,all_drugs,972,992,,true
+2026-03-31,WI,Wisconsin,opioids,627,640,,true
+2026-03-31,WI,Wisconsin,synthetic_opioids,523,533,,true
+2026-03-31,WI,Wisconsin,psychostimulants,223,229,,true
+2026-03-31,WI,Wisconsin,cocaine,416,424,,true
 2026-03-31,WI,Wisconsin,heroin,75,77,,true
 2026-03-31,WI,Wisconsin,natural_semisynthetic_opioids,130,134,,true
 2026-03-31,WI,Wisconsin,methadone,40,42,,true
-2026-04-30,WI,Wisconsin,all_drugs,961,993,,true
-2026-04-30,WI,Wisconsin,opioids,617,637,,true
-2026-04-30,WI,Wisconsin,synthetic_opioids,515,531,,true
-2026-04-30,WI,Wisconsin,psychostimulants,220,229,,true
-2026-04-30,WI,Wisconsin,cocaine,409,423,,true
-2026-04-30,WI,Wisconsin,heroin,75,78,,true
-2026-04-30,WI,Wisconsin,natural_semisynthetic_opioids,129,135,,true
+2026-04-30,WI,Wisconsin,all_drugs,969,997,,true
+2026-04-30,WI,Wisconsin,opioids,621,638,,true
+2026-04-30,WI,Wisconsin,synthetic_opioids,519,533,,true
+2026-04-30,WI,Wisconsin,psychostimulants,224,232,,true
+2026-04-30,WI,Wisconsin,cocaine,410,422,,true
+2026-04-30,WI,Wisconsin,heroin,75,77,,true
+2026-04-30,WI,Wisconsin,natural_semisynthetic_opioids,130,135,,true
 2026-04-30,WI,Wisconsin,methadone,41,43,,true
-2026-05-31,WI,Wisconsin,all_drugs,958,997,,true
-2026-05-31,WI,Wisconsin,opioids,616,641,,true
-2026-05-31,WI,Wisconsin,synthetic_opioids,512,532,,true
-2026-05-31,WI,Wisconsin,psychostimulants,212,222,,true
-2026-05-31,WI,Wisconsin,cocaine,413,430,,true
+2026-05-31,WI,Wisconsin,all_drugs,966,1001,,true
+2026-05-31,WI,Wisconsin,opioids,620,642,,true
+2026-05-31,WI,Wisconsin,synthetic_opioids,516,534,,true
+2026-05-31,WI,Wisconsin,psychostimulants,216,225,,true
+2026-05-31,WI,Wisconsin,cocaine,414,429,,true
 2026-05-31,WI,Wisconsin,heroin,72,75,,true
-2026-05-31,WI,Wisconsin,natural_semisynthetic_opioids,133,140,,true
+2026-05-31,WI,Wisconsin,natural_semisynthetic_opioids,134,140,,true
 2026-05-31,WI,Wisconsin,methadone,40,42,,true
-2026-06-30,WI,Wisconsin,all_drugs,940,989,,true
-2026-06-30,WI,Wisconsin,opioids,598,628,,true
-2026-06-30,WI,Wisconsin,synthetic_opioids,501,526,,true
-2026-06-30,WI,Wisconsin,psychostimulants,207,219,,true
-2026-06-30,WI,Wisconsin,cocaine,418,441,,true
-2026-06-30,WI,Wisconsin,heroin,75,79,,true
-2026-06-30,WI,Wisconsin,natural_semisynthetic_opioids,126,135,,true
-2026-06-30,WI,Wisconsin,methadone,41,44,,true
+2026-06-30,WI,Wisconsin,all_drugs,951,994,,true
+2026-06-30,WI,Wisconsin,opioids,605,631,,true
+2026-06-30,WI,Wisconsin,synthetic_opioids,506,527,,true
+2026-06-30,WI,Wisconsin,psychostimulants,210,221,,true
+2026-06-30,WI,Wisconsin,cocaine,420,439,,true
+2026-06-30,WI,Wisconsin,heroin,76,79,,true
+2026-06-30,WI,Wisconsin,natural_semisynthetic_opioids,128,135,,true
+2026-06-30,WI,Wisconsin,methadone,42,45,,true
+2026-07-31,WI,Wisconsin,all_drugs,933,987,,true
+2026-07-31,WI,Wisconsin,opioids,593,627,,true
+2026-07-31,WI,Wisconsin,synthetic_opioids,496,523,,true
+2026-07-31,WI,Wisconsin,psychostimulants,207,221,,true
+2026-07-31,WI,Wisconsin,cocaine,417,443,,true
+2026-07-31,WI,Wisconsin,heroin,79,83,,true
+2026-07-31,WI,Wisconsin,natural_semisynthetic_opioids,123,132,,true
+2026-07-31,WI,Wisconsin,methadone,39,42,,true
 2015-01-31,WV,West Virginia,all_drugs,644,650,,false
 2015-01-31,WV,West Virginia,opioids,580,585,,false
 2015-01-31,WV,West Virginia,synthetic_opioids,128,130,,false
@@ -56393,54 +56794,62 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,WV,West Virginia,heroin,,,suppressed,false
 2025-12-31,WV,West Virginia,natural_semisynthetic_opioids,72,73,,false
 2025-12-31,WV,West Virginia,methadone,57,58,,false
-2026-01-31,WV,West Virginia,all_drugs,658,670,,true
-2026-01-31,WV,West Virginia,opioids,497,506,,true
-2026-01-31,WV,West Virginia,synthetic_opioids,446,454,,true
-2026-01-31,WV,West Virginia,psychostimulants,345,352,,true
+2026-01-31,WV,West Virginia,all_drugs,662,673,,true
+2026-01-31,WV,West Virginia,opioids,501,509,,true
+2026-01-31,WV,West Virginia,synthetic_opioids,449,456,,true
+2026-01-31,WV,West Virginia,psychostimulants,347,353,,true
 2026-01-31,WV,West Virginia,cocaine,124,127,,true
 2026-01-31,WV,West Virginia,heroin,,,suppressed,true
-2026-01-31,WV,West Virginia,natural_semisynthetic_opioids,73,75,,true
-2026-01-31,WV,West Virginia,methadone,54,56,,true
-2026-02-28,WV,West Virginia,all_drugs,667,682,,true
-2026-02-28,WV,West Virginia,opioids,506,517,,true
-2026-02-28,WV,West Virginia,synthetic_opioids,456,466,,true
-2026-02-28,WV,West Virginia,psychostimulants,342,351,,true
+2026-01-31,WV,West Virginia,natural_semisynthetic_opioids,74,76,,true
+2026-01-31,WV,West Virginia,methadone,55,56,,true
+2026-02-28,WV,West Virginia,all_drugs,671,683,,true
+2026-02-28,WV,West Virginia,opioids,510,519,,true
+2026-02-28,WV,West Virginia,synthetic_opioids,459,467,,true
+2026-02-28,WV,West Virginia,psychostimulants,344,351,,true
 2026-02-28,WV,West Virginia,cocaine,130,133,,true
 2026-02-28,WV,West Virginia,heroin,,,suppressed,true
-2026-02-28,WV,West Virginia,natural_semisynthetic_opioids,74,76,,true
-2026-02-28,WV,West Virginia,methadone,52,54,,true
-2026-03-31,WV,West Virginia,all_drugs,658,677,,true
-2026-03-31,WV,West Virginia,opioids,489,503,,true
-2026-03-31,WV,West Virginia,synthetic_opioids,440,452,,true
-2026-03-31,WV,West Virginia,psychostimulants,339,350,,true
-2026-03-31,WV,West Virginia,cocaine,134,138,,true
+2026-02-28,WV,West Virginia,natural_semisynthetic_opioids,75,77,,true
+2026-02-28,WV,West Virginia,methadone,53,55,,true
+2026-03-31,WV,West Virginia,all_drugs,663,679,,true
+2026-03-31,WV,West Virginia,opioids,494,506,,true
+2026-03-31,WV,West Virginia,synthetic_opioids,444,454,,true
+2026-03-31,WV,West Virginia,psychostimulants,342,351,,true
+2026-03-31,WV,West Virginia,cocaine,134,137,,true
 2026-03-31,WV,West Virginia,heroin,,,suppressed,true
-2026-03-31,WV,West Virginia,natural_semisynthetic_opioids,72,75,,true
-2026-03-31,WV,West Virginia,methadone,49,51,,true
-2026-04-30,WV,West Virginia,all_drugs,641,664,,true
-2026-04-30,WV,West Virginia,opioids,476,493,,true
-2026-04-30,WV,West Virginia,synthetic_opioids,432,447,,true
-2026-04-30,WV,West Virginia,psychostimulants,325,338,,true
-2026-04-30,WV,West Virginia,cocaine,136,141,,true
+2026-03-31,WV,West Virginia,natural_semisynthetic_opioids,73,76,,true
+2026-03-31,WV,West Virginia,methadone,50,52,,true
+2026-04-30,WV,West Virginia,all_drugs,646,666,,true
+2026-04-30,WV,West Virginia,opioids,481,495,,true
+2026-04-30,WV,West Virginia,synthetic_opioids,436,449,,true
+2026-04-30,WV,West Virginia,psychostimulants,328,339,,true
+2026-04-30,WV,West Virginia,cocaine,136,140,,true
 2026-04-30,WV,West Virginia,heroin,,,suppressed,true
-2026-04-30,WV,West Virginia,natural_semisynthetic_opioids,67,70,,true
-2026-04-30,WV,West Virginia,methadone,46,48,,true
-2026-05-31,WV,West Virginia,all_drugs,639,663,,true
-2026-05-31,WV,West Virginia,opioids,467,484,,true
-2026-05-31,WV,West Virginia,synthetic_opioids,421,436,,true
-2026-05-31,WV,West Virginia,psychostimulants,324,338,,true
+2026-04-30,WV,West Virginia,natural_semisynthetic_opioids,68,71,,true
+2026-04-30,WV,West Virginia,methadone,47,49,,true
+2026-05-31,WV,West Virginia,all_drugs,644,665,,true
+2026-05-31,WV,West Virginia,opioids,472,487,,true
+2026-05-31,WV,West Virginia,synthetic_opioids,425,438,,true
+2026-05-31,WV,West Virginia,psychostimulants,327,339,,true
 2026-05-31,WV,West Virginia,cocaine,133,138,,true
 2026-05-31,WV,West Virginia,heroin,,,suppressed,true
-2026-05-31,WV,West Virginia,natural_semisynthetic_opioids,66,69,,true
-2026-05-31,WV,West Virginia,methadone,45,47,,true
-2026-06-30,WV,West Virginia,all_drugs,609,635,,true
-2026-06-30,WV,West Virginia,opioids,443,462,,true
-2026-06-30,WV,West Virginia,synthetic_opioids,397,413,,true
-2026-06-30,WV,West Virginia,psychostimulants,298,313,,true
+2026-05-31,WV,West Virginia,natural_semisynthetic_opioids,67,70,,true
+2026-05-31,WV,West Virginia,methadone,46,48,,true
+2026-06-30,WV,West Virginia,all_drugs,614,637,,true
+2026-06-30,WV,West Virginia,opioids,448,465,,true
+2026-06-30,WV,West Virginia,synthetic_opioids,401,415,,true
+2026-06-30,WV,West Virginia,psychostimulants,301,314,,true
 2026-06-30,WV,West Virginia,cocaine,135,141,,true
 2026-06-30,WV,West Virginia,heroin,,,suppressed,true
-2026-06-30,WV,West Virginia,natural_semisynthetic_opioids,64,68,,true
-2026-06-30,WV,West Virginia,methadone,37,39,,true
+2026-06-30,WV,West Virginia,natural_semisynthetic_opioids,65,68,,true
+2026-06-30,WV,West Virginia,methadone,38,40,,true
+2026-07-31,WV,West Virginia,all_drugs,604,633,,true
+2026-07-31,WV,West Virginia,opioids,433,453,,true
+2026-07-31,WV,West Virginia,synthetic_opioids,383,400,,true
+2026-07-31,WV,West Virginia,psychostimulants,298,314,,true
+2026-07-31,WV,West Virginia,cocaine,126,133,,true
+2026-07-31,WV,West Virginia,heroin,,,suppressed,true
+2026-07-31,WV,West Virginia,natural_semisynthetic_opioids,65,69,,true
+2026-07-31,WV,West Virginia,methadone,41,44,,true
 2015-01-31,WY,Wyoming,all_drugs,105,105,,false
 2015-01-31,WY,Wyoming,opioids,,,low_quality,false
 2015-01-31,WY,Wyoming,synthetic_opioids,,,low_quality,false
@@ -57545,6 +57954,14 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2026-06-30,WY,Wyoming,heroin,0,0,,true
 2026-06-30,WY,Wyoming,natural_semisynthetic_opioids,21,21,,true
 2026-06-30,WY,Wyoming,methadone,,,suppressed,true
+2026-07-31,WY,Wyoming,all_drugs,93,93,,true
+2026-07-31,WY,Wyoming,opioids,49,49,,true
+2026-07-31,WY,Wyoming,synthetic_opioids,28,28,,true
+2026-07-31,WY,Wyoming,psychostimulants,46,46,,true
+2026-07-31,WY,Wyoming,cocaine,,,suppressed,true
+2026-07-31,WY,Wyoming,heroin,,,suppressed,true
+2026-07-31,WY,Wyoming,natural_semisynthetic_opioids,21,21,,true
+2026-07-31,WY,Wyoming,methadone,,,suppressed,true
 2015-01-31,YC,New York City,all_drugs,794,794,,false
 2015-01-31,YC,New York City,opioids,596,596,,false
 2015-01-31,YC,New York City,synthetic_opioids,39,39,,false
@@ -58601,51 +59018,59 @@ date,jurisdiction,jurisdiction_name,indicator,reported_deaths,predicted_deaths,n
 2025-12-31,YC,New York City,heroin,352,352,,false
 2025-12-31,YC,New York City,natural_semisynthetic_opioids,207,207,,false
 2025-12-31,YC,New York City,methadone,293,293,,false
-2026-01-31,YC,New York City,all_drugs,1942,1942,,true
-2026-01-31,YC,New York City,opioids,1378,1378,,true
-2026-01-31,YC,New York City,synthetic_opioids,1256,1257,,true
-2026-01-31,YC,New York City,psychostimulants,186,186,,true
-2026-01-31,YC,New York City,cocaine,1124,1125,,true
-2026-01-31,YC,New York City,heroin,342,342,,true
-2026-01-31,YC,New York City,natural_semisynthetic_opioids,205,205,,true
-2026-01-31,YC,New York City,methadone,286,286,,true
-2026-02-28,YC,New York City,all_drugs,1918,1920,,true
-2026-02-28,YC,New York City,opioids,1358,1360,,true
-2026-02-28,YC,New York City,synthetic_opioids,1243,1245,,true
-2026-02-28,YC,New York City,psychostimulants,185,186,,true
-2026-02-28,YC,New York City,cocaine,1115,1116,,true
-2026-02-28,YC,New York City,heroin,328,329,,true
-2026-02-28,YC,New York City,natural_semisynthetic_opioids,194,194,,true
-2026-02-28,YC,New York City,methadone,281,282,,true
-2026-03-31,YC,New York City,all_drugs,1887,1896,,true
-2026-03-31,YC,New York City,opioids,1345,1352,,true
-2026-03-31,YC,New York City,synthetic_opioids,1225,1231,,true
-2026-03-31,YC,New York City,psychostimulants,179,181,,true
-2026-03-31,YC,New York City,cocaine,1109,1113,,true
-2026-03-31,YC,New York City,heroin,314,316,,true
-2026-03-31,YC,New York City,natural_semisynthetic_opioids,183,184,,true
-2026-03-31,YC,New York City,methadone,275,278,,true
-2026-04-30,YC,New York City,all_drugs,1856,1876,,true
-2026-04-30,YC,New York City,opioids,1320,1333,,true
-2026-04-30,YC,New York City,synthetic_opioids,1204,1216,,true
-2026-04-30,YC,New York City,psychostimulants,176,179,,true
-2026-04-30,YC,New York City,cocaine,1100,1110,,true
-2026-04-30,YC,New York City,heroin,283,286,,true
-2026-04-30,YC,New York City,natural_semisynthetic_opioids,175,178,,true
-2026-04-30,YC,New York City,methadone,260,264,,true
-2026-05-31,YC,New York City,all_drugs,1824,1861,,true
-2026-05-31,YC,New York City,opioids,1298,1323,,true
-2026-05-31,YC,New York City,synthetic_opioids,1184,1206,,true
-2026-05-31,YC,New York City,psychostimulants,176,180,,true
-2026-05-31,YC,New York City,cocaine,1089,1110,,true
-2026-05-31,YC,New York City,heroin,268,274,,true
-2026-05-31,YC,New York City,natural_semisynthetic_opioids,169,174,,true
-2026-05-31,YC,New York City,methadone,251,257,,true
-2026-06-30,YC,New York City,all_drugs,1777,1842,,true
-2026-06-30,YC,New York City,opioids,1270,1315,,true
-2026-06-30,YC,New York City,synthetic_opioids,1157,1197,,true
-2026-06-30,YC,New York City,psychostimulants,172,179,,true
-2026-06-30,YC,New York City,cocaine,1066,1106,,true
-2026-06-30,YC,New York City,heroin,253,262,,true
-2026-06-30,YC,New York City,natural_semisynthetic_opioids,165,173,,true
-2026-06-30,YC,New York City,methadone,239,249,,true
+2026-01-31,YC,New York City,all_drugs,1944,1944,,true
+2026-01-31,YC,New York City,opioids,1379,1379,,true
+2026-01-31,YC,New York City,synthetic_opioids,1257,1257,,true
+2026-01-31,YC,New York City,psychostimulants,187,187,,true
+2026-01-31,YC,New York City,cocaine,1125,1125,,true
+2026-01-31,YC,New York City,heroin,343,343,,true
+2026-01-31,YC,New York City,natural_semisynthetic_opioids,206,206,,true
+2026-01-31,YC,New York City,methadone,287,287,,true
+2026-02-28,YC,New York City,all_drugs,1920,1920,,true
+2026-02-28,YC,New York City,opioids,1359,1359,,true
+2026-02-28,YC,New York City,synthetic_opioids,1244,1244,,true
+2026-02-28,YC,New York City,psychostimulants,186,186,,true
+2026-02-28,YC,New York City,cocaine,1116,1116,,true
+2026-02-28,YC,New York City,heroin,329,329,,true
+2026-02-28,YC,New York City,natural_semisynthetic_opioids,195,195,,true
+2026-02-28,YC,New York City,methadone,282,282,,true
+2026-03-31,YC,New York City,all_drugs,1890,1893,,true
+2026-03-31,YC,New York City,opioids,1346,1348,,true
+2026-03-31,YC,New York City,synthetic_opioids,1226,1228,,true
+2026-03-31,YC,New York City,psychostimulants,180,181,,true
+2026-03-31,YC,New York City,cocaine,1111,1112,,true
+2026-03-31,YC,New York City,heroin,315,316,,true
+2026-03-31,YC,New York City,natural_semisynthetic_opioids,184,185,,true
+2026-03-31,YC,New York City,methadone,276,278,,true
+2026-04-30,YC,New York City,all_drugs,1860,1868,,true
+2026-04-30,YC,New York City,opioids,1321,1326,,true
+2026-04-30,YC,New York City,synthetic_opioids,1205,1210,,true
+2026-04-30,YC,New York City,psychostimulants,178,179,,true
+2026-04-30,YC,New York City,cocaine,1102,1105,,true
+2026-04-30,YC,New York City,heroin,284,286,,true
+2026-04-30,YC,New York City,natural_semisynthetic_opioids,176,177,,true
+2026-04-30,YC,New York City,methadone,261,263,,true
+2026-05-31,YC,New York City,all_drugs,1835,1854,,true
+2026-05-31,YC,New York City,opioids,1305,1317,,true
+2026-05-31,YC,New York City,synthetic_opioids,1191,1202,,true
+2026-05-31,YC,New York City,psychostimulants,180,183,,true
+2026-05-31,YC,New York City,cocaine,1097,1107,,true
+2026-05-31,YC,New York City,heroin,270,273,,true
+2026-05-31,YC,New York City,natural_semisynthetic_opioids,170,173,,true
+2026-05-31,YC,New York City,methadone,253,256,,true
+2026-06-30,YC,New York City,all_drugs,1800,1834,,true
+2026-06-30,YC,New York City,opioids,1287,1310,,true
+2026-06-30,YC,New York City,synthetic_opioids,1173,1194,,true
+2026-06-30,YC,New York City,psychostimulants,179,183,,true
+2026-06-30,YC,New York City,cocaine,1078,1098,,true
+2026-06-30,YC,New York City,heroin,257,262,,true
+2026-06-30,YC,New York City,natural_semisynthetic_opioids,169,173,,true
+2026-06-30,YC,New York City,methadone,243,248,,true
+2026-07-31,YC,New York City,all_drugs,1756,1812,,true
+2026-07-31,YC,New York City,opioids,1265,1304,,true
+2026-07-31,YC,New York City,synthetic_opioids,1151,1185,,true
+2026-07-31,YC,New York City,psychostimulants,176,183,,true
+2026-07-31,YC,New York City,cocaine,1062,1098,,true
+2026-07-31,YC,New York City,heroin,245,252,,true
+2026-07-31,YC,New York City,natural_semisynthetic_opioids,159,166,,true
+2026-07-31,YC,New York City,methadone,243,252,,true
