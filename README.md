@@ -1,10 +1,10 @@
-Monthly counts of drug overdose deaths in the United States, for the country as a whole and for each state, Washington DC, New York City and Puerto Rico, from the CDC's National Center for Health Statistics (NCHS). Each value is the number of deaths in the 12 months ending in a given month, from the 12 months to January 2015 onward (CDC's 10 November 2026 release ends at June 2026). As well as all overdose deaths, there are counts for the main drug classes: synthetic opioids (mainly fentanyl), psychostimulants (mainly methamphetamine), cocaine, heroin, natural and semi-synthetic opioids (such as oxycodone), methadone and all opioids. Units are deaths.
+Rolling 12-month counts of drug overdose deaths in the United States, updated monthly, for the country as a whole and for each state, Washington DC, New York City and Puerto Rico, from the CDC's National Center for Health Statistics (NCHS). Each value is the number of deaths in the 12 months ending in a given month, from the 12 months to January 2015 onward (CDC's 16 December 2026 release ends at July 2026). As well as all overdose deaths, there are counts for the main drug classes: synthetic opioids (mainly fentanyl), psychostimulants (mainly methamphetamine), cocaine, heroin, natural and semi-synthetic opioids (such as oxycodone), methadone and all opioids. Units are deaths.
 
 Recent figures are provisional. Death records arrive late and causes can be pending investigation, so the latest months are undercounted and will rise. NCHS publishes both the reported count and a predicted count that adjusts for this delay.
 
 ## What stands out
 
-In CDC's 10 November 2026 release, 64,433 overdose deaths were reported in the 12 months to June 2026, about 42% below the peak of 111,466 in the 12 months to June 2023. That is the lowest 12-month total since the 12 months to December 2016 (63,938). The latest figure is provisional; adjusted for delayed reporting, NCHS predicts 65,724, which is 41.5% below the predicted peak of 112,418 (12 months to August 2023).
+In CDC's 16 December 2026 release, 64,229 overdose deaths were reported in the 12 months to July 2026, about 42% below the peak of 111,466 in the 12 months to June 2023. That is the lowest 12-month total since the 12 months to December 2016 (63,938). The latest figure is provisional; adjusted for delayed reporting, NCHS predicts 65,693, which is 41.6% below the predicted peak of 112,418 (12 months to August 2023).
 
 ## Data
 
@@ -17,8 +17,8 @@ One row per jurisdiction, month and indicator.
 - `indicator`: `all_drugs` (all drug overdose deaths), `opioids` (any opioid), `synthetic_opioids` (synthetic opioids other than methadone, mainly fentanyl), `psychostimulants` (psychostimulants with abuse potential, mainly methamphetamine), `cocaine`, `heroin`, `natural_semisynthetic_opioids` (such as oxycodone and hydrocodone) and `methadone`. One death can involve several drugs, so the drug classes overlap and do not add up to `all_drugs`.
 - `reported_deaths`: the provisional count of deaths reported so far.
 - `predicted_deaths`: the NCHS count adjusted for delayed reporting. It is never below the reported count; the gap is largest for the most recent months.
-- `note`: `suppressed` where CDC hides counts under 10, `low_quality` where CDC does not show the drug-specific count because of low data quality; both leave `reported_deaths` empty.
-- `incomplete`: `true` where CDC flags the count as underreported due to incomplete data (the most recent six months; January to June 2026 in the 10 November 2026 release).
+- `note`: `suppressed` where CDC hides counts of 1 to 9, `low_quality` where CDC does not show the drug-specific count because of low data quality; both leave `reported_deaths` empty.
+- `incomplete`: `true` where CDC flags the count as underreported due to incomplete data (the most recent months; January to July 2026 in the 16 December 2026 release).
 
 ### reporting-quality.csv
 

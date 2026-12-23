@@ -1,5 +1,7 @@
 # Fact for checking
 
+This check was made on CDC's 10 November 2026 release. README.md has since been updated to newer data; see its text for the current release.
+
 Claim (README "What stands out"): US drug overdose deaths have fallen by 42% from their peak. 64,433 reported deaths in the 12 months to June 2026 (latest month in the 10 Nov 2026 CDC release), against a reported peak of 111,466 in the 12 months to June 2023; lowest since the 12 months to December 2016 (63,938). Predicted (adjusted for delayed reporting): 65,724 latest vs predicted peak 112,418 (12 months to August 2023), -41.5%.
 
 Numbers (US, indicator all_drugs, from data/overdose-deaths.csv):
