@@ -6,6 +6,10 @@ Recent figures are provisional. Death records arrive late and causes can be pend
 
 In CDC's 16 December 2026 release, 64,229 overdose deaths were reported in the 12 months to July 2026, about 42% below the peak of 111,466 in the 12 months to June 2023. That is the lowest 12-month total since the 12 months to December 2016 (63,938). The latest figure is provisional; adjusted for delayed reporting, NCHS predicts 65,693, which is 41.6% below the predicted peak of 112,418 (12 months to August 2023).
 
+## Stories from this data
+
+- [Why are American overdose deaths falling so fast?](https://datahub.io/blog/overdose-falling): US overdose deaths have fallen by two fifths in under three years, from 112,000 a year to 66,000, the fewest since 2016.
+
 ## Data
 
 ### overdose-deaths.csv
