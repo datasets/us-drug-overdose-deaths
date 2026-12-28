@@ -8,6 +8,7 @@ In CDC's 16 December 2026 release, 64,229 overdose deaths were reported in the 1
 
 ## Stories from this data
 
+- [Why do the Japanese live five years longer than Americans?](https://datahub.io/blog/us-japan-life-gap): A Japanese baby born in 2024 could expect to reach 84 and an American one 79. People point to sushi, guns or the price of a doctor. We split the gap up by what people die of.
 - [Why are American overdose deaths falling so fast?](https://datahub.io/blog/overdose-falling): US overdose deaths have fallen by two fifths in under three years, from 112,000 a year to 66,000, the fewest since 2016.
 
 ## Data
